@@ -1,37 +1,120 @@
 {
- "generated_at": "2026-12-01T03:59:37Z",
+ "generated_at": "2026-12-01T11:00:16Z",
  "demo": false,
  "note": null,
  "stats": {
-  "posts": 89,
-  "clusters": 87,
-  "confirmed": 10,
-  "promising": 51,
-  "unverified": 3,
+  "posts": 95,
+  "clusters": 92,
+  "confirmed": 14,
+  "promising": 53,
+  "unverified": 2,
   "excluded": 23,
   "dropped_low_quality": 0,
   "llm_reviewed": 0,
   "usable": 0,
-  "service_topics": 5,
-  "month_spend_usd": 9.535,
+  "service_topics": 8,
+  "month_spend_usd": 9.655,
   "month_budget_usd": 20,
-  "today_spend_usd": 0.195,
+  "today_spend_usd": 0.315,
   "today_budget_usd": 0.561
  },
  "digest": [
+  "5f499cb9ad",
   "07fc4c609d",
-  "7bc1093488",
-  "9e8656cc56"
+  "352201dbdc"
  ],
  "clusters": [
+  {
+   "id": "5f499cb9ad",
+   "verdict": "confirmed",
+   "title": "Today, we released a set of theoretical papers on lattice cryptography—a method …",
+   "summary": null,
+   "score": 98,
+   "credibility": 100,
+   "heat": 95,
+   "first_seen": "2026-11-30T23:01:32.000Z",
+   "latest": "2026-11-30T23:01:32.000Z",
+   "authors": [
+    {
+     "username": "AnthropicAI",
+     "name": "Anthropic",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Anthropic公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127538548119339339",
+     "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+     "username": "AnthropicAI",
+     "name": "Anthropic",
+     "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg",
+     "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\n\nThe statement can be found here: https://t.co/dJ6eM3aZM3\n\nAll four papers are available here: https://t.co/m8GOB0kRx8",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T23:01:32.000Z",
+     "metrics": {
+      "bookmark_count": 14736,
+      "impression_count": 7200994,
+      "like_count": 38541,
+      "quote_count": 2934,
+      "reply_count": 2349,
+      "retweet_count": 6259
+     },
+     "cred": 100,
+     "heat": 95,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント",
+      "一次情報リンク（github.com）"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Anthropic公式"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+     "domain": "github.com",
+     "primary": true
+    },
+    {
+     "url": "https://cirg.org/statements/1/",
+     "domain": "cirg.org",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント",
+    "一次情報リンク（github.com）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
   {
    "id": "07fc4c609d",
    "verdict": "confirmed",
    "title": "People must remain in control of the future.",
    "summary": null,
-   "score": 96,
+   "score": 94,
    "credibility": 100,
-   "heat": 78,
+   "heat": 72,
    "first_seen": "2026-11-30T18:48:23.000Z",
    "latest": "2026-11-30T18:50:41.000Z",
    "authors": [
@@ -75,7 +158,7 @@
       "retweet_count": 235
      },
      "cred": 100,
-     "heat": 67,
+     "heat": 61,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -104,7 +187,7 @@
       "retweet_count": 594
      },
      "cred": 85,
-     "heat": 78,
+     "heat": 72,
      "pos": [
       "信頼リストの研究者・記者",
       "一次情報リンク（openai.com）"
@@ -142,13 +225,92 @@
    "usable": false
   },
   {
+   "id": "352201dbdc",
+   "verdict": "confirmed",
+   "title": "Codex can now use a browser and desktop in Codex Cloud to build and test feature…",
+   "summary": null,
+   "score": 84,
+   "credibility": 90,
+   "heat": 65,
+   "first_seen": "2026-11-30T22:49:04.000Z",
+   "latest": "2026-11-30T22:49:04.000Z",
+   "authors": [
+    {
+     "username": "OpenAIDevs",
+     "name": "OpenAI Developers",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "OpenAI開発者向け公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127535412822659537",
+     "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+     "username": "OpenAIDevs",
+     "name": "OpenAI Developers",
+     "avatar": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_normal.jpg",
+     "text": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\n\nStart in the Default environment without a repo, or create an environment with a @github or @gitlab repo. https://t.co/0UTO4aPMIe",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T22:49:04.000Z",
+     "metrics": {
+      "bookmark_count": 1234,
+      "impression_count": 621278,
+      "like_count": 2805,
+      "quote_count": 154,
+      "reply_count": 218,
+      "retweet_count": 191
+     },
+     "cred": 90,
+     "heat": 65,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "OpenAI開発者向け公式"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント",
+    "注目サービス：Codex"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [
+    {
+     "name": "Codex",
+     "company": "OpenAI",
+     "category": "coding",
+     "category_label": "コーディング",
+     "tier": "major"
+    }
+   ],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "7bc1093488",
    "verdict": "confirmed",
    "title": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model…",
    "summary": null,
-   "score": 84,
+   "score": 82,
    "credibility": 100,
-   "heat": 60,
+   "heat": 56,
    "first_seen": "2026-11-30T14:11:10.000Z",
    "latest": "2026-11-30T14:11:10.000Z",
    "authors": [
@@ -183,7 +345,7 @@
       "retweet_count": 221
      },
      "cred": 100,
-     "heat": 60,
+     "heat": 56,
      "pos": [
       "公式アカウントの発表",
       "一次情報リンク（mistral.ai）"
@@ -218,13 +380,119 @@
    "usable": false
   },
   {
+   "id": "aad072f551",
+   "verdict": "confirmed",
+   "title": "Projects are now in beta on Team and Enterprise plans.",
+   "summary": null,
+   "score": 78,
+   "credibility": 85,
+   "heat": 56,
+   "first_seen": "2026-11-30T21:08:42.000Z",
+   "latest": "2026-12-01T05:43:20.000Z",
+   "authors": [
+    {
+     "username": "claudeai",
+     "name": "Claude",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Anthropic（Claude公式アカウント）",
+     "former": ""
+    },
+    {
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "tier": 2,
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Wharton教授",
+     "former": ""
+    }
+   ],
+   "post_count": 2,
+   "posts": [
+    {
+     "id": "2127510153205608636",
+     "url": "https://x.com/claudeai/status/2127510153205608636",
+     "username": "claudeai",
+     "name": "Claude",
+     "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg",
+     "text": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T21:08:42.000Z",
+     "metrics": {
+      "bookmark_count": 365,
+      "impression_count": 85591,
+      "like_count": 1211,
+      "quote_count": 23,
+      "reply_count": 91,
+      "retweet_count": 50
+     },
+     "cred": 85,
+     "heat": 53,
+     "pos": [
+      "公式アカウントの発表"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Anthropic（Claude公式アカウント）"
+    },
+    {
+     "id": "2127639667273244939",
+     "url": "https://x.com/emollick/status/2127639667273244939",
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+     "text": "This should never have been called Projects (especially because there are already Projects in Claude) but it is my favorite way of getting complex work done inside Claude. All of my recent giant Claude work, like Portals (which involved 25,000 agents) was done using Projects. https://t.co/d0kImUIRFH",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-01T05:43:20.000Z",
+     "metrics": {
+      "bookmark_count": 245,
+      "impression_count": 60656,
+      "like_count": 568,
+      "quote_count": 4,
+      "reply_count": 132,
+      "retweet_count": 11
+     },
+     "cred": 70,
+     "heat": 56,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "researcher",
+     "author_role": "Wharton教授"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "独立した2アカウントが言及",
+    "公式アカウントの発表",
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "9e8656cc56",
    "verdict": "confirmed",
    "title": "🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conve…",
    "summary": null,
-   "score": 78,
+   "score": 77,
    "credibility": 93,
-   "heat": 56,
+   "heat": 52,
    "first_seen": "2026-11-30T09:35:19.000Z",
    "latest": "2026-11-30T09:35:19.000Z",
    "authors": [
@@ -259,7 +527,7 @@
       "retweet_count": 150
      },
      "cred": 93,
-     "heat": 56,
+     "heat": 52,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -294,54 +562,54 @@
    "usable": false
   },
   {
-   "id": "c41186fe13",
+   "id": "8b0cb0d7ff",
    "verdict": "confirmed",
-   "title": "Projects are now in beta on Team and Enterprise plans.",
+   "title": "Voxtral Small 24B ranks among open-source models on Voice Arena's Entity Benchma…",
    "summary": null,
-   "score": 75,
+   "score": 76,
    "credibility": 85,
-   "heat": 60,
-   "first_seen": "2026-11-30T21:08:42.000Z",
-   "latest": "2026-11-30T21:08:42.000Z",
+   "heat": 62,
+   "first_seen": "2026-12-01T09:48:37.000Z",
+   "latest": "2026-12-01T09:48:37.000Z",
    "authors": [
     {
-     "username": "claudeai",
-     "name": "Claude",
+     "username": "MistralAI",
+     "name": "Mistral AI",
      "tier": 1,
      "type": "official",
      "type_label": "公式",
-     "role": "Anthropic（Claude公式アカウント）",
+     "role": "Mistral AI公式アカウント",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127510153205608636",
-     "url": "https://x.com/claudeai/status/2127510153205608636",
-     "username": "claudeai",
-     "name": "Claude",
-     "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg",
-     "text": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
+     "id": "2127701393465311549",
+     "url": "https://x.com/MistralAI/status/2127701393465311549",
+     "username": "MistralAI",
+     "name": "Mistral AI",
+     "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_normal.jpg",
+     "text": "Voxtral Small 24B ranks #1 among open-source models on Voice Arena's Entity Benchmark, leading on names, emails and digits. 🥇 https://t.co/PPBJQH459R",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-11-30T21:08:42.000Z",
+     "created_at": "2026-12-01T09:48:37.000Z",
      "metrics": {
-      "bookmark_count": 365,
-      "impression_count": 85591,
-      "like_count": 1211,
-      "quote_count": 23,
-      "reply_count": 91,
-      "retweet_count": 50
+      "bookmark_count": 40,
+      "impression_count": 9929,
+      "like_count": 247,
+      "quote_count": 5,
+      "reply_count": 30,
+      "retweet_count": 21
      },
      "cred": 85,
-     "heat": 60,
+     "heat": 62,
      "pos": [
       "公式アカウントの発表"
      ],
      "neg": [],
      "author_type": "official",
-     "author_role": "Anthropic（Claude公式アカウント）"
+     "author_role": "Mistral AI公式アカウント"
     }
    ],
    "links": [],
@@ -362,13 +630,91 @@
    "usable": false
   },
   {
+   "id": "f81050cdcd",
+   "verdict": "confirmed",
+   "title": "Sakana API Platform、エンタープライズ向けに正式提供開始",
+   "summary": null,
+   "score": 75,
+   "credibility": 100,
+   "heat": 38,
+   "first_seen": "2026-12-01T02:05:58.000Z",
+   "latest": "2026-12-01T02:05:58.000Z",
+   "authors": [
+    {
+     "username": "SakanaAILabs",
+     "name": "Sakana AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Sakana AI公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127584963998711869",
+     "url": "https://x.com/SakanaAILabs/status/2127584963998711869",
+     "username": "SakanaAILabs",
+     "name": "Sakana AI",
+     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
+     "text": "Sakana API Platform、エンタープライズ向けに正式提供開始\n\nFugu、NamazuのAPIを、チーム・ワークスペース・利用量を一元管理してご利用いただけます。\n\n先行して、株式会社日立製作所様、富士ソフト株式会社様にご採用いただきました。\n\n詳細：https://t.co/FTDjLLDjKq 🐟 https://t.co/iYl9jGoqZQ",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-01T02:05:58.000Z",
+     "metrics": {
+      "bookmark_count": 23,
+      "impression_count": 28134,
+      "like_count": 152,
+      "quote_count": 13,
+      "reply_count": 4,
+      "retweet_count": 34
+     },
+     "cred": 100,
+     "heat": 38,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント",
+      "一次情報リンク（sakana.ai）"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Sakana AI公式"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://sakana.ai/api-platform/",
+     "domain": "sakana.ai",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント",
+    "一次情報リンク（sakana.ai）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "c873aa5dbb",
    "verdict": "confirmed",
    "title": "Got a browser task you’d like your agent to handle? 🖱️",
    "summary": null,
-   "score": 75,
+   "score": 73,
    "credibility": 100,
-   "heat": 37,
+   "heat": 32,
    "first_seen": "2026-11-30T17:04:52.000Z",
    "latest": "2026-11-30T17:04:52.000Z",
    "authors": [
@@ -403,7 +749,7 @@
       "retweet_count": 14
      },
      "cred": 100,
-     "heat": 37,
+     "heat": 32,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -440,81 +786,13 @@
    "usable": false
   },
   {
-   "id": "b6c38ad05f",
-   "verdict": "promising",
-   "title": "ChatGPT launched 4 years ago today.",
-   "summary": null,
-   "score": 74,
-   "credibility": 70,
-   "heat": 80,
-   "first_seen": "2026-11-30T19:16:06.000Z",
-   "latest": "2026-11-30T19:16:06.000Z",
-   "authors": [
-    {
-     "username": "sama",
-     "name": "Sam Altman",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "OpenAI CEO",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127481816756216165",
-     "url": "https://x.com/sama/status/2127481816756216165",
-     "username": "sama",
-     "name": "Sam Altman",
-     "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg",
-     "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T19:16:06.000Z",
-     "metrics": {
-      "bookmark_count": 684,
-      "impression_count": 429909,
-      "like_count": 10060,
-      "quote_count": 274,
-      "reply_count": 898,
-      "retweet_count": 699
-     },
-     "cred": 70,
-     "heat": 80,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "practitioner",
-     "author_role": "OpenAI CEO"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "acd60a5c43",
    "verdict": "confirmed",
    "title": "Sakana AIは、防衛・インテリジェンス領域に特化した子会社「Sakana Defense」を設立しました。",
    "summary": null,
-   "score": 73,
+   "score": 72,
    "credibility": 100,
-   "heat": 32,
+   "heat": 29,
    "first_seen": "2026-11-30T02:04:58.000Z",
    "latest": "2026-11-30T02:04:58.000Z",
    "authors": [
@@ -549,7 +827,7 @@
       "retweet_count": 64
      },
      "cred": 100,
-     "heat": 32,
+     "heat": 29,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -595,9 +873,9 @@
    "verdict": "confirmed",
    "title": "From Continuous Thought to Continuous Memory",
    "summary": null,
-   "score": 73,
+   "score": 72,
    "credibility": 100,
-   "heat": 33,
+   "heat": 29,
    "first_seen": "2026-11-30T12:46:24.000Z",
    "latest": "2026-11-30T12:46:24.000Z",
    "authors": [
@@ -632,7 +910,7 @@
       "retweet_count": 20
      },
      "cred": 100,
-     "heat": 33,
+     "heat": 29,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -679,13 +957,160 @@
    "usable": false
   },
   {
+   "id": "b6c38ad05f",
+   "verdict": "promising",
+   "title": "ChatGPT launched 4 years ago today.",
+   "summary": null,
+   "score": 71,
+   "credibility": 70,
+   "heat": 73,
+   "first_seen": "2026-11-30T19:16:06.000Z",
+   "latest": "2026-11-30T19:16:06.000Z",
+   "authors": [
+    {
+     "username": "sama",
+     "name": "Sam Altman",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "OpenAI CEO",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127481816756216165",
+     "url": "https://x.com/sama/status/2127481816756216165",
+     "username": "sama",
+     "name": "Sam Altman",
+     "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg",
+     "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T19:16:06.000Z",
+     "metrics": {
+      "bookmark_count": 684,
+      "impression_count": 429909,
+      "like_count": 10060,
+      "quote_count": 274,
+      "reply_count": 898,
+      "retweet_count": 699
+     },
+     "cred": 70,
+     "heat": 73,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "OpenAI CEO"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "53f9db36d2",
+   "verdict": "promising",
+   "title": "かつては「スーパーコンピューターで数日かかっていた」ゲノムの計算が、Claude Opus 5.5が書いたプログラムによって「ノートPCで4分弱で終わるようにな…",
+   "summary": null,
+   "score": 70,
+   "credibility": 75,
+   "heat": 52,
+   "first_seen": "2026-12-01T08:13:16.000Z",
+   "latest": "2026-12-01T08:13:16.000Z",
+   "authors": [
+    {
+     "username": "ai_database",
+     "name": "AIDB",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介メディア「AIDB」運営",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127677395536847072",
+     "url": "https://x.com/ai_database/status/2127677395536847072",
+     "username": "ai_database",
+     "name": "AIDB",
+     "avatar": "https://pbs.twimg.com/profile_images/2074743630062030848/IXDLZ2Km_normal.jpg",
+     "text": "かつては「スーパーコンピューターで数日かかっていた」ゲノムの計算が、Claude Opus 5.5が書いたプログラムによって「ノートPCで4分弱で終わるようになった」とのことです。\n当時計算していた研究者本人が、Claude Codeに作らせました。\n費用はなんと月20ドルのサブスクだけです。\n\n題材は、針葉樹のノルウェートウヒのゲノムで、人のゲノムの\"約4倍の長さ\"があります。\n研究者は2015年、このゲノムのどこにも出てこない短い塩基の並びを数える計算に、\"メモリ1TBのスパコン\"で数日かけていました。\n\n今回、研究者が書いたのは49回の指示だけで、コードは書いていません。\nClaudeは過去の論文を読んで新しい計算方法を考え、MacのGPUに合わせてプログラムを組み、昔のプログラムと結果が一致するかまで確かめました。\n全体で5日間、研究者が使った時間は4〜8時間でした。\n\n研究者は、専門家が手作業でやっては何か月もかかって割に合わなかった調整を、AIが数時間でこなしたことが効いたと見ています。",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-01T08:13:16.000Z",
+     "metrics": {
+      "bookmark_count": 51,
+      "impression_count": 10151,
+      "like_count": 159,
+      "quote_count": 7,
+      "reply_count": 5,
+      "retweet_count": 52
+     },
+     "cred": 75,
+     "heat": 52,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介メディア「AIDB」運営"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "組織認証アカウント",
+    "注目サービス：Claude Code"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [
+    {
+     "name": "Claude Code",
+     "company": "Anthropic",
+     "category": "coding",
+     "category_label": "コーディング",
+     "tier": "major"
+    }
+   ],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "84919fe51e",
    "verdict": "confirmed",
    "title": "Visual creation has joined the Nemotron family!",
    "summary": null,
-   "score": 69,
+   "score": 68,
    "credibility": 90,
-   "heat": 37,
+   "heat": 35,
    "first_seen": "2026-11-29T17:05:47.000Z",
    "latest": "2026-11-29T17:05:47.000Z",
    "authors": [
@@ -720,7 +1145,7 @@
       "retweet_count": 60
      },
      "cred": 90,
-     "heat": 37,
+     "heat": 35,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -749,13 +1174,98 @@
    "usable": false
   },
   {
+   "id": "04b819c739",
+   "verdict": "promising",
+   "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+   "summary": null,
+   "score": 68,
+   "credibility": 78,
+   "heat": 42,
+   "first_seen": "2026-12-01T10:10:09.000Z",
+   "latest": "2026-12-01T10:10:09.000Z",
+   "authors": [
+    {
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "tier": 2,
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127706813198131516",
+     "url": "https://x.com/itmedia_news/status/2127706813198131516",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合\nhttps://t.co/uuMn7KVVIW",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-01T10:10:09.000Z",
+     "metrics": {
+      "bookmark_count": 3,
+      "impression_count": 4602,
+      "like_count": 17,
+      "quote_count": 2,
+      "reply_count": 0,
+      "retweet_count": 10
+     },
+     "cred": 78,
+     "heat": 42,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
+     "domain": "itmedia.co.jp",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "組織認証アカウント",
+    "注目サービス：Cursor"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [
+    {
+     "name": "Cursor",
+     "company": "Anysphere",
+     "category": "coding",
+     "category_label": "コーディング",
+     "tier": "major"
+    }
+   ],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "cb313d9b85",
    "verdict": "confirmed",
    "title": "nobody:",
    "summary": null,
-   "score": 64,
+   "score": 63,
    "credibility": 88,
-   "heat": 27,
+   "heat": 25,
    "first_seen": "2026-11-29T09:00:02.000Z",
    "latest": "2026-11-29T09:00:02.000Z",
    "authors": [
@@ -790,7 +1300,7 @@
       "retweet_count": 22
      },
      "cred": 88,
-     "heat": 27,
+     "heat": 25,
      "pos": [
       "公式アカウントの発表"
      ],
@@ -823,149 +1333,13 @@
    "usable": false
   },
   {
-   "id": "60d4ab1742",
-   "verdict": "promising",
-   "title": "The right answers are Douglas Adams and Stanislaw Lem.",
-   "summary": null,
-   "score": 64,
-   "credibility": 70,
-   "heat": 55,
-   "first_seen": "2026-12-01T00:13:44.000Z",
-   "latest": "2026-12-01T00:13:44.000Z",
-   "authors": [
-    {
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127556718599061902",
-     "url": "https://x.com/emollick/status/2127556718599061902",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "The right answers are Douglas Adams and Stanislaw Lem.\n\nAdams predicted:\n✅ Machines that work best when emotionally manipulated \n✅Very long “thinking” times for very hard questions\n✅Machines that guilt you\n✅Everything being super weird\n\nLem's Golem XIV (from 1981) is a pretty accurate view of a super intelligent machine that gives vaguely condescending lectures. It also has an illustration of the jagged frontier as explained by an AI, Golem (GENERAL OPERATOR, LONG-RANGE, ETHICALLY STABILIZED, MULTIMODELING) points out how it and an even smarter AI (Honest Annie) compare to people. And the Poetry Robot from the Cyberiad is also pretty on target.",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-01T00:13:44.000Z",
-     "metrics": {
-      "bookmark_count": 129,
-      "impression_count": 21046,
-      "like_count": 375,
-      "quote_count": 1,
-      "reply_count": 51,
-      "retweet_count": 27
-     },
-     "cred": 70,
-     "heat": 55,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "2b295bbe7d",
-   "verdict": "promising",
-   "title": "We are at a point in AI where it can't spontaneously do interesting work in many…",
-   "summary": null,
-   "score": 63,
-   "credibility": 70,
-   "heat": 53,
-   "first_seen": "2026-11-30T17:24:17.000Z",
-   "latest": "2026-11-30T17:24:17.000Z",
-   "authors": [
-    {
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127453677564633090",
-     "url": "https://x.com/emollick/status/2127453677564633090",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste &amp; deep knowledge for what is interesting\n\nUnclear how long this period lasts",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T17:24:17.000Z",
-     "metrics": {
-      "bookmark_count": 160,
-      "impression_count": 39441,
-      "like_count": 882,
-      "quote_count": 27,
-      "reply_count": 166,
-      "retweet_count": 65
-     },
-     "cred": 70,
-     "heat": 53,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "3fd04edd6e",
    "verdict": "confirmed",
    "title": "What’s next for the agents you’re building? 👀",
    "summary": null,
-   "score": 62,
+   "score": 61,
    "credibility": 90,
-   "heat": 20,
+   "heat": 18,
    "first_seen": "2026-11-29T23:52:58.000Z",
    "latest": "2026-11-29T23:52:58.000Z",
    "authors": [
@@ -1000,7 +1374,7 @@
       "retweet_count": 9
      },
      "cred": 90,
-     "heat": 20,
+     "heat": 18,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -1033,9 +1407,9 @@
    "verdict": "promising",
    "title": "FiatLux",
    "summary": null,
-   "score": 62,
+   "score": 61,
    "credibility": 85,
-   "heat": 28,
+   "heat": 26,
    "first_seen": "2026-11-30T06:02:31.000Z",
    "latest": "2026-11-30T06:02:31.000Z",
    "authors": [
@@ -1070,7 +1444,7 @@
       "retweet_count": 13
      },
      "cred": 85,
-     "heat": 28,
+     "heat": 26,
      "pos": [
       "信頼リストの研究者・記者",
       "一次情報リンク（huggingface.co）"
@@ -1105,159 +1479,15 @@
    "usable": false
   },
   {
-   "id": "5f278bc80a",
+   "id": "2b295bbe7d",
    "verdict": "promising",
-   "title": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮 ドイツの研究チームが実演、57分で解除",
+   "title": "We are at a point in AI where it can't spontaneously do interesting work in many…",
    "summary": null,
-   "score": 62,
-   "credibility": 78,
-   "heat": 37,
-   "first_seen": "2026-11-30T03:05:08.000Z",
-   "latest": "2026-11-30T03:05:08.000Z",
-   "authors": [
-    {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127237466520420560",
-     "url": "https://x.com/itmedia_news/status/2127237466520420560",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮　ドイツの研究チームが実演、57分で解除\nhttps://t.co/aEXg2Qk2eM",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-11-30T03:05:08.000Z",
-     "metrics": {
-      "bookmark_count": 89,
-      "impression_count": 30196,
-      "like_count": 274,
-      "quote_count": 21,
-      "reply_count": 2,
-      "retweet_count": 152
-     },
-     "cred": 78,
-     "heat": 37,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003459/",
-     "domain": "itmedia.co.jp",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "f32dff222c",
-   "verdict": "promising",
-   "title": "Important statement from the PM. As AI progress accelerates, human oversight and…",
-   "summary": null,
-   "score": 62,
+   "score": 61,
    "credibility": 70,
-   "heat": 49,
-   "first_seen": "2026-11-30T21:12:23.000Z",
-   "latest": "2026-11-30T21:12:23.000Z",
-   "authors": [
-    {
-     "username": "demishassabis",
-     "name": "Demis Hassabis",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "Google DeepMind共同創設者・会長",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127511081652568507",
-     "url": "https://x.com/demishassabis/status/2127511081652568507",
-     "username": "demishassabis",
-     "name": "Demis Hassabis",
-     "avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_normal.jpg",
-     "text": "Important statement from the PM. As AI progress accelerates, human oversight and dynamic safety &amp; security standards are critical to manage potential risks while unlocking AI’s incredible potential. Looking forward to working with governments to get this balance right. https://t.co/jdJyasBl3I",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T21:12:23.000Z",
-     "metrics": {
-      "bookmark_count": 65,
-      "impression_count": 22707,
-      "like_count": 439,
-      "quote_count": 6,
-      "reply_count": 43,
-      "retweet_count": 22
-     },
-     "cred": 70,
-     "heat": 49,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Google DeepMind共同創設者・会長"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "b9d5d76546",
-   "verdict": "promising",
-   "title": "You: \"AI's greatest ability is bridging across different scientific literatures,…",
-   "summary": null,
-   "score": 62,
-   "credibility": 70,
-   "heat": 49,
-   "first_seen": "2026-12-01T03:24:33.000Z",
-   "latest": "2026-12-01T03:24:33.000Z",
+   "heat": 47,
+   "first_seen": "2026-11-30T17:24:17.000Z",
+   "latest": "2026-11-30T17:24:17.000Z",
    "authors": [
     {
      "username": "emollick",
@@ -1272,25 +1502,25 @@
    "post_count": 1,
    "posts": [
     {
-     "id": "2127604739336462664",
-     "url": "https://x.com/emollick/status/2127604739336462664",
+     "id": "2127453677564633090",
+     "url": "https://x.com/emollick/status/2127453677564633090",
      "username": "emollick",
      "name": "Ethan Mollick",
      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "You: \"AI's greatest ability is bridging across different scientific literatures, what wonders will we discover!\"\n\nHP Lovecraft in Call of Cthulhu: \"The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of dissociated knowledge will open up such terrifying vistas of reality, and of our frightful position therein, that we shall either go mad from the revelation or flee from the deadly light into the peace and safety of a new dark age.\"",
+     "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste &amp; deep knowledge for what is interesting\n\nUnclear how long this period lasts",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-01T03:24:33.000Z",
+     "created_at": "2026-11-30T17:24:17.000Z",
      "metrics": {
-      "bookmark_count": 13,
-      "impression_count": 5984,
-      "like_count": 54,
-      "quote_count": 1,
-      "reply_count": 11,
-      "retweet_count": 8
+      "bookmark_count": 160,
+      "impression_count": 39441,
+      "like_count": 882,
+      "quote_count": 27,
+      "reply_count": 166,
+      "retweet_count": 65
      },
      "cred": 70,
-     "heat": 49,
+     "heat": 47,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -1317,13 +1547,192 @@
    "usable": false
   },
   {
+   "id": "fbba6b2863",
+   "verdict": "promising",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image mo…",
+   "summary": null,
+   "score": 60,
+   "credibility": 73,
+   "heat": 28,
+   "first_seen": "2026-11-28T17:48:46.000Z",
+   "latest": "2026-11-29T04:13:17.000Z",
+   "authors": [
+    {
+     "username": "simonw",
+     "name": "Simon Willison",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "Datasette・Django共同作成者",
+     "former": ""
+    },
+    {
+     "username": "swyx",
+     "name": "swyx 🔜 aie.codes",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "AI Engineer Summit主催・開発者",
+     "former": ""
+    }
+   ],
+   "post_count": 2,
+   "posts": [
+    {
+     "id": "2126735062469370191",
+     "url": "https://x.com/simonw/status/2126735062469370191",
+     "username": "simonw",
+     "name": "Simon Willison",
+     "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+     "text": "Code-driven AI illustrations are more useful than images from dedicated image models: https://t.co/4hJDOY6YxT\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through code",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-28T17:48:46.000Z",
+     "metrics": {
+      "bookmark_count": 279,
+      "impression_count": 28202,
+      "like_count": 372,
+      "quote_count": 15,
+      "reply_count": 117,
+      "retweet_count": 19
+     },
+     "cred": 73,
+     "heat": 28,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "Datasette・Django共同作成者"
+    },
+    {
+     "id": "2126892227586863557",
+     "url": "https://x.com/swyx/status/2126892227586863557",
+     "username": "swyx",
+     "name": "swyx 🔜 aie.codes",
+     "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg",
+     "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-29T04:13:17.000Z",
+     "metrics": {
+      "bookmark_count": 55,
+      "impression_count": 13574,
+      "like_count": 82,
+      "quote_count": 15,
+      "reply_count": 94,
+      "retweet_count": 6
+     },
+     "cred": 70,
+     "heat": 18,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "AI Engineer Summit主催・開発者"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "domain": "simonwillison.net",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "独立した2アカウントが言及",
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "951954baf2",
+   "verdict": "promising",
+   "title": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in t…",
+   "summary": null,
+   "score": 60,
+   "credibility": 70,
+   "heat": 45,
+   "first_seen": "2026-11-28T22:17:23.000Z",
+   "latest": "2026-11-28T22:17:23.000Z",
+   "authors": [
+    {
+     "username": "demishassabis",
+     "name": "Demis Hassabis",
+     "tier": 2,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Google DeepMind共同創設者・会長",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2126802664591958209",
+     "url": "https://x.com/demishassabis/status/2126802664591958209",
+     "username": "demishassabis",
+     "name": "Demis Hassabis",
+     "avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_normal.jpg",
+     "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds. https://t.co/GCOpKuZKRZ",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-28T22:17:23.000Z",
+     "metrics": {
+      "bookmark_count": 376,
+      "impression_count": 644235,
+      "like_count": 2826,
+      "quote_count": 57,
+      "reply_count": 218,
+      "retweet_count": 118
+     },
+     "cred": 70,
+     "heat": 45,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Google DeepMind共同創設者・会長"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "71f66ee144",
    "verdict": "promising",
    "title": "AnyStitch",
    "summary": null,
-   "score": 61,
+   "score": 60,
    "credibility": 85,
-   "heat": 25,
+   "heat": 22,
    "first_seen": "2026-11-30T09:19:02.000Z",
    "latest": "2026-11-30T09:19:02.000Z",
    "authors": [
@@ -1358,7 +1767,7 @@
       "retweet_count": 4
      },
      "cred": 85,
-     "heat": 25,
+     "heat": 22,
      "pos": [
       "信頼リストの研究者・記者",
       "一次情報リンク（huggingface.co）"
@@ -1393,89 +1802,13 @@
    "usable": false
   },
   {
-   "id": "eba6ab0f47",
-   "verdict": "promising",
-   "title": "Nvidia presents SANA-Video 2.5",
-   "summary": null,
-   "score": 61,
-   "credibility": 85,
-   "heat": 24,
-   "first_seen": "2026-11-30T08:53:02.000Z",
-   "latest": "2026-11-30T08:53:02.000Z",
-   "authors": [
-    {
-     "username": "_akhaliq",
-     "name": "AK",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127325016010400189",
-     "url": "https://x.com/_akhaliq/status/2127325016010400189",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "Nvidia presents SANA-Video 2.5\n\nScaling Hybrid Linear Attention for Efficient Audio-Video Generation\n\npaper: https://t.co/acmcYkwv4T https://t.co/Soars4AApE",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T08:53:02.000Z",
-     "metrics": {
-      "bookmark_count": 50,
-      "impression_count": 9951,
-      "like_count": 80,
-      "quote_count": 5,
-      "reply_count": 18,
-      "retweet_count": 3
-     },
-     "cred": 85,
-     "heat": 24,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://huggingface.co/papers/2611.37711",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "d51b5c29ea",
    "verdict": "promising",
    "title": "あの・・・AIDBのMCPサーバーを公開しました！",
    "summary": null,
-   "score": 61,
+   "score": 60,
    "credibility": 73,
-   "heat": 33,
+   "heat": 30,
    "first_seen": "2026-11-30T06:27:11.000Z",
    "latest": "2026-11-30T06:27:11.000Z",
    "authors": [
@@ -1510,7 +1843,7 @@
       "retweet_count": 26
      },
      "cred": 73,
-     "heat": 33,
+     "heat": 30,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -1560,322 +1893,67 @@
    "usable": false
   },
   {
-   "id": "1d2d7abfbb",
+   "id": "5f278bc80a",
    "verdict": "promising",
-   "title": "Agentic LongLive",
+   "title": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮 ドイツの研究チームが実演、57分で解除",
    "summary": null,
-   "score": 61,
-   "credibility": 85,
-   "heat": 24,
-   "first_seen": "2026-11-30T19:59:37.000Z",
-   "latest": "2026-11-30T19:59:37.000Z",
+   "score": 60,
+   "credibility": 78,
+   "heat": 34,
+   "first_seen": "2026-11-30T03:05:08.000Z",
+   "latest": "2026-11-30T03:05:08.000Z",
    "authors": [
     {
-     "username": "_akhaliq",
-     "name": "AK",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
      "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127492766620139744",
-     "url": "https://x.com/_akhaliq/status/2127492766620139744",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "Agentic LongLive\n\nAsynchronous Agentic Memory for Long Video Generation\n\npaper: https://t.co/qnqtTQylSe https://t.co/lK0goakGgz",
-     "lang": "en",
+     "id": "2127237466520420560",
+     "url": "https://x.com/itmedia_news/status/2127237466520420560",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮　ドイツの研究チームが実演、57分で解除\nhttps://t.co/aEXg2Qk2eM",
+     "lang": "ja",
      "text_ja": null,
-     "created_at": "2026-11-30T19:59:37.000Z",
+     "created_at": "2026-11-30T03:05:08.000Z",
      "metrics": {
-      "bookmark_count": 26,
-      "impression_count": 3922,
-      "like_count": 28,
-      "quote_count": 2,
-      "reply_count": 6,
-      "retweet_count": 2
+      "bookmark_count": 89,
+      "impression_count": 30196,
+      "like_count": 274,
+      "quote_count": 21,
+      "reply_count": 2,
+      "retweet_count": 152
      },
-     "cred": 85,
-     "heat": 24,
+     "cred": 78,
+     "heat": 34,
      "pos": [
       "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
+      "組織認証アカウント"
      ],
      "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
     }
    ],
    "links": [
     {
-     "url": "https://huggingface.co/papers/2611.34907",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "fbba6b2863",
-   "verdict": "promising",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image mo…",
-   "summary": null,
-   "score": 60,
-   "credibility": 73,
-   "heat": 29,
-   "first_seen": "2026-11-28T17:48:46.000Z",
-   "latest": "2026-11-29T04:13:17.000Z",
-   "authors": [
-    {
-     "username": "simonw",
-     "name": "Simon Willison",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "Datasette・Django共同作成者",
-     "former": ""
-    },
-    {
-     "username": "swyx",
-     "name": "swyx 🔜 aie.codes",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "AI Engineer Summit主催・開発者",
-     "former": ""
-    }
-   ],
-   "post_count": 2,
-   "posts": [
-    {
-     "id": "2126735062469370191",
-     "url": "https://x.com/simonw/status/2126735062469370191",
-     "username": "simonw",
-     "name": "Simon Willison",
-     "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
-     "text": "Code-driven AI illustrations are more useful than images from dedicated image models: https://t.co/4hJDOY6YxT\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through code",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-28T17:48:46.000Z",
-     "metrics": {
-      "bookmark_count": 279,
-      "impression_count": 28202,
-      "like_count": 372,
-      "quote_count": 15,
-      "reply_count": 117,
-      "retweet_count": 19
-     },
-     "cred": 73,
-     "heat": 29,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "practitioner",
-     "author_role": "Datasette・Django共同作成者"
-    },
-    {
-     "id": "2126892227586863557",
-     "url": "https://x.com/swyx/status/2126892227586863557",
-     "username": "swyx",
-     "name": "swyx 🔜 aie.codes",
-     "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg",
-     "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-29T04:13:17.000Z",
-     "metrics": {
-      "bookmark_count": 55,
-      "impression_count": 13574,
-      "like_count": 82,
-      "quote_count": 15,
-      "reply_count": 94,
-      "retweet_count": 6
-     },
-     "cred": 70,
-     "heat": 20,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "practitioner",
-     "author_role": "AI Engineer Summit主催・開発者"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "domain": "simonwillison.net",
+     "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003459/",
+     "domain": "itmedia.co.jp",
      "primary": false
     }
    ],
    "reasons_pos": [
-    "独立した2アカウントが言及",
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "951954baf2",
-   "verdict": "promising",
-   "title": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in t…",
-   "summary": null,
-   "score": 60,
-   "credibility": 70,
-   "heat": 46,
-   "first_seen": "2026-11-28T22:17:23.000Z",
-   "latest": "2026-11-28T22:17:23.000Z",
-   "authors": [
-    {
-     "username": "demishassabis",
-     "name": "Demis Hassabis",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "Google DeepMind共同創設者・会長",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2126802664591958209",
-     "url": "https://x.com/demishassabis/status/2126802664591958209",
-     "username": "demishassabis",
-     "name": "Demis Hassabis",
-     "avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_normal.jpg",
-     "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds. https://t.co/GCOpKuZKRZ",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-28T22:17:23.000Z",
-     "metrics": {
-      "bookmark_count": 376,
-      "impression_count": 644235,
-      "like_count": 2826,
-      "quote_count": 57,
-      "reply_count": 218,
-      "retweet_count": 118
-     },
-     "cred": 70,
-     "heat": 46,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Google DeepMind共同創設者・会長"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "c1703e1765",
-   "verdict": "promising",
-   "title": "VideoCoS",
-   "summary": null,
-   "score": 60,
-   "credibility": 85,
-   "heat": 22,
-   "first_seen": "2026-11-30T19:51:47.000Z",
-   "latest": "2026-11-30T19:51:47.000Z",
-   "authors": [
-    {
-     "username": "_akhaliq",
-     "name": "AK",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127490797729980637",
-     "url": "https://x.com/_akhaliq/status/2127490797729980637",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "VideoCoS\n\nWhen Do Executable World States Help Video Reasoning and Generation?\n\npaper: https://t.co/FIHUPiv49X https://t.co/ZnIqKlOr17",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T19:51:47.000Z",
-     "metrics": {
-      "bookmark_count": 18,
-      "impression_count": 3720,
-      "like_count": 30,
-      "quote_count": 0,
-      "reply_count": 2,
-      "retweet_count": 3
-     },
-     "cred": 85,
-     "heat": 22,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://huggingface.co/papers/2611.35375",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
     "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -1891,15 +1969,15 @@
    "usable": false
   },
   {
-   "id": "9a48629f16",
+   "id": "60d4ab1742",
    "verdict": "promising",
-   "title": "Less than four years from GPT-3.5 to the Riemann hypothesis.",
+   "title": "The right answers are Douglas Adams and Stanislaw Lem.",
    "summary": null,
    "score": 60,
    "credibility": 70,
-   "heat": 45,
-   "first_seen": "2026-12-01T01:21:32.000Z",
-   "latest": "2026-12-01T01:21:32.000Z",
+   "heat": 44,
+   "first_seen": "2026-12-01T00:13:44.000Z",
+   "latest": "2026-12-01T00:13:44.000Z",
    "authors": [
     {
      "username": "emollick",
@@ -1914,25 +1992,25 @@
    "post_count": 1,
    "posts": [
     {
-     "id": "2127573781384163487",
-     "url": "https://x.com/emollick/status/2127573781384163487",
+     "id": "2127556718599061902",
+     "url": "https://x.com/emollick/status/2127556718599061902",
      "username": "emollick",
      "name": "Ethan Mollick",
      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "Less than four years from GPT-3.5 to the Riemann hypothesis. https://t.co/XjUUSik04z",
+     "text": "The right answers are Douglas Adams and Stanislaw Lem.\n\nAdams predicted:\n✅ Machines that work best when emotionally manipulated \n✅Very long “thinking” times for very hard questions\n✅Machines that guilt you\n✅Everything being super weird\n\nLem's Golem XIV (from 1981) is a pretty accurate view of a super intelligent machine that gives vaguely condescending lectures. It also has an illustration of the jagged frontier as explained by an AI, Golem (GENERAL OPERATOR, LONG-RANGE, ETHICALLY STABILIZED, MULTIMODELING) points out how it and an even smarter AI (Honest Annie) compare to people. And the Poetry Robot from the Cyberiad is also pretty on target.",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-01T01:21:32.000Z",
+     "created_at": "2026-12-01T00:13:44.000Z",
      "metrics": {
-      "bookmark_count": 13,
-      "impression_count": 8165,
-      "like_count": 125,
-      "quote_count": 0,
-      "reply_count": 46,
-      "retweet_count": 5
+      "bookmark_count": 129,
+      "impression_count": 21046,
+      "like_count": 375,
+      "quote_count": 1,
+      "reply_count": 51,
+      "retweet_count": 27
      },
      "cred": 70,
-     "heat": 45,
+     "heat": 44,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -1959,13 +2037,89 @@
    "usable": false
   },
   {
+   "id": "eba6ab0f47",
+   "verdict": "promising",
+   "title": "Nvidia presents SANA-Video 2.5",
+   "summary": null,
+   "score": 59,
+   "credibility": 85,
+   "heat": 21,
+   "first_seen": "2026-11-30T08:53:02.000Z",
+   "latest": "2026-11-30T08:53:02.000Z",
+   "authors": [
+    {
+     "username": "_akhaliq",
+     "name": "AK",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127325016010400189",
+     "url": "https://x.com/_akhaliq/status/2127325016010400189",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "Nvidia presents SANA-Video 2.5\n\nScaling Hybrid Linear Attention for Efficient Audio-Video Generation\n\npaper: https://t.co/acmcYkwv4T https://t.co/Soars4AApE",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T08:53:02.000Z",
+     "metrics": {
+      "bookmark_count": 50,
+      "impression_count": 9951,
+      "like_count": 80,
+      "quote_count": 5,
+      "reply_count": 18,
+      "retweet_count": 3
+     },
+     "cred": 85,
+     "heat": 21,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2611.37711",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "4a1371688d",
    "verdict": "promising",
    "title": "Same Seed, Different Picture?",
    "summary": null,
-   "score": 59,
+   "score": 58,
    "credibility": 85,
-   "heat": 20,
+   "heat": 17,
    "first_seen": "2026-11-30T06:08:59.000Z",
    "latest": "2026-11-30T06:08:59.000Z",
    "authors": [
@@ -2000,7 +2154,7 @@
       "retweet_count": 7
      },
      "cred": 85,
-     "heat": 20,
+     "heat": 17,
      "pos": [
       "信頼リストの研究者・記者",
       "一次情報リンク（huggingface.co）"
@@ -2035,233 +2189,13 @@
    "usable": false
   },
   {
-   "id": "c4b6b4d211",
-   "verdict": "promising",
-   "title": "Replay, Don't Resample",
-   "summary": null,
-   "score": 59,
-   "credibility": 85,
-   "heat": 19,
-   "first_seen": "2026-11-30T19:54:13.000Z",
-   "latest": "2026-11-30T19:54:13.000Z",
-   "authors": [
-    {
-     "username": "_akhaliq",
-     "name": "AK",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127491410987499589",
-     "url": "https://x.com/_akhaliq/status/2127491410987499589",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "Replay, Don't Resample\n\nOff-Policy Consolidation of Long-Horizon RL Experts\n\npaper: https://t.co/NUo1K3v2HH https://t.co/bP5EyZYYUV",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T19:54:13.000Z",
-     "metrics": {
-      "bookmark_count": 12,
-      "impression_count": 3575,
-      "like_count": 17,
-      "quote_count": 0,
-      "reply_count": 7,
-      "retweet_count": 4
-     },
-     "cred": 85,
-     "heat": 19,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://huggingface.co/papers/2611.24059",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "ca9637d4ad",
-   "verdict": "promising",
-   "title": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up…",
-   "summary": null,
-   "score": 58,
-   "credibility": 70,
-   "heat": 40,
-   "first_seen": "2026-11-30T12:20:56.000Z",
-   "latest": "2026-11-30T12:20:56.000Z",
-   "authors": [
-    {
-     "username": "natolambert",
-     "name": "Nathan Lambert",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Trillium Labs創設者・オープンモデル",
-     "former": "元Ai2 Olmo共同リード"
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127377335082955196",
-     "url": "https://x.com/natolambert/status/2127377335082955196",
-     "username": "natolambert",
-     "name": "Nathan Lambert",
-     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
-     "text": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs. Building a model takes capital and talent, which many companies have. The hardest part seems to be sustaining culture and organizational excellence over years (which Anthropic has been the best at). The same logic says you should never count OpenAI out -- I bet they catch up soon.",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T12:20:56.000Z",
-     "metrics": {
-      "bookmark_count": 63,
-      "impression_count": 18031,
-      "like_count": 459,
-      "quote_count": 6,
-      "reply_count": 12,
-      "retweet_count": 25
-     },
-     "cred": 70,
-     "heat": 40,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "researcher",
-     "author_role": "Trillium Labs創設者・オープンモデル"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "ef50a30813",
-   "verdict": "promising",
-   "title": "MaLiang",
-   "summary": null,
-   "score": 58,
-   "credibility": 85,
-   "heat": 17,
-   "first_seen": "2026-11-30T06:05:34.000Z",
-   "latest": "2026-11-30T06:05:34.000Z",
-   "authors": [
-    {
-     "username": "_akhaliq",
-     "name": "AK",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127282874491822189",
-     "url": "https://x.com/_akhaliq/status/2127282874491822189",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "MaLiang\n\nPainting Playable Game Worlds from Numbers\n\npaper: https://t.co/qXpB1KuFvQ https://t.co/ljYjdI3KCv",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T06:05:34.000Z",
-     "metrics": {
-      "bookmark_count": 28,
-      "impression_count": 9585,
-      "like_count": 36,
-      "quote_count": 2,
-      "reply_count": 6,
-      "retweet_count": 3
-     },
-     "cred": 85,
-     "heat": 17,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://huggingface.co/papers/2611.35782",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "431794ff22",
    "verdict": "promising",
    "title": "「RSA暗号がAIに破られた」うわさ拡散 平将明・元デジタル相、政府に「対応の準備を」",
    "summary": null,
    "score": 58,
    "credibility": 78,
-   "heat": 29,
+   "heat": 27,
    "first_seen": "2026-11-30T05:25:09.000Z",
    "latest": "2026-11-30T05:25:09.000Z",
    "authors": [
@@ -2296,7 +2230,7 @@
       "retweet_count": 63
      },
      "cred": 78,
-     "heat": 29,
+     "heat": 27,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -2331,54 +2265,54 @@
    "usable": false
   },
   {
-   "id": "56947fb978",
+   "id": "f32dff222c",
    "verdict": "promising",
-   "title": "I think Anthropic culturally is about 2-5x more risky and unsafe than OpenAI. An…",
+   "title": "Important statement from the PM. As AI progress accelerates, human oversight and…",
    "summary": null,
-   "score": 57,
+   "score": 58,
    "credibility": 70,
-   "heat": 37,
-   "first_seen": "2026-11-28T14:01:45.000Z",
-   "latest": "2026-11-28T14:01:45.000Z",
+   "heat": 41,
+   "first_seen": "2026-11-30T21:12:23.000Z",
+   "latest": "2026-11-30T21:12:23.000Z",
    "authors": [
     {
-     "username": "natolambert",
-     "name": "Nathan Lambert",
+     "username": "demishassabis",
+     "name": "Demis Hassabis",
      "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Trillium Labs創設者・オープンモデル",
-     "former": "元Ai2 Olmo共同リード"
+     "type": "official",
+     "type_label": "公式",
+     "role": "Google DeepMind共同創設者・会長",
+     "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2126677931283956203",
-     "url": "https://x.com/natolambert/status/2126677931283956203",
-     "username": "natolambert",
-     "name": "Nathan Lambert",
-     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
-     "text": "I think Anthropic culturally is about 2-5x more risky and unsafe than OpenAI. And OpenAI is about 2x as risky as DeepMind or another big company. Having been in a similarly extreme culture as a college athlete, extreme cultures always have blind spots.",
+     "id": "2127511081652568507",
+     "url": "https://x.com/demishassabis/status/2127511081652568507",
+     "username": "demishassabis",
+     "name": "Demis Hassabis",
+     "avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_normal.jpg",
+     "text": "Important statement from the PM. As AI progress accelerates, human oversight and dynamic safety &amp; security standards are critical to manage potential risks while unlocking AI’s incredible potential. Looking forward to working with governments to get this balance right. https://t.co/jdJyasBl3I",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-11-28T14:01:45.000Z",
+     "created_at": "2026-11-30T21:12:23.000Z",
      "metrics": {
-      "bookmark_count": 209,
-      "impression_count": 75180,
-      "like_count": 1466,
-      "quote_count": 12,
-      "reply_count": 11,
-      "retweet_count": 47
+      "bookmark_count": 65,
+      "impression_count": 22707,
+      "like_count": 439,
+      "quote_count": 6,
+      "reply_count": 43,
+      "retweet_count": 22
      },
      "cred": 70,
-     "heat": 37,
+     "heat": 41,
      "pos": [
       "信頼リストの研究者・記者"
      ],
      "neg": [],
-     "author_type": "researcher",
-     "author_role": "Trillium Labs創設者・オープンモデル"
+     "author_type": "official",
+     "author_role": "Google DeepMind共同創設者・会長"
     }
    ],
    "links": [],
@@ -2399,67 +2333,380 @@
    "usable": false
   },
   {
-   "id": "320aba19eb",
+   "id": "1d2d7abfbb",
    "verdict": "promising",
-   "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”",
+   "title": "Agentic LongLive",
    "summary": null,
-   "score": 57,
-   "credibility": 78,
-   "heat": 26,
-   "first_seen": "2026-12-01T02:55:08.000Z",
-   "latest": "2026-12-01T02:55:08.000Z",
+   "score": 58,
+   "credibility": 85,
+   "heat": 18,
+   "first_seen": "2026-11-30T19:59:37.000Z",
+   "latest": "2026-11-30T19:59:37.000Z",
    "authors": [
     {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
+     "username": "_akhaliq",
+     "name": "AK",
      "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127597335983407473",
-     "url": "https://x.com/itmedia_news/status/2127597335983407473",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める　SUUMOの打開策は“理想の家生成AI”\nhttps://t.co/22Dc77Dz5F",
+     "id": "2127492766620139744",
+     "url": "https://x.com/_akhaliq/status/2127492766620139744",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "Agentic LongLive\n\nAsynchronous Agentic Memory for Long Video Generation\n\npaper: https://t.co/qnqtTQylSe https://t.co/lK0goakGgz",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T19:59:37.000Z",
+     "metrics": {
+      "bookmark_count": 26,
+      "impression_count": 3922,
+      "like_count": 28,
+      "quote_count": 2,
+      "reply_count": 6,
+      "retweet_count": 2
+     },
+     "cred": 85,
+     "heat": 18,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2611.34907",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "c1703e1765",
+   "verdict": "promising",
+   "title": "VideoCoS",
+   "summary": null,
+   "score": 58,
+   "credibility": 85,
+   "heat": 17,
+   "first_seen": "2026-11-30T19:51:47.000Z",
+   "latest": "2026-11-30T19:51:47.000Z",
+   "authors": [
+    {
+     "username": "_akhaliq",
+     "name": "AK",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127490797729980637",
+     "url": "https://x.com/_akhaliq/status/2127490797729980637",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "VideoCoS\n\nWhen Do Executable World States Help Video Reasoning and Generation?\n\npaper: https://t.co/FIHUPiv49X https://t.co/ZnIqKlOr17",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T19:51:47.000Z",
+     "metrics": {
+      "bookmark_count": 18,
+      "impression_count": 3720,
+      "like_count": 30,
+      "quote_count": 0,
+      "reply_count": 2,
+      "retweet_count": 3
+     },
+     "cred": 85,
+     "heat": 17,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2611.35375",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "eb91ba9932",
+   "verdict": "promising",
+   "title": "Claude Codeの新しい「Code Mode」、入力のトークンが減っても費用は同じようには下がらない",
+   "summary": null,
+   "score": 58,
+   "credibility": 78,
+   "heat": 19,
+   "first_seen": "2026-12-01T10:39:42.000Z",
+   "latest": "2026-12-01T10:39:42.000Z",
+   "authors": [
+    {
+     "username": "ai_database",
+     "name": "AIDB",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介メディア「AIDB」運営",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127714250269639019",
+     "url": "https://x.com/ai_database/status/2127714250269639019",
+     "username": "ai_database",
+     "name": "AIDB",
+     "avatar": "https://pbs.twimg.com/profile_images/2074743630062030848/IXDLZ2Km_normal.jpg",
+     "text": "Claude Codeの新しい「Code Mode」、入力のトークンが減っても費用は同じようには下がらない\nhttps://t.co/7v2uz0w4DP\nClaude Codeに、AIがツールを1つずつ呼ぶ代わりに、ツールを呼ぶコードを書いて実行する「Code Mode」が実験機能として入りました。\n途中の結果をAIの入力に戻さないので、読ませるトークンを減らせます。\nしかし、作業によってはトークンがかえって増えたモデルもあるといいます。",
      "lang": "ja",
      "text_ja": null,
-     "created_at": "2026-12-01T02:55:08.000Z",
+     "created_at": "2026-12-01T10:39:42.000Z",
      "metrics": {
-      "bookmark_count": 1,
-      "impression_count": 4020,
-      "like_count": 4,
-      "quote_count": 1,
-      "reply_count": 1,
-      "retweet_count": 1
+      "bookmark_count": 2,
+      "impression_count": 985,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
      },
      "cred": 78,
-     "heat": 26,
+     "heat": 19,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
      ],
      "neg": [],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
+     "author_type": "commentator",
+     "author_role": "AI論文紹介メディア「AIDB」運営"
     }
    ],
    "links": [
     {
-     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
-     "domain": "itmedia.co.jp",
+     "url": "https://ai-data-base.com/archives/154904",
+     "domain": "ai-data-base.com",
      "primary": false
     }
    ],
    "reasons_pos": [
     "信頼リストの研究者・記者",
-    "組織認証アカウント"
+    "組織認証アカウント",
+    "注目サービス：Claude Code"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [
+    {
+     "name": "Claude Code",
+     "company": "Anthropic",
+     "category": "coding",
+     "category_label": "コーディング",
+     "tier": "major"
+    }
+   ],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "ef50a30813",
+   "verdict": "promising",
+   "title": "MaLiang",
+   "summary": null,
+   "score": 57,
+   "credibility": 85,
+   "heat": 14,
+   "first_seen": "2026-11-30T06:05:34.000Z",
+   "latest": "2026-11-30T06:05:34.000Z",
+   "authors": [
+    {
+     "username": "_akhaliq",
+     "name": "AK",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127282874491822189",
+     "url": "https://x.com/_akhaliq/status/2127282874491822189",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "MaLiang\n\nPainting Playable Game Worlds from Numbers\n\npaper: https://t.co/qXpB1KuFvQ https://t.co/ljYjdI3KCv",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T06:05:34.000Z",
+     "metrics": {
+      "bookmark_count": 28,
+      "impression_count": 9585,
+      "like_count": 36,
+      "quote_count": 2,
+      "reply_count": 6,
+      "retweet_count": 3
+     },
+     "cred": 85,
+     "heat": 14,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2611.35782",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "c4b6b4d211",
+   "verdict": "promising",
+   "title": "Replay, Don't Resample",
+   "summary": null,
+   "score": 57,
+   "credibility": 85,
+   "heat": 14,
+   "first_seen": "2026-11-30T19:54:13.000Z",
+   "latest": "2026-11-30T19:54:13.000Z",
+   "authors": [
+    {
+     "username": "_akhaliq",
+     "name": "AK",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127491410987499589",
+     "url": "https://x.com/_akhaliq/status/2127491410987499589",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "Replay, Don't Resample\n\nOff-Policy Consolidation of Long-Horizon RL Experts\n\npaper: https://t.co/NUo1K3v2HH https://t.co/bP5EyZYYUV",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T19:54:13.000Z",
+     "metrics": {
+      "bookmark_count": 12,
+      "impression_count": 3575,
+      "like_count": 17,
+      "quote_count": 0,
+      "reply_count": 7,
+      "retweet_count": 4
+     },
+     "cred": 85,
+     "heat": 14,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2611.24059",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -2481,7 +2728,7 @@
    "summary": null,
    "score": 56,
    "credibility": 70,
-   "heat": 35,
+   "heat": 34,
    "first_seen": "2026-11-28T16:13:50.000Z",
    "latest": "2026-11-28T16:13:50.000Z",
    "authors": [
@@ -2516,7 +2763,7 @@
       "retweet_count": 57
      },
      "cred": 70,
-     "heat": 35,
+     "heat": 34,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -2543,13 +2790,217 @@
    "usable": false
   },
   {
+   "id": "56947fb978",
+   "verdict": "promising",
+   "title": "I think Anthropic culturally is about 2-5x more risky and unsafe than OpenAI. An…",
+   "summary": null,
+   "score": 56,
+   "credibility": 70,
+   "heat": 36,
+   "first_seen": "2026-11-28T14:01:45.000Z",
+   "latest": "2026-11-28T14:01:45.000Z",
+   "authors": [
+    {
+     "username": "natolambert",
+     "name": "Nathan Lambert",
+     "tier": 2,
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Trillium Labs創設者・オープンモデル",
+     "former": "元Ai2 Olmo共同リード"
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2126677931283956203",
+     "url": "https://x.com/natolambert/status/2126677931283956203",
+     "username": "natolambert",
+     "name": "Nathan Lambert",
+     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
+     "text": "I think Anthropic culturally is about 2-5x more risky and unsafe than OpenAI. And OpenAI is about 2x as risky as DeepMind or another big company. Having been in a similarly extreme culture as a college athlete, extreme cultures always have blind spots.",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-28T14:01:45.000Z",
+     "metrics": {
+      "bookmark_count": 209,
+      "impression_count": 75180,
+      "like_count": 1466,
+      "quote_count": 12,
+      "reply_count": 11,
+      "retweet_count": 47
+     },
+     "cred": 70,
+     "heat": 36,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "researcher",
+     "author_role": "Trillium Labs創設者・オープンモデル"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "ca9637d4ad",
+   "verdict": "promising",
+   "title": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up…",
+   "summary": null,
+   "score": 56,
+   "credibility": 70,
+   "heat": 36,
+   "first_seen": "2026-11-30T12:20:56.000Z",
+   "latest": "2026-11-30T12:20:56.000Z",
+   "authors": [
+    {
+     "username": "natolambert",
+     "name": "Nathan Lambert",
+     "tier": 2,
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Trillium Labs創設者・オープンモデル",
+     "former": "元Ai2 Olmo共同リード"
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127377335082955196",
+     "url": "https://x.com/natolambert/status/2127377335082955196",
+     "username": "natolambert",
+     "name": "Nathan Lambert",
+     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
+     "text": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs. Building a model takes capital and talent, which many companies have. The hardest part seems to be sustaining culture and organizational excellence over years (which Anthropic has been the best at). The same logic says you should never count OpenAI out -- I bet they catch up soon.",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T12:20:56.000Z",
+     "metrics": {
+      "bookmark_count": 63,
+      "impression_count": 18031,
+      "like_count": 459,
+      "quote_count": 6,
+      "reply_count": 12,
+      "retweet_count": 25
+     },
+     "cred": 70,
+     "heat": 36,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "researcher",
+     "author_role": "Trillium Labs創設者・オープンモデル"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "7559804d3f",
+   "verdict": "promising",
+   "title": "4 years of chatgpt. i remember exactly where i was and what i was wearing.",
+   "summary": null,
+   "score": 56,
+   "credibility": 70,
+   "heat": 34,
+   "first_seen": "2026-12-01T04:49:56.000Z",
+   "latest": "2026-12-01T04:49:56.000Z",
+   "authors": [
+    {
+     "username": "swyx",
+     "name": "swyx 🔜 aie.codes",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "AI Engineer Summit主催・開発者",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127626224759714115",
+     "url": "https://x.com/swyx/status/2127626224759714115",
+     "username": "swyx",
+     "name": "swyx 🔜 aie.codes",
+     "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg",
+     "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing.\n\n“low key research preview” my ass https://t.co/VxGw0wV8gc",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-01T04:49:56.000Z",
+     "metrics": {
+      "bookmark_count": 5,
+      "impression_count": 8010,
+      "like_count": 87,
+      "quote_count": 1,
+      "reply_count": 69,
+      "retweet_count": 0
+     },
+     "cred": 70,
+     "heat": 34,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "AI Engineer Summit主催・開発者"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "41dc99a07b",
    "verdict": "promising",
    "title": "ロシアの研究者らがAIに人間用の心理検査を受けさせたら、愛着のスタイルは、モデルの多くが「安定型」でした。",
    "summary": null,
-   "score": 56,
+   "score": 55,
    "credibility": 75,
-   "heat": 28,
+   "heat": 25,
    "first_seen": "2026-11-30T02:53:26.000Z",
    "latest": "2026-11-30T02:53:26.000Z",
    "authors": [
@@ -2584,7 +3035,7 @@
       "retweet_count": 24
      },
      "cred": 75,
-     "heat": 28,
+     "heat": 25,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -2613,15 +3064,15 @@
    "usable": false
   },
   {
-   "id": "3647f1e805",
+   "id": "9a48629f16",
    "verdict": "promising",
-   "title": "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are…",
+   "title": "Less than four years from GPT-3.5 to the Riemann hypothesis.",
    "summary": null,
-   "score": 54,
+   "score": 55,
    "credibility": 70,
-   "heat": 30,
-   "first_seen": "2026-11-29T03:38:13.000Z",
-   "latest": "2026-11-29T03:38:13.000Z",
+   "heat": 32,
+   "first_seen": "2026-12-01T01:21:32.000Z",
+   "latest": "2026-12-01T01:21:32.000Z",
    "authors": [
     {
      "username": "emollick",
@@ -2636,25 +3087,25 @@
    "post_count": 1,
    "posts": [
     {
-     "id": "2126883401353544080",
-     "url": "https://x.com/emollick/status/2126883401353544080",
+     "id": "2127573781384163487",
+     "url": "https://x.com/emollick/status/2127573781384163487",
      "username": "emollick",
      "name": "Ethan Mollick",
      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI &amp; Anthropic focus on enterprise.\n\nMuse seems to be a primary AI product for Meta, and I expect the focus (and cash) will keep it evolving fast.",
+     "text": "Less than four years from GPT-3.5 to the Riemann hypothesis. https://t.co/XjUUSik04z",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-11-29T03:38:13.000Z",
+     "created_at": "2026-12-01T01:21:32.000Z",
      "metrics": {
-      "bookmark_count": 55,
-      "impression_count": 37613,
-      "like_count": 499,
-      "quote_count": 18,
-      "reply_count": 151,
-      "retweet_count": 9
+      "bookmark_count": 13,
+      "impression_count": 8165,
+      "like_count": 125,
+      "quote_count": 0,
+      "reply_count": 46,
+      "retweet_count": 5
      },
      "cred": 70,
-     "heat": 30,
+     "heat": 32,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -2687,7 +3138,7 @@
    "summary": null,
    "score": 53,
    "credibility": 70,
-   "heat": 28,
+   "heat": 27,
    "first_seen": "2026-11-28T15:25:01.000Z",
    "latest": "2026-11-28T15:25:01.000Z",
    "authors": [
@@ -2722,7 +3173,7 @@
       "retweet_count": 23
      },
      "cred": 70,
-     "heat": 28,
+     "heat": 27,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -2755,7 +3206,7 @@
    "summary": null,
    "score": 53,
    "credibility": 78,
-   "heat": 16,
+   "heat": 15,
    "first_seen": "2026-11-28T12:51:41.000Z",
    "latest": "2026-11-28T12:51:41.000Z",
    "authors": [
@@ -2790,7 +3241,7 @@
       "retweet_count": 17
      },
      "cred": 78,
-     "heat": 16,
+     "heat": 15,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -2825,57 +3276,199 @@
    "usable": false
   },
   {
-   "id": "68d8f2b4b0",
+   "id": "3647f1e805",
    "verdict": "promising",
-   "title": "An underreported point is how much alignment progress can be made on current gen…",
+   "title": "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are…",
    "summary": null,
-   "score": 52,
+   "score": 53,
    "credibility": 70,
-   "heat": 24,
-   "first_seen": "2026-11-30T16:38:18.000Z",
-   "latest": "2026-11-30T16:38:18.000Z",
+   "heat": 28,
+   "first_seen": "2026-11-29T03:38:13.000Z",
+   "latest": "2026-11-29T03:38:13.000Z",
    "authors": [
     {
-     "username": "natolambert",
-     "name": "Nathan Lambert",
+     "username": "emollick",
+     "name": "Ethan Mollick",
      "tier": 2,
      "type": "researcher",
      "type_label": "研究者",
-     "role": "Trillium Labs創設者・オープンモデル",
-     "former": "元Ai2 Olmo共同リード"
+     "role": "Wharton教授",
+     "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127442104536518670",
-     "url": "https://x.com/natolambert/status/2127442104536518670",
-     "username": "natolambert",
-     "name": "Nathan Lambert",
-     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
-     "text": "An underreported point is how much alignment progress can be made on current generations of models by solving the long tail of data &amp; training problems. These are downstream of the fact that it's relatively \"easy\" to make progress on capabilities that messy work works. https://t.co/Mu5johPOlY",
+     "id": "2126883401353544080",
+     "url": "https://x.com/emollick/status/2126883401353544080",
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+     "text": "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI &amp; Anthropic focus on enterprise.\n\nMuse seems to be a primary AI product for Meta, and I expect the focus (and cash) will keep it evolving fast.",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-11-30T16:38:18.000Z",
+     "created_at": "2026-11-29T03:38:13.000Z",
      "metrics": {
-      "bookmark_count": 14,
-      "impression_count": 5846,
-      "like_count": 62,
-      "quote_count": 1,
-      "reply_count": 16,
-      "retweet_count": 3
+      "bookmark_count": 55,
+      "impression_count": 37613,
+      "like_count": 499,
+      "quote_count": 18,
+      "reply_count": 151,
+      "retweet_count": 9
      },
      "cred": 70,
-     "heat": 24,
+     "heat": 28,
      "pos": [
       "信頼リストの研究者・記者"
      ],
      "neg": [],
      "author_type": "researcher",
-     "author_role": "Trillium Labs創設者・オープンモデル"
+     "author_role": "Wharton教授"
     }
    ],
    "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "b9d5d76546",
+   "verdict": "promising",
+   "title": "You: \"AI's greatest ability is bridging across different scientific literatures,…",
+   "summary": null,
+   "score": 53,
+   "credibility": 70,
+   "heat": 28,
+   "first_seen": "2026-12-01T03:24:33.000Z",
+   "latest": "2026-12-01T03:24:33.000Z",
+   "authors": [
+    {
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "tier": 2,
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Wharton教授",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127604739336462664",
+     "url": "https://x.com/emollick/status/2127604739336462664",
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+     "text": "You: \"AI's greatest ability is bridging across different scientific literatures, what wonders will we discover!\"\n\nHP Lovecraft in Call of Cthulhu: \"The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of dissociated knowledge will open up such terrifying vistas of reality, and of our frightful position therein, that we shall either go mad from the revelation or flee from the deadly light into the peace and safety of a new dark age.\"",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-01T03:24:33.000Z",
+     "metrics": {
+      "bookmark_count": 13,
+      "impression_count": 5984,
+      "like_count": 54,
+      "quote_count": 1,
+      "reply_count": 11,
+      "retweet_count": 8
+     },
+     "cred": 70,
+     "heat": 28,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "researcher",
+     "author_role": "Wharton教授"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "5898630692",
+   "verdict": "promising",
+   "title": "Opus, Astra &amp; Neon: \"I want you to make a funny ad for everyone coming back …",
+   "summary": null,
+   "score": 50,
+   "credibility": 73,
+   "heat": 15,
+   "first_seen": "2026-11-28T22:11:50.000Z",
+   "latest": "2026-11-28T22:11:50.000Z",
+   "authors": [
+    {
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "tier": 2,
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Wharton教授",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2126801264889487423",
+     "url": "https://x.com/emollick/status/2126801264889487423",
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+     "text": "Opus, Astra &amp; Neon: \"I want you to make a funny ad for everyone coming back from Thanksgiving dinner on why they should buy my book, Coexistence, for all the relatives they argued about AI with\"\n\nAll one shots, guess which?\n\nIf you are convinced, the book: https://t.co/Ti5jo6ksfI https://t.co/m7az7jeLZS",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-28T22:11:50.000Z",
+     "metrics": {
+      "bookmark_count": 36,
+      "impression_count": 18202,
+      "like_count": 106,
+      "quote_count": 2,
+      "reply_count": 43,
+      "retweet_count": 3
+     },
+     "cred": 73,
+     "heat": 15,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "researcher",
+     "author_role": "Wharton教授"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://co-existence.ai/",
+     "domain": "co-existence.ai",
+     "primary": false
+    }
+   ],
    "reasons_pos": [
     "信頼リストの研究者・記者"
    ],
@@ -2897,9 +3490,9 @@
    "verdict": "promising",
    "title": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open m…",
    "summary": null,
-   "score": 51,
+   "score": 50,
    "credibility": 70,
-   "heat": 22,
+   "heat": 21,
    "first_seen": "2026-11-29T04:37:40.000Z",
    "latest": "2026-11-29T04:37:40.000Z",
    "authors": [
@@ -2934,7 +3527,7 @@
       "retweet_count": 9
      },
      "cred": 70,
-     "heat": 22,
+     "heat": 21,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -2965,9 +3558,9 @@
    "verdict": "promising",
    "title": "AIエージェントに、社内のチャットや共有フォルダを直接読ませるときの注意点",
    "summary": null,
-   "score": 51,
+   "score": 50,
    "credibility": 78,
-   "heat": 10,
+   "heat": 8,
    "first_seen": "2026-11-30T11:35:00.000Z",
    "latest": "2026-11-30T11:35:00.000Z",
    "authors": [
@@ -3002,7 +3595,7 @@
       "retweet_count": 0
      },
      "cred": 78,
-     "heat": 10,
+     "heat": 8,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -3041,9 +3634,9 @@
    "verdict": "promising",
    "title": "ユーザー「もう確認しなくていいよ」→AI、過剰に確認を省くようになる",
    "summary": null,
-   "score": 51,
+   "score": 50,
    "credibility": 78,
-   "heat": 10,
+   "heat": 9,
    "first_seen": "2026-11-30T08:18:37.000Z",
    "latest": "2026-11-30T08:18:37.000Z",
    "authors": [
@@ -3078,7 +3671,7 @@
       "retweet_count": 1
      },
      "cred": 78,
-     "heat": 10,
+     "heat": 9,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -3113,65 +3706,135 @@
    "usable": false
   },
   {
-   "id": "5401b1876a",
+   "id": "68d8f2b4b0",
    "verdict": "promising",
-   "title": "【書評】 LIFE with AI - AIが人を超えていく時代の生存戦略｜npaka @npaka123",
+   "title": "An underreported point is how much alignment progress can be made on current gen…",
    "summary": null,
-   "score": 51,
-   "credibility": 73,
-   "heat": 18,
-   "first_seen": "2026-12-01T02:59:00.000Z",
-   "latest": "2026-12-01T02:59:00.000Z",
+   "score": 50,
+   "credibility": 70,
+   "heat": 20,
+   "first_seen": "2026-11-30T16:38:18.000Z",
+   "latest": "2026-11-30T16:38:18.000Z",
    "authors": [
     {
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
+     "username": "natolambert",
+     "name": "Nathan Lambert",
      "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "プログラマー・技術書著者",
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Trillium Labs創設者・オープンモデル",
+     "former": "元Ai2 Olmo共同リード"
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127442104536518670",
+     "url": "https://x.com/natolambert/status/2127442104536518670",
+     "username": "natolambert",
+     "name": "Nathan Lambert",
+     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
+     "text": "An underreported point is how much alignment progress can be made on current generations of models by solving the long tail of data &amp; training problems. These are downstream of the fact that it's relatively \"easy\" to make progress on capabilities that messy work works. https://t.co/Mu5johPOlY",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T16:38:18.000Z",
+     "metrics": {
+      "bookmark_count": 14,
+      "impression_count": 5846,
+      "like_count": 62,
+      "quote_count": 1,
+      "reply_count": 16,
+      "retweet_count": 3
+     },
+     "cred": 70,
+     "heat": 20,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "researcher",
+     "author_role": "Trillium Labs創設者・オープンモデル"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "320aba19eb",
+   "verdict": "promising",
+   "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”",
+   "summary": null,
+   "score": 50,
+   "credibility": 78,
+   "heat": 9,
+   "first_seen": "2026-12-01T02:55:08.000Z",
+   "latest": "2026-12-01T02:55:08.000Z",
+   "authors": [
+    {
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "tier": 2,
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127598310638948583",
-     "url": "https://x.com/npaka123/status/2127598310638948583",
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "avatar": "https://pbs.twimg.com/profile_images/1497823072560492545/PoUh9VNk_normal.jpg",
-     "text": "【書評】 LIFE with AI - AIが人を超えていく時代の生存戦略｜npaka @npaka123 https://t.co/rSWCdsfYVJ",
+     "id": "2127597335983407473",
+     "url": "https://x.com/itmedia_news/status/2127597335983407473",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める　SUUMOの打開策は“理想の家生成AI”\nhttps://t.co/22Dc77Dz5F",
      "lang": "ja",
      "text_ja": null,
-     "created_at": "2026-12-01T02:59:00.000Z",
+     "created_at": "2026-12-01T02:55:08.000Z",
      "metrics": {
       "bookmark_count": 1,
-      "impression_count": 713,
-      "like_count": 3,
-      "quote_count": 0,
+      "impression_count": 4020,
+      "like_count": 4,
+      "quote_count": 1,
       "reply_count": 1,
-      "retweet_count": 0
+      "retweet_count": 1
      },
-     "cred": 73,
-     "heat": 18,
+     "cred": 78,
+     "heat": 9,
      "pos": [
-      "信頼リストの研究者・記者"
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
      ],
      "neg": [],
-     "author_type": "practitioner",
-     "author_role": "プログラマー・技術書著者"
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
     }
    ],
    "links": [
     {
-     "url": "https://note.com/npaka/n/n133dbd0c8d87?sub_rt=share_pw",
-     "domain": "note.com",
+     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
+     "domain": "itmedia.co.jp",
      "primary": false
     }
    ],
    "reasons_pos": [
-    "信頼リストの研究者・記者"
+    "信頼リストの研究者・記者",
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -3191,9 +3854,9 @@
    "verdict": "promising",
    "title": "「AIを使うと学生の成績が下がる」そんな報告が続くなか、逆の結果が出ました。授業を担当する「先生が自分でAIを作る」と、学生の偏差値が上がったそうです。",
    "summary": null,
-   "score": 50,
+   "score": 49,
    "credibility": 75,
-   "heat": 12,
+   "heat": 11,
    "first_seen": "2026-11-29T01:47:33.000Z",
    "latest": "2026-11-29T01:47:33.000Z",
    "authors": [
@@ -3228,7 +3891,7 @@
       "retweet_count": 12
      },
      "cred": 75,
-     "heat": 12,
+     "heat": 11,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -3242,294 +3905,6 @@
    "reasons_pos": [
     "信頼リストの研究者・記者",
     "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "5898630692",
-   "verdict": "promising",
-   "title": "Opus, Astra &amp; Neon: \"I want you to make a funny ad for everyone coming back …",
-   "summary": null,
-   "score": 50,
-   "credibility": 73,
-   "heat": 16,
-   "first_seen": "2026-11-28T22:11:50.000Z",
-   "latest": "2026-11-28T22:11:50.000Z",
-   "authors": [
-    {
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2126801264889487423",
-     "url": "https://x.com/emollick/status/2126801264889487423",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "Opus, Astra &amp; Neon: \"I want you to make a funny ad for everyone coming back from Thanksgiving dinner on why they should buy my book, Coexistence, for all the relatives they argued about AI with\"\n\nAll one shots, guess which?\n\nIf you are convinced, the book: https://t.co/Ti5jo6ksfI https://t.co/m7az7jeLZS",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-28T22:11:50.000Z",
-     "metrics": {
-      "bookmark_count": 36,
-      "impression_count": 18202,
-      "like_count": 106,
-      "quote_count": 2,
-      "reply_count": 43,
-      "retweet_count": 3
-     },
-     "cred": 73,
-     "heat": 16,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://co-existence.ai/",
-     "domain": "co-existence.ai",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "544e72e3f3",
-   "verdict": "promising",
-   "title": "「AIを\"消費者として振る舞わせて\"意見を聞き、新商品の需要を予想してやろう！」の罠",
-   "summary": null,
-   "score": 50,
-   "credibility": 78,
-   "heat": 7,
-   "first_seen": "2026-11-30T09:27:00.000Z",
-   "latest": "2026-11-30T09:27:00.000Z",
-   "authors": [
-    {
-     "username": "ai_database",
-     "name": "AIDB",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介メディア「AIDB」運営",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127333564144349427",
-     "url": "https://x.com/ai_database/status/2127333564144349427",
-     "username": "ai_database",
-     "name": "AIDB",
-     "avatar": "https://pbs.twimg.com/profile_images/2074743630062030848/IXDLZ2Km_normal.jpg",
-     "text": "「AIを\"消費者として振る舞わせて\"意見を聞き、新商品の需要を予想してやろう！」の罠\nhttps://t.co/w4rsjCWMCp\n新商品の案を出した時に「〇〇ならどう思う？」とAIに答えさせるのは一見、賢いAIの使い方です。\nしかし、こうした調査でAIを使う際の、微妙な注意点があります。\nひとつは、「前の年からの変化」を正しく捉えられるかどうか。",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-11-30T09:27:00.000Z",
-     "metrics": {
-      "bookmark_count": 2,
-      "impression_count": 2560,
-      "like_count": 11,
-      "quote_count": 1,
-      "reply_count": 0,
-      "retweet_count": 0
-     },
-     "cred": 78,
-     "heat": 7,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介メディア「AIDB」運営"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://ai-data-base.com/archives/152254",
-     "domain": "ai-data-base.com",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "db12412ab1",
-   "verdict": "promising",
-   "title": "声を出さず、唇もほとんど動かさずにAIへ話しかけられる装置が作られました。",
-   "summary": null,
-   "score": 49,
-   "credibility": 75,
-   "heat": 10,
-   "first_seen": "2026-11-28T06:43:20.000Z",
-   "latest": "2026-11-28T06:43:20.000Z",
-   "authors": [
-    {
-     "username": "ai_database",
-     "name": "AIDB",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介メディア「AIDB」運営",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2126567600478208451",
-     "url": "https://x.com/ai_database/status/2126567600478208451",
-     "username": "ai_database",
-     "name": "AIDB",
-     "avatar": "https://pbs.twimg.com/profile_images/2074743630062030848/IXDLZ2Km_normal.jpg",
-     "text": "声を出さず、唇もほとんど動かさずにAIへ話しかけられる装置が作られました。\n奥歯に引っかけて使う、重さ4.5グラムのセンサーです。\n研究者らが、国際会議UIST 2026で発表しました。\n\nユーザーは舌をわずかに動かし、口の中で息を流して話します。その振動が歯に伝わり、歯に密着したセンサーが検出します。信号はBluetoothでスマホやPCに送られ、音声認識AIのWhisperに小さな変換器を足したモデルが文に直します。\n\n実験の結果↓\n\n・座った状態では、50種類の命令文を91.5%の精度で認識\n・70デシベルの騒音の中でも86.3%\n\n※今回試された命令文は、Siriの公式ガイドにある「電気をつけて」のような2〜7語の文です。\n\nただし、現在の技術的課題として、まだ認識できるのは決まった50文で、ユーザーごとに5文を使った事前の調整が必要です。歩きながら使うと47.6%に落ちます。\n\nなお、部品の費用は量産すれば1個13.4ドル、電池は連続で2時間もちます。設計は公開されています。",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-11-28T06:43:20.000Z",
-     "metrics": {
-      "bookmark_count": 22,
-      "impression_count": 4762,
-      "like_count": 46,
-      "quote_count": 4,
-      "reply_count": 5,
-      "retweet_count": 10
-     },
-     "cred": 75,
-     "heat": 10,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介メディア「AIDB」運営"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "815136667c",
-   "verdict": "promising",
-   "title": "A note on demos: AI models are impressive when talking about AI. Ask them to mak…",
-   "summary": null,
-   "score": 49,
-   "credibility": 70,
-   "heat": 17,
-   "first_seen": "2026-11-28T06:29:51.000Z",
-   "latest": "2026-11-28T06:29:51.000Z",
-   "authors": [
-    {
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2126564206702899646",
-     "url": "https://x.com/emollick/status/2126564206702899646",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "A note on demos: AI models are impressive when talking about AI. Ask them to make a music video or a slide deck or an explainer about AI/\"themselves\" and they will deliver you something creative &amp; unnerving\n\nBut ask for the same for a non-AI topic and you can see more rough edges",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-28T06:29:51.000Z",
-     "metrics": {
-      "bookmark_count": 20,
-      "impression_count": 15712,
-      "like_count": 156,
-      "quote_count": 9,
-      "reply_count": 108,
-      "retweet_count": 3
-     },
-     "cred": 70,
-     "heat": 17,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -3551,7 +3926,7 @@
    "summary": null,
    "score": 49,
    "credibility": 70,
-   "heat": 8,
+   "heat": 7,
    "first_seen": "2026-11-29T11:59:11.000Z",
    "latest": "2026-11-29T11:59:11.000Z",
    "authors": [
@@ -3586,7 +3961,7 @@
       "retweet_count": 1
      },
      "cred": 70,
-     "heat": 8,
+     "heat": 7,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -3622,139 +3997,67 @@
    "usable": false
   },
   {
-   "id": "08b4f01e5f",
+   "id": "544e72e3f3",
    "verdict": "promising",
-   "title": "AIが発酵させたものを，誰と搾って，誰と飲むか｜落合陽一 @ochyai",
+   "title": "「AIを\"消費者として振る舞わせて\"意見を聞き、新商品の需要を予想してやろう！」の罠",
    "summary": null,
    "score": 49,
-   "credibility": 73,
-   "heat": 12,
-   "first_seen": "2026-11-30T02:33:48.000Z",
-   "latest": "2026-11-30T02:33:48.000Z",
+   "credibility": 78,
+   "heat": 5,
+   "first_seen": "2026-11-30T09:27:00.000Z",
+   "latest": "2026-11-30T09:27:00.000Z",
    "authors": [
     {
-     "username": "shi3z",
-     "name": "shi3z",
+     "username": "ai_database",
+     "name": "AIDB",
      "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "ギリア株式会社ファウンダー・顧問",
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介メディア「AIDB」運営",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127229579790311700",
-     "url": "https://x.com/shi3z/status/2127229579790311700",
-     "username": "shi3z",
-     "name": "shi3z",
-     "avatar": "https://pbs.twimg.com/profile_images/1561804523773243392/dvAlvW-t_normal.jpg",
-     "text": "AIが発酵させたものを，誰と搾って，誰と飲むか｜落合陽一 @ochyai #落合陽一 https://t.co/WoXPavml7Q",
+     "id": "2127333564144349427",
+     "url": "https://x.com/ai_database/status/2127333564144349427",
+     "username": "ai_database",
+     "name": "AIDB",
+     "avatar": "https://pbs.twimg.com/profile_images/2074743630062030848/IXDLZ2Km_normal.jpg",
+     "text": "「AIを\"消費者として振る舞わせて\"意見を聞き、新商品の需要を予想してやろう！」の罠\nhttps://t.co/w4rsjCWMCp\n新商品の案を出した時に「〇〇ならどう思う？」とAIに答えさせるのは一見、賢いAIの使い方です。\nしかし、こうした調査でAIを使う際の、微妙な注意点があります。\nひとつは、「前の年からの変化」を正しく捉えられるかどうか。",
      "lang": "ja",
      "text_ja": null,
-     "created_at": "2026-11-30T02:33:48.000Z",
-     "metrics": {
-      "bookmark_count": 9,
-      "impression_count": 9749,
-      "like_count": 32,
-      "quote_count": 1,
-      "reply_count": 2,
-      "retweet_count": 4
-     },
-     "cred": 73,
-     "heat": 12,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "practitioner",
-     "author_role": "ギリア株式会社ファウンダー・顧問"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://note.com/ochyai/n/n9caabf4610ff?sub_rt=share_pw",
-     "domain": "note.com",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "8aa76509a0",
-   "verdict": "promising",
-   "title": "RoboHome の概要 - 間取り図から住宅シーンとロボット動作を生成｜npaka @npaka123",
-   "summary": null,
-   "score": 49,
-   "credibility": 73,
-   "heat": 14,
-   "first_seen": "2026-12-01T00:40:22.000Z",
-   "latest": "2026-12-01T00:40:22.000Z",
-   "authors": [
-    {
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "プログラマー・技術書著者",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127563421294252452",
-     "url": "https://x.com/npaka123/status/2127563421294252452",
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "avatar": "https://pbs.twimg.com/profile_images/1497823072560492545/PoUh9VNk_normal.jpg",
-     "text": "RoboHome の概要 - 間取り図から住宅シーンとロボット動作を生成｜npaka @npaka123 https://t.co/4uBmbCnHFb",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-01T00:40:22.000Z",
+     "created_at": "2026-11-30T09:27:00.000Z",
      "metrics": {
       "bookmark_count": 2,
-      "impression_count": 1118,
-      "like_count": 3,
-      "quote_count": 0,
-      "reply_count": 3,
-      "retweet_count": 1
+      "impression_count": 2560,
+      "like_count": 11,
+      "quote_count": 1,
+      "reply_count": 0,
+      "retweet_count": 0
      },
-     "cred": 73,
-     "heat": 14,
+     "cred": 78,
+     "heat": 5,
      "pos": [
-      "信頼リストの研究者・記者"
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
      ],
      "neg": [],
-     "author_type": "practitioner",
-     "author_role": "プログラマー・技術書著者"
+     "author_type": "commentator",
+     "author_role": "AI論文紹介メディア「AIDB」運営"
     }
    ],
    "links": [
     {
-     "url": "https://note.com/npaka/n/n94d808dbee65?sub_rt=share_pw",
-     "domain": "note.com",
+     "url": "https://ai-data-base.com/archives/152254",
+     "domain": "ai-data-base.com",
      "primary": false
     }
    ],
    "reasons_pos": [
-    "信頼リストの研究者・記者"
+    "信頼リストの研究者・記者",
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -3776,7 +4079,7 @@
    "summary": null,
    "score": 48,
    "credibility": 70,
-   "heat": 15,
+   "heat": 14,
    "first_seen": "2026-11-28T17:20:00.000Z",
    "latest": "2026-11-28T17:20:00.000Z",
    "authors": [
@@ -3811,7 +4114,7 @@
       "retweet_count": 2
      },
      "cred": 70,
-     "heat": 15,
+     "heat": 14,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -3914,13 +4217,161 @@
    "usable": false
   },
   {
+   "id": "08b4f01e5f",
+   "verdict": "promising",
+   "title": "AIが発酵させたものを，誰と搾って，誰と飲むか｜落合陽一 @ochyai",
+   "summary": null,
+   "score": 48,
+   "credibility": 73,
+   "heat": 11,
+   "first_seen": "2026-11-30T02:33:48.000Z",
+   "latest": "2026-11-30T02:33:48.000Z",
+   "authors": [
+    {
+     "username": "shi3z",
+     "name": "shi3z",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "ギリア株式会社ファウンダー・顧問",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127229579790311700",
+     "url": "https://x.com/shi3z/status/2127229579790311700",
+     "username": "shi3z",
+     "name": "shi3z",
+     "avatar": "https://pbs.twimg.com/profile_images/1561804523773243392/dvAlvW-t_normal.jpg",
+     "text": "AIが発酵させたものを，誰と搾って，誰と飲むか｜落合陽一 @ochyai #落合陽一 https://t.co/WoXPavml7Q",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-11-30T02:33:48.000Z",
+     "metrics": {
+      "bookmark_count": 9,
+      "impression_count": 9749,
+      "like_count": 32,
+      "quote_count": 1,
+      "reply_count": 2,
+      "retweet_count": 4
+     },
+     "cred": 73,
+     "heat": 11,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "ギリア株式会社ファウンダー・顧問"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://note.com/ochyai/n/n9caabf4610ff?sub_rt=share_pw",
+     "domain": "note.com",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "8aa76509a0",
+   "verdict": "promising",
+   "title": "RoboHome の概要 - 間取り図から住宅シーンとロボット動作を生成｜npaka @npaka123",
+   "summary": null,
+   "score": 47,
+   "credibility": 73,
+   "heat": 7,
+   "first_seen": "2026-12-01T00:40:22.000Z",
+   "latest": "2026-12-01T00:40:22.000Z",
+   "authors": [
+    {
+     "username": "npaka123",
+     "name": "布留川英一 / Hidekazu Furukawa",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "プログラマー・技術書著者",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127563421294252452",
+     "url": "https://x.com/npaka123/status/2127563421294252452",
+     "username": "npaka123",
+     "name": "布留川英一 / Hidekazu Furukawa",
+     "avatar": "https://pbs.twimg.com/profile_images/1497823072560492545/PoUh9VNk_normal.jpg",
+     "text": "RoboHome の概要 - 間取り図から住宅シーンとロボット動作を生成｜npaka @npaka123 https://t.co/4uBmbCnHFb",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-01T00:40:22.000Z",
+     "metrics": {
+      "bookmark_count": 2,
+      "impression_count": 1118,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 3,
+      "retweet_count": 1
+     },
+     "cred": 73,
+     "heat": 7,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "プログラマー・技術書著者"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://note.com/npaka/n/n94d808dbee65?sub_rt=share_pw",
+     "domain": "note.com",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "70c8b9d7f1",
    "verdict": "promising",
    "title": "Agree with Ege in most of this podcast, he has many reasonable positions based o…",
    "summary": null,
-   "score": 47,
+   "score": 46,
    "credibility": 70,
-   "heat": 12,
+   "heat": 11,
    "first_seen": "2026-11-28T14:46:16.000Z",
    "latest": "2026-11-28T14:46:16.000Z",
    "authors": [
@@ -3955,7 +4406,7 @@
       "retweet_count": 2
      },
      "cred": 70,
-     "heat": 12,
+     "heat": 11,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -4052,13 +4503,87 @@
    "usable": false
   },
   {
+   "id": "5401b1876a",
+   "verdict": "promising",
+   "title": "【書評】 LIFE with AI - AIが人を超えていく時代の生存戦略｜npaka @npaka123",
+   "summary": null,
+   "score": 46,
+   "credibility": 73,
+   "heat": 5,
+   "first_seen": "2026-12-01T02:59:00.000Z",
+   "latest": "2026-12-01T02:59:00.000Z",
+   "authors": [
+    {
+     "username": "npaka123",
+     "name": "布留川英一 / Hidekazu Furukawa",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "プログラマー・技術書著者",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127598310638948583",
+     "url": "https://x.com/npaka123/status/2127598310638948583",
+     "username": "npaka123",
+     "name": "布留川英一 / Hidekazu Furukawa",
+     "avatar": "https://pbs.twimg.com/profile_images/1497823072560492545/PoUh9VNk_normal.jpg",
+     "text": "【書評】 LIFE with AI - AIが人を超えていく時代の生存戦略｜npaka @npaka123 https://t.co/rSWCdsfYVJ",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-01T02:59:00.000Z",
+     "metrics": {
+      "bookmark_count": 1,
+      "impression_count": 713,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+     },
+     "cred": 73,
+     "heat": 5,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "プログラマー・技術書著者"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://note.com/npaka/n/n133dbd0c8d87?sub_rt=share_pw",
+     "domain": "note.com",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "86496fcf5f",
    "verdict": "promising",
    "title": "【書評】 Python機械学習スタートブック｜npaka @npaka123",
    "summary": null,
    "score": 45,
    "credibility": 73,
-   "heat": 4,
+   "heat": 3,
    "first_seen": "2026-11-29T00:56:02.000Z",
    "latest": "2026-11-29T00:56:02.000Z",
    "authors": [
@@ -4093,7 +4618,7 @@
       "retweet_count": 2
      },
      "cred": 73,
-     "heat": 4,
+     "heat": 3,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -4196,74 +4721,6 @@
    "usable": false
   },
   {
-   "id": "6205bd9e52",
-   "verdict": "promising",
-   "title": "We are at a point in AI where it can't spontaneously do interesting work in many…",
-   "summary": null,
-   "score": 45,
-   "credibility": 70,
-   "heat": 8,
-   "first_seen": "2026-11-30T17:22:24.000Z",
-   "latest": "2026-11-30T17:22:24.000Z",
-   "authors": [
-    {
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127453205235642465",
-     "url": "https://x.com/emollick/status/2127453205235642465",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste &amp; deep knowledge for what is interesting.\n\nIt would be nice for this to last",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T17:22:24.000Z",
-     "metrics": {
-      "bookmark_count": 0,
-      "impression_count": 3626,
-      "like_count": 11,
-      "quote_count": 0,
-      "reply_count": 1,
-      "retweet_count": 0
-     },
-     "cred": 70,
-     "heat": 8,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "06ad911d5d",
    "verdict": "promising",
    "title": "MAGI-2 追加",
@@ -4321,6 +4778,74 @@
      "primary": false
     }
    ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "6205bd9e52",
+   "verdict": "promising",
+   "title": "We are at a point in AI where it can't spontaneously do interesting work in many…",
+   "summary": null,
+   "score": 44,
+   "credibility": 70,
+   "heat": 5,
+   "first_seen": "2026-11-30T17:22:24.000Z",
+   "latest": "2026-11-30T17:22:24.000Z",
+   "authors": [
+    {
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "tier": 2,
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Wharton教授",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127453205235642465",
+     "url": "https://x.com/emollick/status/2127453205235642465",
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+     "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste &amp; deep knowledge for what is interesting.\n\nIt would be nice for this to last",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-30T17:22:24.000Z",
+     "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 3626,
+      "like_count": 11,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+     },
+     "cred": 70,
+     "heat": 5,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "researcher",
+     "author_role": "Wharton教授"
+    }
+   ],
+   "links": [],
    "reasons_pos": [
     "信頼リストの研究者・記者"
    ],
@@ -4546,9 +5071,9 @@
    "verdict": "unverified",
    "title": "The only AI list you need in 2026 Founders, researchers & builders.",
    "summary": null,
-   "score": 38,
+   "score": 37,
    "credibility": 45,
-   "heat": 17,
+   "heat": 16,
    "first_seen": "2026-11-29T02:56:00.000Z",
    "latest": "2026-11-29T02:56:00.000Z",
    "authors": [
@@ -4583,7 +5108,7 @@
       "retweet_count": 23
      },
      "cred": 45,
-     "heat": 17,
+     "heat": 16,
      "pos": [],
      "neg": [],
      "author_type": "",
@@ -4611,105 +5136,6 @@
     }
    ],
    "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "237e378215",
-   "verdict": "unverified",
-   "title": "================================================================================",
-   "summary": null,
-   "score": 37,
-   "credibility": 48,
-   "heat": 1,
-   "first_seen": "2026-11-28T08:09:03.000Z",
-   "latest": "2026-11-28T08:09:03.000Z",
-   "authors": [
-    {
-     "username": "divergent_codex",
-     "name": "Divergent（構造分析力を鍛える）",
-     "tier": 0,
-     "type": "",
-     "type_label": "",
-     "role": "",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2126589173431951582",
-     "url": "https://x.com/divergent_codex/status/2126589173431951582",
-     "username": "divergent_codex",
-     "name": "Divergent（構造分析力を鍛える）",
-     "avatar": "https://pbs.twimg.com/profile_images/2117641676181356544/xUxPz47m_normal.jpg",
-     "text": "================================================================================\nFDE（Forward Deployed Engineer）および電通のAI人材育成戦略に関する議論ログ\n================================================================================\n\n--------------------------------------------------------------------------------\nQ1: FDEって何？これからはFDEがAI人材なの？\n--------------------------------------------------------------------------------\n【結論】\nFDE（Forward Deployed Engineer：前線配備エンジニア）は、AIを「作る人材」から「現場に組み込み、事業成果に変える人材」へと主戦場が移る中で、中核的なAI人材像になりつつある。ただし、「すべてのAI人材がFDEになる」わけではなく、本質は「実装と定着のラストワンマイルを担う役割」の言語化である。\n\n1. FDEとは何か（定義と構造）\n米Palantir（パランティア）発祥の職種であり、顧客の業務現場（「顧客の机の隣」）に入り込み、自社のAI・データ基盤を用いて「課題発見・要件定義・実装・本番運用・定着」までを一気通貫で担うエンジニアを指す。\n\n■ 従来職種との構造の違い\n[FDE]\n・主目的：自社プロダクトによる業務課題の解決と定着\n・成果物：現場で稼働するシステムと事業成果\n・知見の行き先：自社プロダクトの汎用機能として還元\n\n[客先常駐（SES）]\n・主目的：労働力・技術支援の提供\n・成果物：契約に基づく作業・稼働時間\n・知見の行き先：顧客先に残留（属人化）\n\n[ITコンサルタント]\n・主目的：戦略立案・課題整理・提案\n・成果物：提案書・要件定義書\n・知見の行き先：当該案件で完結\n\n2. なぜ今「AI人材＝FDE」と言われるのか（推論プロセス）\n(1) モデル性能と現場成果の乖離（PoC止まり）\n    生成AIの基盤モデル自体は急速に高性能化したが、企業のAI導入プロジェクトの多くは実証実験（PoC）で止まり、測定可能な事業成果に結びついていない。\n(2) 従来型開発の構造的破綻\n    従来のソフトウェアと異なり、AIは出力が確率的であり、現場の「汚いデータ」、言語化されていない暗黙知、現場担当者の心理的抵抗と激しく衝突する。事前に仕様書を固めて外注するウォーターフォール型開発では機能しない。\n(3) 「前線での即時実装」への需要集中\n    このギャップを埋めるため、業務文脈を理解した上でその場でコードを書き、既存システムと接続し、運用まで伴走できる人材が不可欠になった。2025〜2026年にかけ、OpenAI、Anthropic、Microsoft、国内でもLayerX、ログラス、ソフトバンク（SB OAI Japan）、大手コンサルファームなどが相次いでFDE組織を新設・採用拡大している。\n\n3. 反論と再反論\n・有力な反論：「日本の従来型SIerやSESの『単なる言い換え（バズワード化）』であり、労働集約の罠から抜け出せないのではないか？」\n  実際、強固な自社プロダクトを持たないSIerやコンサルファームまでがFDEを名乗り始めている。共通基盤を持たずに現場へ人を送り込んでも、実態は「AIが書ける高単価な客先常駐（個別受託開発）」に先祖返りするだけであり、スケールしない。\n・再反論：その批判は「看板を掛け替えただけの企業」に対しては完全に正しい。\n  しかし、本質的なFDEモデル（PalantirやAIネイティブ企業）では、現場の泥臭い個別対応を「再利用可能な標準機能」へ抽象化し、自社プロダクトに還元するフィードバックループがビジネスモデルと評価指標（KPI）に組み込まれている。この還元構造が機能する限り、人月商売とは明確に一線を画す。\n\n4. 不確実性の開示（データの歪みと注意点）\n・市場規模の乖離：国内のFDE求人数については、厳密な職名で集計した「約35件（2026年春時点）」という調査と、関連求人を含めた「5,330件（前年比約8.3倍）」という調査に極端な開きがある。定義の揺らぎにより、従来のSEやコンサル求人がFDEとしてカウントされ、ブームが過大評価されているリスクが高い。\n・導入失敗率の数値：「AIパイロットの95%が成果を出せていない」といった報道数値も、調査対象や「成果」の定義によって大きく変動するため、額面通りに受け取るべきではない。\n\n【検証ガイド】\nある企業や求人が「本物のFDE」か「看板を掛け替えただけのSES・受託開発」かを見極める際は、「現場で開発した解決策を、自社プロダクトの汎用機能として吸い上げる仕組み（およびそれを評価するKPI）が存在するか」を1点確認すると構造が見抜ける。\n\n--------------------------------------------------------------------------------\nQ2: 電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始というニュースが流れている。電通にとってのFDEとは具体的に何か？3000人も必要なのか？\n--------------------------------------------------------------------------------\n【結論】\n電通にとってのFDEとは、Googleの「Gemini Enterprise」を武器に顧客の業務現場へ入り込み、AI実装とマーケティング運用を一気通貫で回す実働部隊である。また、「3,000人」は純粋なエンジニアの数ではなく、マーケター（FDM）を含む既存社員の大規模リスキリング総数であり、顧客数と既存ビジネス崩壊への危機感から逆算された数字である。\n\n1. 電通にとってのFDEとは具体的に何か\n2026年10月の電通の公式発表（国内電通グループ3社との共同施策）を分解すると、本家PalantirのFDEとは明確に異なる「電通型」の構造が見える。\n・FDEと「FDM」のセット運用：発表の正式名称は「FDE・FDMスキル開発」。エンジニア（FDE）だけでなく、FDM（Forward Deployed Marketer）という独自の役割を定義し、顧客の現場でマーケティング施策とAI実装を同時に回す体制を敷いている。\n・自社基盤ではなく「Gemini Enterprise」への相乗り：電通は自前の汎用AI基盤を持たないため、Google Cloudの企業向けプラットフォーム「Gemini Enterprise」を共通基盤として採用した。顧客の社内データやマーケティング業務にGeminiを組み込み、定着させることが実務の核になる。\n・「企画書と外注」からの脱却：従来の広告代理店は、美しいスライドで企画を売り、実作業は下請け・外注に回すモデルだった。生成AI時代には、顧客の目の前で動くプロトタイプや業務フローを即座に立ち上げるスピードが求められる。FDE/FDMは、この「外注ディレクション型」から「現場即応・内製型」への転換装置である。\n\n2. なぜ「3,000人」も必要なのか（推論プロセス）\n(1) 純粋なエンジニアが3,000人いるわけではない\n    電通単体ではなくグループ横断での「FDE＋FDM」の合算育成対象者数。現場でGeminiを使いこなして業務設計を行うマーケター層（FDM）が大半を占めると見られる。\n(2) 「現場張り付き」モデルは物理的に頭数が要る\n    電通が取引する国内大企業は数千社に及ぶ。顧客の現場に入り込む労働集約的なモデルを採る場合、1人が同時に担当できる企業数は限られる。全社的な収益の柱にするには、最初から数千人規模の動員が物理的に不可欠である。\n(3) 既存業務の空洞化対策と対外的なポジショニング\n    生成AIによる広告制作・運用の自動化が進めば、従来の代理店業務は単価下落・人員余剰に直面する。既存社員を「AI実装・伴走人材」へ大規模にリスキリング（配置転換）する防衛策であると同時に、クライアントや株式市場に対し「AIトランスフォーメーションの本気度」を示すPR上のインパクト（3,000人という大台）も計算されている。\n\n3. 反論と再反論\n・有力な反論：「3,000人もの『真のFDE』を短期間で育成できるはずがない。実態は、Geminiの使い方を学んだだけの既存社員に『FDE/FDM』という流行の看板を掛け替えただけではないか？」\n  本家PalantirのFDEは極めて高いソフトウェア工学の知見と業務理解を兼ね備えた少数精鋭であり、一気に3,000人規模で量産すればスキルの希薄化を招くリスクは極めて高い。\n・再反論：3,000人全員をトップエンジニアにする必要はそもそもない。\n  電通の勝算は、「顧客のビジネス文脈を熟知した数千人の既存人材（FDM）が、Gemini上で簡易な実装や業務自動化まで自走できる状態」を作ることにある。これまで外注や専門部署への伝言ゲームで発生していた時間とコストを削れるだけでも、現場のスピードと利益構造は大きく変わる。\n\n4. 不確実性の開示\n・到達基準とカリキュラムの非公開：公式リリース（2026年10月14日）では、具体的な実施期間、受講形式、「何ができればFDE/FDMと認定するのか」というスキル到達基準が明示されていない。\n・職種比率の不明確さ：3,000人のうち、FDEとFDMの割合や、共同実施するグループ各社ごとの内訳も公表されていない。\n\n【検証ガイド】\n今後1〜2年の電通グループの決算資料において、「従来の広告・メディア手数料に対し、AI実装・業務伴走（DX/BX領域）の受注単価や粗利率が実際に上昇しているか」の1点を確認すると実態が掴める。\n\n--------------------------------------------------------------------------------\nQ3: ツルハシを使えるようになって金を掘って来いと？まさかとは思うがリストラ策なのでは？\n--------------------------------------------------------------------------------\n【結論】\n直接的な「解雇（リストラ）策」ではないが、日本の大企業特有の「リスキリングを名目とした内部選別（トリアージ）と、高単価領域への強制的な配置転換」である可能性は高い。結果として、変化に適応できない層の自然淘汰や早期退職を促す装置として機能する側面は否定できない。\n\n1. 「ツルハシで金を掘れ」の構造とリストラ仮説の検証（推論プロセス）\n(1) 電通は「ツルハシ売り」になれない\n    ゴールドラッシュで最も儲かるのはツルハシを売る側（GoogleやOpenAI等）。自前の汎用AI基盤を持たない電通に残された勝ち筋は、Googleのツルハシ（Gemini）を借り、顧客の現場という泥臭い鉱山に入って「金を掘る（＝AI実装と業務伴走でフィーを取る）」ことしかない。\n(2) 「切れない社員」を再稼働させる損益計算\n    日本の労働法制では、既存業務が縮小したからといって高給な正社員を容易には解雇できない。人件費という巨大な固定費を抱えたまま生き残るには、既存社員にツルハシを持たせて強制的に現場へ送り出し、「AI実装・伴走」という新しい名目で人件費を回収するのが経営上の最優先課題になる。\n(3) 「全員に機会を与えた」というアリバイと選別\n    3,000人という大規模な育成枠を用意することは、「会社はAI時代への適応機会を十分に提供した」という明確な実績（アリバイ）を作る。その上で、ツルハシを使いこなせる層と、従来の「企画書と調整」から抜け出せない層を可視化し、社内での処遇や配置を分ける選別プロセスへと移行しやすくなる。\n\n2. 反論と再反論\n・有力な反論：「これを『隠れリストラ策』と見るのは穿ちすぎではないか？ 電通は過去に個人事業主化支援（ライフシフトプラットフォーム）など直接的な人員削減スキームをすでに実行しており、人を減らしたいだけならわざわざGoogleと組んで3,000人規模の教育投資をする必要がない。」\n  純粋な人員削減が目的なら多額の研修コストは非効率であり、本気で事業構造を転換するための成長投資と見るのが素直な解釈である。\n・再反論：従来の早期退職制度には「優秀な人材から先に辞めていく（逆選択）」という致命的な欠陥がある。\n  あえて「これからはFDE/FDMが主戦場だ」と明確な新しい評価軸を打ち出すことで、「適応できる層を社内に引き留めつつ、適応できない層には居場所の縮小を自覚させる」という、より精度の高い人員入れ替え（新陳代謝）を意図している側面は一概に否定できない。\n\n3. 不確実性の開示\n・人事評価・処遇との連動性は非公開：プログラムの修了やFDE/FDM認定が、昇進・降格・賞与・配置転換といった人事評価制度にどこまで直結しているかは公表されていない。\n\n【検証ガイド】\n今後1〜2年の電通の発表において、「FDE/FDMの育成推進と並行して、中高年層を対象とした新たな早期退職募集や転籍プログラムが発動されるか」の1点を確認すると実態が判別できる。\n\n--------------------------------------------------------------------------------\nQ4: 電通にとってはFDEは優秀なガリンペイロだと？\n--------------------------------------------------------------------------------\n【結論】\n「Googleのツルハシを借りて現場の泥水をすくう」というプラットフォーム従属・労働集約の側面を突く点では、ガリンペイロ（零細採掘者）という比喩は鋭い。ただし、電通の真の狙いは一攫千金を狙う採掘者ではなく、顧客の業務基盤を独占して継続的に手数料を徴収する「鉱山管理会社」への転換である。\n\n1. ガリンペイロと電通型FDEの共通点・相違点（推論プロセス）\n(1) ガリンペイロ的な側面（泥臭い重労働とインフラ従属）\n    インフラを握るGoogleに利用料を支払いながら、日本企業の「整備されていないデータ」「言語化されていない暗黙知」「部署間の社内政治」という泥水をすくい上げる作業は極めて泥臭く労働集約的であり、この構図だけを見れば「優秀なガリンペイロ」の大量動員に等しい。\n(2) ガリンペイロとの決定的な違い（既存の採掘権とロックイン）\n    本来のガリンペイロは徒手空拳で荒野に入り、金が出なければ撤退する。一方、電通はすでに国内大企業の経営層やマーケティング部門との強固な取引関係（＝採掘権）を握っている。FDE/FDMを送り込む目的は単発のシステム開発費（一発の金塊）ではなく、顧客の業務フローにGeminiと電通の運用体制を深く埋め込み、「電通なしでは業務が回らない状態（ロックイン）」を作って継続課金（リカーリング収益）を吸い上げることにある。\n\n2. 反論と再反論\n・有力な反論：「ツルハシの仕様も価格決定権もGoogleが握っている以上、結局は『Googleの鉱山で働く、少し羽振りのいい現場監督』の域を出ないのではないか？ GoogleがAIエージェント機能を標準装備し、顧客が自力で設定できるようになれば、電通の食い扶持は一気に消える。」\n  プラットフォーム事業者が上位レイヤーを飲み込んで代理店を中抜きする現象は、IT業界で何度も繰り返されてきた構造的リスクである。\n・再反論：その中抜きリスクは正当な指摘だが、日本企業の構造的弱点が電通の防波堤になる。\n  日本の大企業の多くは、どれほど優秀な汎用AIツールを与えられても、社内の合意形成や既存システムとの泥臭い調整を自力で完結できない。またGoogle自身が日本企業数千社の個別事情に張り付くことも物理的に不可能。したがって、「最新AIの仕様と、日本企業の複雑な商習慣・社内政治を翻訳して繋ぐ仲介者」としての役割は、当面は代替不可能な補完関係として機能し続ける可能性が高い。\n\n3. 不確実性の開示\n・収益配分の非公開：電通とGoogle Cloudのパートナー契約の詳細（マージン率やレベニューシェアの有無）は公表されていない。\n\n【検証ガイド】\n今後公表されるFDE/FDMの導入事例において、「単発のPoCや初期導入だけでなく、複数年にわたる業務運用・改善の継続契約（ストック型収益）へどれだけ移行できているか」の1点を確認すると実態が判別できる。\n\n--------------------------------------------------------------------------------\nQ5: クライアント企業が社内あるいは子会社で鉱山管理会社を立ち上げてしまうのでは？外資コンサルを使って。\n--------------------------------------------------------------------------------\n【結論】\nそのシナリオはすでに現実の脅威として進行しており、電通の「鉱山管理会社」構想における最大の障壁である。大企業がアクセンチュア等の外資コンサルと組んでAI・DX子会社を立ち上げ、データ基盤の主導権を握ってしまえば、電通は再び下流の「単なる制作・運用ベンダー」へ押し戻されるリスクが高い。\n\n1. なぜクライアントは外資コンサルと組んで「自前の鉱山管理会社」を作るのか（推論プロセス）\n(1) 外部ロックインの回避とデータ主権の確保\n    自社の機密データや顧客データをAIに学習させる以上、大企業の経営層は「特定の広告代理店に業務基盤を握られる」ことを極端に嫌う。そのため、自社内または100%子会社（DX子会社）にAI組織を立ち上げ、知見とデータを自社グループ内に留めようとする力学が働く。\n(2) 外資コンサルの「組織立ち上げ＋伴走」パッケージ\n    アクセンチュア、デロイト、PwCなどの外資コンサルは、戦略立案から全社データ基盤の構築、AIガバナンス設計、内製組織の立ち上げ支援まで一気通貫で提供している。経営層（CEO/CIO）から見れば、全社インフラを任せる相手として広告代理店より外資コンサルの方が「社内の説明がつきやすい」。\n(3) 予算の主導権争い（CIO vs CMO）\n    AI導入が「全社的な業務変革」へ格上げされると、予算決定権は宣伝・マーケティング部門（CMO）から情報システム部門（CIO）や経営企画へ移る。このレイヤーでは、電通が長年築いてきた宣伝部との人脈が通用しにくい。\n\n2. 反論と再反論\n・有力な反論：「日本企業のDX子会社の大半は、親会社の硬直した人事制度や縦割り組織に阻まれて機能不全に陥っている。結局は『外資コンサルに高額なフィーを払い続けるだけの別種のロックイン』になるだけであり、しかも外資コンサルは『売上を作るマーケティングや泥臭いクリエイティブ運用』は不得意だ。電通の領域まで完全に奪えるわけではないのではないか？」\n  生活者の感情を動かすクリエイティブや統合マーケティングの実装力では電通に一日の長がある。\n・再反論：外資コンサルのDX子会社が機能不全に陥るケースが多いのは事実だが、電通にとって致命的なのは「クライアントの全社データ基盤とAI予算の蛇口を、外資コンサル＋情報システム部門が握ってしまうこと」である。\n  データ基盤の仕様やAIエージェントの接続権限を他社に握られてしまえば、電通は「鉱山管理会社」にはなれず、上流の設計図に従って現場で手を動かす下請け（ガリンペイロ）の立場に固定される。\n\n3. 不確実性の開示\n・業種・企業ごとの権力構造のばらつき：AI予算とデータ基盤の主導権をCIO側とCMO側のどちらが握るかは個社の社内政治によって大きく異なり、網羅的な国内統計は存在しない。\n\n【検証ガイド】\n今後発表される電通のFDE/FDM導入事例において、「契約窓口が従来の宣伝・マーケティング部門（CMO）に留まっているか、それとも経営企画や情報システム部門（CIO）の予算・全社データ基盤にまで食い込めているか」の1点を確認すると勝敗の分かれ目が見える。\n\n--------------------------------------------------------------------------------\nQ6: 「契約窓口が従来の宣伝・マーケティング部門（CMO）に留まっているか、それとも経営企画や情報システム部門（CIO）の予算・全社データ基盤にまで食い込めているか」→ どっちなのか？確認できるか？\n--------------------------------------------------------------------------------\n【結論】\n2026年10月14日の育成開始発表から間もないため、FDE/FDMの具体的な導入事例や契約窓口の実績はまだ確認できない。ただし、推進母体となった「国内4社の顔ぶれ」を見る限り、電通の意図は明確にCMO領域を超え、経営企画・CIO（情報システム部門）の予算と全社データ基盤へ食い込む布陣を敷いている。\n\n1. 現時点で確認できる事実と体制の構造（推論プロセス）\n(1) 実績ベースでは「判定不能（未公表）」\n    2026年11月末現在、育成プログラムを経たFDE/FDMの具体的なクライアント導入事例や契約部門を示す公開情報は存在しない。\n(2) 体制ベースでは「CIO・経営企画へ攻め込む4社連合」\n    共同実施している国内電通グループ4社の役割は以下の通り。\n    ・電通 / 電通デジタル：従来の強みであるCMO（宣伝・マーケティング）領域。\n    ・電通総研（旧ISID）：金融・製造業などの基幹システム構築に強みを持つSIerであり、CIO（情報システム部門）との直接パイプを持つ。\n    ・イグニション・ポイント：グループ傘下のコンサルティングファームであり、経営企画・事業戦略レイヤーへのアクセスを担う。\n(3) 公式リリースの文言\n    「社内データを横断的に活用し、事業のあらゆる領域におけるAI活用の基盤となるGemini Enterpriseの活用を推進」「戦略構想から現場実装まで一貫したクライアント伴走支援」と明記されており、外資コンサルや大手SIerの土俵へ踏み込む姿勢が鮮明である。\n\n2. 反論と再反論\n・有力な反論：「大企業グループの『横断プロジェクト』は名ばかりになりやすいのではないか？ 電通・電通総研・イグニション・ポイントはそれぞれ評価制度も顧客基盤も文化も異なり、現場では結局『電通はCMOへ、電通総研はCIOへ』と従来の縦割りのまま別々に営業するだけになりがちだ。」\n  単一法人で動くアクセンチュアなどの外資コンサルにはスピードと統率力で劣るリスクがある。\n・再反論：その縦割りリスクは極めて高いが、電通総研がすでに大手企業の情シス部門に口座を持っている点自体は、単なる広告代理店とは一線を画す武器になる。既存のSI顧客（電通総研）とマーケ顧客（電通）を「Gemini Enterprise」という共通の看板で束ね直せるかどうかが勝負の分かれ目になる。\n\n3. 不確実性の開示\n・事例の欠如：開始直後のため、4社連合の実案件での連携度合いや、CMO経由とCIO経由の比率を示す客観データは一切存在しない。\n\n【検証ガイド】\n2027年以降に出てくる具体的な導入事例において、「クライアント側のインタビュー登場人物（発注責任者）が、宣伝部長・マーケ責任者なのか、それともCIO・DX推進本部長・経営企画役員なのか」の1点をチェックすると実態が判別できる。\n\n--------------------------------------------------------------------------------\nQ7: データ（金山）所有者が金山管理会社を電通に渡すだろうか？クライアントが空洞化してしまい、経営の心臓部が電通の管理下に置かれてしまわないだろうか？\n--------------------------------------------------------------------------------\n【結論】\n合理的な経営判断ができる大企業であれば、経営の心臓部（データの所有権や最終決定権）を電通に丸投げすることはまずない。しかし、日本企業に根強い「丸投げ体質」とAIの異常な進化スピードを前提とすれば、「所有権は自社にあるが、実務の運用とノウハウを外部に握られて空洞化する」という事態は十分に起こり得る。\n\n1. クライアントの「空洞化」はなぜ起きるのか（推論プロセス）\n(1) 「データの所有権」と「運用の主導権」は別物である\n    データの所有権そのものを電通に渡すことはない（データはクライアント自身のクラウド環境に留まる）。しかし、AI時代に競争力の源泉となるのは生データではなく、「どのデータをどう繋ぎ、どの業務判断をAIに任せるか」という運用設計とチューニングの知見である。\n(2) 「自社データなのに自力で回せない」ブラックボックス化\n    社内に高度なAI実装人材を持たない企業が業務フローへの組み込みを電通に任せきりにすると、日々の例外処理や改修もすべて電通依存になり、「電通が抜けたら業務が止まる」という実質的な経営の空洞化（ベンダーロックイン）が完成する。\n(3) 日本企業が空洞化を許容してしまう構造的インセンティブ\n    過去数十年「基幹システムはSIerに丸投げ」「マーケは電通に丸投げ」で成長してきた経緯があり、AI人材を高給で採用・評価する人事制度の壁や、「失敗時に外部の責任にできる」という社内政治上の力学も働くため、外部に委ねる誘惑が極めて強い。\n\n2. 反論と再反論\n・有力な反論：「今回はクライアント側も学習しているのではないか？ 多くの大企業はレガシーシステムのブラックボックス化で莫大な保守費用を払い続けた苦い経験があり、外部のFDEはあくまで『内製化までの時限的な家庭教師』として使い倒そうとしている。」\n  契約段階でソースコードや設計ドキュメントの引き渡し、スキル移管を義務付ける企業は増えている。\n・再反論：その警戒心は一部の先進企業には当てはまるが、AIの進化スピードが「内製化の計算」を狂わせる。\n  生成AIやエージェント技術は数ヶ月単位で前提が覆るため、社内の学習スピードが技術の陳腐化スピードに追いつかず、結局は最新の仕様を把握する外部のFDEに依存し続ける「構造的な再従属」に陥るリスクは一概に否定できない。\n\n3. 不確実性の開示\n・契約モデルの実態は非公開：電通のFDE/FDMサービスが「内製化・自走」をゴールに据えた時限的な伴走モデルなのか、長期常駐による「運用代行」を前提としたロックイン型モデルなのかは、具体的な契約条件が公表されていないため推測に留まる。\n\n【検証ガイド】\n導入プロジェクトにおいて、「外部のFDE/FDMがいつ撤退し、自社社員へ運用を完全移管するかという『明確な卒業条件（内製化マイルストーン）』が契約に組み込まれているか」の1点を確認すると実態が判別できる。\n\n--------------------------------------------------------------------------------\nQ8: クライアント側のFDE対応が遅れているということか？\n--------------------------------------------------------------------------------\n【結論】\n「対応が遅れている」というより、日本の事業会社（クライアント）の多くは「FDE的な人材を自社で抱え、使いこなす組織構造（人事・給与・決裁プロセス）」をそもそも持っていないのが実態である。電通や外資コンサルがFDEを大量育成しているのは、まさにその「クライアント側の構造的欠損」をビジネスチャンスと見ているからに他ならない。\n\n1. なぜクライアント側はFDE対応できないのか（推論プロセス）\n(1) 「業務×実装」を評価する人事制度の不在\n    事業部門と情報システム部門が分断されており、現場の業務文脈を熟知しながらその場でAIを実装・改修できるハイブリッド人材（社内FDE）を市場価値に見合う高給で採用・評価する枠組みが存在しない。\n(2) 「内製化」に伴う固定費と陳腐化リスクの忌避\n    AI技術は数ヶ月単位で前提が覆るため、最新技術に追随し続けるエンジニア組織を自社で維持するのは固定費と陳腐化リスクが大きすぎる。短期的には外部のFDEを借りる方が合理的に見えてしまう。\n(3) 発注側（受け入れ側）のプロダクトオーナー不在\n    現場で動くプロトタイプを見ながら即座に仕様を判断・決裁する「社内プロダクトオーナー」が不可欠だが、稟議と合意形成を重視する大企業にはこの役割を担える人材が決定的に不足している。\n\n2. 反論と再反論\n・有力な反論：「すべてのクライアントが遅れているわけではない。メガバンクや大手製造業、小売りの一部先進企業では、すでに自社内に高度なAIエンジニアやデータサイエンティストを数百人規模で抱え、外部のコンサルやFDEを『特定領域のスポット支援』としてコントロールする内製化体制を確立しつつある。」\n  先進的な事業会社の動向を見落としてはならない。\n・再反論：上位の先進企業はすでに自走を始めているが、電通が3,000人ものFDE/FDMを育成して狙っているのは一握りの先進企業ではない。\n  真のターゲットは、「AIを使わなければ生き残れないと焦っているが、自社には実装部隊も内製化ノウハウもない」という圧倒的多数派の国内大企業・中堅企業層である。先進企業と停滞企業の極端な二極化こそが、外部FDE市場が急拡大している本質的な背景である。\n\n3. 不確実性の開示\n・企業間格差の統計的裏付けの欠如：クライアント企業側の受け入れ体制や内製化の到達度については企業間格差が極めて大きく、国内全体の正確な実態を示す網羅的な統計データは存在しない。\n\n【検証ガイド】\nプロジェクト開始時に、「クライアント企業側が、稟議を待たずに現場で仕様を即決できる『専任の社内プロダクトオーナー』を配置しているか」の1点を確認すると実態が判別できる。\n\n【参考動画】\n・内製化とコンサル／AIで変わるシステム開発【PIVOT BUSINESS】\n  https://t.co/zrwN0JTfxl\n\n電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始　その内容とは？：“現場特化型”生成AI人材をどう育成するのか - ＠IT https://t.co/8C40neXPrj",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-11-28T08:09:03.000Z",
-     "metrics": {
-      "bookmark_count": 2,
-      "impression_count": 6526,
-      "like_count": 6,
-      "quote_count": 0,
-      "reply_count": 0,
-      "retweet_count": 0
-     },
-     "cred": 48,
-     "heat": 1,
-     "pos": [],
-     "neg": [
-      "大文字だらけ"
-     ],
-     "author_type": "",
-     "author_role": ""
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.youtube.com/watch?v=7ZNApPaN9QM",
-     "domain": "youtube.com",
-     "primary": false
-    },
-    {
-     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
-     "domain": "atmarkit.itmedia.co.jp",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "注目サービス：Gemini Enterprise・LayerX（買収・新機能・公開）"
-   ],
-   "reasons_neg": [
-    "大文字だらけ"
-   ],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [
-    {
-     "name": "Gemini Enterprise",
-     "company": "Google",
-     "category": "platform",
-     "category_label": "エージェント基盤",
-     "tier": "major"
-    },
-    {
-     "name": "LayerX",
-     "company": "LayerX",
-     "category": "finance",
-     "category_label": "金融・経理",
-     "tier": "niche"
-    }
-   ],
-   "events": [
-    "買収",
-    "新機能・公開"
-   ],
    "value": null,
    "first_step": null,
    "usable": false
@@ -4829,9 +5255,9 @@
    "verdict": "excluded",
    "title": "(For example, I don't really know how to make a prediction like this for the nex…",
    "summary": null,
-   "score": 72,
+   "score": 70,
    "credibility": 70,
-   "heat": 76,
+   "heat": 69,
    "first_seen": "2026-11-30T19:17:03.000Z",
    "latest": "2026-11-30T19:17:03.000Z",
    "authors": [
@@ -4866,7 +5292,7 @@
       "retweet_count": 313
      },
      "cred": 70,
-     "heat": 76,
+     "heat": 69,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -4897,13 +5323,87 @@
    "usable": false
   },
   {
+   "id": "28e41e54a7",
+   "verdict": "excluded",
+   "title": "Our Co-Founder and CEO, David Ha (@hardmaru), will be at in Sydney. He will be d…",
+   "summary": null,
+   "score": 67,
+   "credibility": 90,
+   "heat": 33,
+   "first_seen": "2026-12-01T08:30:52.000Z",
+   "latest": "2026-12-01T08:30:52.000Z",
+   "authors": [
+    {
+     "username": "SakanaAILabs",
+     "name": "Sakana AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Sakana AI公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127681828522017022",
+     "url": "https://x.com/SakanaAILabs/status/2127681828522017022",
+     "username": "SakanaAILabs",
+     "name": "Sakana AI",
+     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
+     "text": "Our Co-Founder and CEO, David Ha (@hardmaru), will be at #NeurIPS2026 in Sydney. He will be discussing RSI for Science with @ChrManning and @EkinDogus at the “alphaXiv x Canva” event below: https://t.co/Kp6K7RFWmo",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-01T08:30:52.000Z",
+     "metrics": {
+      "bookmark_count": 1,
+      "impression_count": 5601,
+      "like_count": 35,
+      "quote_count": 1,
+      "reply_count": 0,
+      "retweet_count": 6
+     },
+     "cred": 90,
+     "heat": 33,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "official",
+     "author_role": "Sakana AI公式"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "6aca66b674",
    "verdict": "excluded",
    "title": "SES「エンジニアのミカタ」自己破産へ Xで「経歴詐称」告発後、約2カ月で破綻",
    "summary": null,
-   "score": 68,
+   "score": 62,
    "credibility": 78,
-   "heat": 52,
+   "heat": 37,
    "first_seen": "2026-12-01T01:35:08.000Z",
    "latest": "2026-12-01T01:35:08.000Z",
    "authors": [
@@ -4938,7 +5438,7 @@
       "retweet_count": 69
      },
      "cred": 78,
-     "heat": 52,
+     "heat": 37,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -4981,9 +5481,9 @@
    "verdict": "excluded",
    "title": "国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負",
    "summary": null,
-   "score": 66,
+   "score": 61,
    "credibility": 78,
-   "heat": 48,
+   "heat": 35,
    "first_seen": "2026-12-01T01:05:07.000Z",
    "latest": "2026-12-01T01:05:07.000Z",
    "authors": [
@@ -5018,7 +5518,7 @@
       "retweet_count": 28
      },
      "cred": 78,
-     "heat": 48,
+     "heat": 35,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5057,93 +5557,13 @@
    "usable": false
   },
   {
-   "id": "8d8c2e4088",
-   "verdict": "excluded",
-   "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？ GMOペパボに聞いてみたけれど……",
-   "summary": null,
-   "score": 64,
-   "credibility": 78,
-   "heat": 43,
-   "first_seen": "2026-12-01T02:30:13.000Z",
-   "latest": "2026-12-01T02:30:13.000Z",
-   "authors": [
-    {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127591066014724186",
-     "url": "https://x.com/itmedia_news/status/2127591066014724186",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……\nhttps://t.co/vBwiuS8bKI",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-01T02:30:13.000Z",
-     "metrics": {
-      "bookmark_count": 8,
-      "impression_count": 6827,
-      "like_count": 22,
-      "quote_count": 2,
-      "reply_count": 0,
-      "retweet_count": 22
-     },
-     "cred": 78,
-     "heat": 43,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [
-      "AIと関係のない投稿"
-     ],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
-     "domain": "itmedia.co.jp",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [
-    "AIと関係のない投稿"
-   ],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "1702be8a65",
    "verdict": "excluded",
    "title": "パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か 米大ら調査",
    "summary": null,
-   "score": 60,
+   "score": 59,
    "credibility": 78,
-   "heat": 33,
+   "heat": 30,
    "first_seen": "2026-11-30T03:05:08.000Z",
    "latest": "2026-11-30T03:05:08.000Z",
    "authors": [
@@ -5178,7 +5598,7 @@
       "retweet_count": 115
      },
      "cred": 78,
-     "heat": 33,
+     "heat": 30,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5221,9 +5641,9 @@
    "verdict": "excluded",
    "title": "マイナアプリに脆弱性 不正リンクからフィッシングサイトに誘導される恐れ 最新版に更新を",
    "summary": null,
-   "score": 59,
+   "score": 58,
    "credibility": 78,
-   "heat": 30,
+   "heat": 27,
    "first_seen": "2026-11-30T03:25:09.000Z",
    "latest": "2026-11-30T03:25:09.000Z",
    "authors": [
@@ -5258,7 +5678,7 @@
       "retweet_count": 112
      },
      "cred": 78,
-     "heat": 30,
+     "heat": 27,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5297,13 +5717,93 @@
    "usable": false
   },
   {
+   "id": "8d8c2e4088",
+   "verdict": "excluded",
+   "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？ GMOペパボに聞いてみたけれど……",
+   "summary": null,
+   "score": 57,
+   "credibility": 78,
+   "heat": 25,
+   "first_seen": "2026-12-01T02:30:13.000Z",
+   "latest": "2026-12-01T02:30:13.000Z",
+   "authors": [
+    {
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "tier": 2,
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127591066014724186",
+     "url": "https://x.com/itmedia_news/status/2127591066014724186",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……\nhttps://t.co/vBwiuS8bKI",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-01T02:30:13.000Z",
+     "metrics": {
+      "bookmark_count": 8,
+      "impression_count": 6827,
+      "like_count": 22,
+      "quote_count": 2,
+      "reply_count": 0,
+      "retweet_count": 22
+     },
+     "cred": 78,
+     "heat": 25,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
+     "domain": "itmedia.co.jp",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "c05cb496a0",
    "verdict": "excluded",
    "title": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し メンテ明けないまま20年の歴史に幕",
    "summary": null,
-   "score": 57,
+   "score": 56,
    "credibility": 78,
-   "heat": 26,
+   "heat": 24,
    "first_seen": "2026-11-30T06:45:13.000Z",
    "latest": "2026-11-30T06:45:13.000Z",
    "authors": [
@@ -5338,7 +5838,7 @@
       "retweet_count": 62
      },
      "cred": 78,
-     "heat": 26,
+     "heat": 24,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5381,9 +5881,9 @@
    "verdict": "excluded",
    "title": "Number of open math problems solved since the launch of the new Left to Solve si…",
    "summary": null,
-   "score": 56,
+   "score": 55,
    "credibility": 70,
-   "heat": 34,
+   "heat": 32,
    "first_seen": "2026-11-29T18:47:17.000Z",
    "latest": "2026-11-29T18:47:17.000Z",
    "authors": [
@@ -5418,7 +5918,7 @@
       "retweet_count": 40
      },
      "cred": 70,
-     "heat": 34,
+     "heat": 32,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -5449,13 +5949,85 @@
    "usable": false
   },
   {
+   "id": "d6e71b5c5b",
+   "verdict": "excluded",
+   "title": "Say it with me: \"We appreciate John\"",
+   "summary": null,
+   "score": 53,
+   "credibility": 70,
+   "heat": 27,
+   "first_seen": "2026-11-28T12:23:53.000Z",
+   "latest": "2026-11-28T12:23:53.000Z",
+   "authors": [
+    {
+     "username": "natolambert",
+     "name": "Nathan Lambert",
+     "tier": 2,
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Trillium Labs創設者・オープンモデル",
+     "former": "元Ai2 Olmo共同リード"
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2126653301517168848",
+     "url": "https://x.com/natolambert/status/2126653301517168848",
+     "username": "natolambert",
+     "name": "Nathan Lambert",
+     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
+     "text": "Say it with me: \"We appreciate John\" https://t.co/bIoMPZNgXG",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-11-28T12:23:53.000Z",
+     "metrics": {
+      "bookmark_count": 96,
+      "impression_count": 44939,
+      "like_count": 681,
+      "quote_count": 0,
+      "reply_count": 9,
+      "retweet_count": 16
+     },
+     "cred": 70,
+     "heat": 27,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "researcher",
+     "author_role": "Trillium Labs創設者・オープンモデル"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "0f2df991ef",
    "verdict": "excluded",
    "title": "Alternative view: We have a technology that can explain the Valsalva Maneuver to…",
    "summary": null,
-   "score": 54,
+   "score": 53,
    "credibility": 73,
-   "heat": 26,
+   "heat": 24,
    "first_seen": "2026-11-29T04:19:14.000Z",
    "latest": "2026-11-29T04:19:14.000Z",
    "authors": [
@@ -5490,7 +6062,7 @@
       "retweet_count": 22
      },
      "cred": 73,
-     "heat": 26,
+     "heat": 24,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -5527,85 +6099,13 @@
    "usable": false
   },
   {
-   "id": "d6e71b5c5b",
-   "verdict": "excluded",
-   "title": "Say it with me: \"We appreciate John\"",
-   "summary": null,
-   "score": 53,
-   "credibility": 70,
-   "heat": 28,
-   "first_seen": "2026-11-28T12:23:53.000Z",
-   "latest": "2026-11-28T12:23:53.000Z",
-   "authors": [
-    {
-     "username": "natolambert",
-     "name": "Nathan Lambert",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Trillium Labs創設者・オープンモデル",
-     "former": "元Ai2 Olmo共同リード"
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2126653301517168848",
-     "url": "https://x.com/natolambert/status/2126653301517168848",
-     "username": "natolambert",
-     "name": "Nathan Lambert",
-     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
-     "text": "Say it with me: \"We appreciate John\" https://t.co/bIoMPZNgXG",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-28T12:23:53.000Z",
-     "metrics": {
-      "bookmark_count": 96,
-      "impression_count": 44939,
-      "like_count": 681,
-      "quote_count": 0,
-      "reply_count": 9,
-      "retweet_count": 16
-     },
-     "cred": 70,
-     "heat": 28,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [
-      "AIと関係のない投稿"
-     ],
-     "author_type": "researcher",
-     "author_role": "Trillium Labs創設者・オープンモデル"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [
-    "AIと関係のない投稿"
-   ],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "09af74d1c4",
    "verdict": "excluded",
    "title": "It’s nice to have @segyges snapshot where we are today, as a counter-pole to the…",
    "summary": null,
-   "score": 52,
+   "score": 51,
    "credibility": 73,
-   "heat": 20,
+   "heat": 19,
    "first_seen": "2026-11-28T12:21:55.000Z",
    "latest": "2026-11-28T12:21:55.000Z",
    "authors": [
@@ -5640,7 +6140,7 @@
       "retweet_count": 17
      },
      "cred": 73,
-     "heat": 20,
+     "heat": 19,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -5677,85 +6177,13 @@
    "usable": false
   },
   {
-   "id": "dea7bcac09",
-   "verdict": "excluded",
-   "title": "worthwhile talk on whats going on with the neolab reinventions",
-   "summary": null,
-   "score": 50,
-   "credibility": 70,
-   "heat": 21,
-   "first_seen": "2026-11-28T04:09:29.000Z",
-   "latest": "2026-11-28T04:09:29.000Z",
-   "authors": [
-    {
-     "username": "swyx",
-     "name": "swyx 🔜 aie.codes",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "AI Engineer Summit主催・開発者",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2126528882262348003",
-     "url": "https://x.com/swyx/status/2126528882262348003",
-     "username": "swyx",
-     "name": "swyx 🔜 aie.codes",
-     "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg",
-     "text": "worthwhile talk on whats going on with the neolab reinventions https://t.co/OHtWw6m1Vp https://t.co/gJ228bXl5V",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-28T04:09:29.000Z",
-     "metrics": {
-      "bookmark_count": 127,
-      "impression_count": 14930,
-      "like_count": 278,
-      "quote_count": 3,
-      "reply_count": 22,
-      "retweet_count": 8
-     },
-     "cred": 70,
-     "heat": 21,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [
-      "AIと関係のない投稿"
-     ],
-     "author_type": "practitioner",
-     "author_role": "AI Engineer Summit主催・開発者"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [
-    "AIと関係のない投稿"
-   ],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "7d6e2c5732",
    "verdict": "excluded",
    "title": "米国営業「数千ドル使ってほぼ成果なし」だった製麺会社 突破口はまさかの“全米ラーメン店デジタルマップ”",
    "summary": null,
-   "score": 50,
+   "score": 49,
    "credibility": 78,
-   "heat": 8,
+   "heat": 6,
    "first_seen": "2026-11-30T04:05:09.000Z",
    "latest": "2026-11-30T04:05:09.000Z",
    "authors": [
@@ -5790,7 +6218,7 @@
       "retweet_count": 3
      },
      "cred": 78,
-     "heat": 8,
+     "heat": 6,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5833,9 +6261,9 @@
    "verdict": "excluded",
    "title": "長岡から東京に帰った｜shi3z @shi3z",
    "summary": null,
-   "score": 50,
+   "score": 49,
    "credibility": 73,
-   "heat": 15,
+   "heat": 13,
    "first_seen": "2026-11-30T03:17:53.000Z",
    "latest": "2026-11-30T03:17:53.000Z",
    "authors": [
@@ -5870,7 +6298,7 @@
       "retweet_count": 5
      },
      "cred": 73,
-     "heat": 15,
+     "heat": 13,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -5913,7 +6341,7 @@
    "summary": null,
    "score": 48,
    "credibility": 70,
-   "heat": 16,
+   "heat": 14,
    "first_seen": "2026-11-30T04:55:41.000Z",
    "latest": "2026-11-30T04:55:41.000Z",
    "authors": [
@@ -5948,7 +6376,7 @@
       "retweet_count": 2
      },
      "cred": 70,
-     "heat": 16,
+     "heat": 14,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -5979,91 +6407,13 @@
    "usable": false
   },
   {
-   "id": "d0fcfa4824",
-   "verdict": "excluded",
-   "title": "Party OS の MimicLite を試す｜npaka @npaka123",
-   "summary": null,
-   "score": 47,
-   "credibility": 73,
-   "heat": 8,
-   "first_seen": "2026-11-30T09:04:25.000Z",
-   "latest": "2026-11-30T09:04:25.000Z",
-   "authors": [
-    {
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "プログラマー・技術書著者",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127327883639349534",
-     "url": "https://x.com/npaka123/status/2127327883639349534",
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "avatar": "https://pbs.twimg.com/profile_images/1497823072560492545/PoUh9VNk_normal.jpg",
-     "text": "Party OS の MimicLite を試す｜npaka @npaka123 https://t.co/5IRZnd1dJx",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-11-30T09:04:25.000Z",
-     "metrics": {
-      "bookmark_count": 5,
-      "impression_count": 2357,
-      "like_count": 13,
-      "quote_count": 0,
-      "reply_count": 2,
-      "retweet_count": 1
-     },
-     "cred": 73,
-     "heat": 8,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [
-      "AIと関係のない投稿"
-     ],
-     "author_type": "practitioner",
-     "author_role": "プログラマー・技術書著者"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://note.com/npaka/n/n965e9c77aff9?sub_rt=share_pw",
-     "domain": "note.com",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [
-    "AIと関係のない投稿"
-   ],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "e0f0162701",
    "verdict": "excluded",
    "title": "design critique pls",
    "summary": null,
    "score": 46,
    "credibility": 70,
-   "heat": 10,
+   "heat": 9,
    "first_seen": "2026-11-29T08:56:30.000Z",
    "latest": "2026-11-29T08:56:30.000Z",
    "authors": [
@@ -6098,7 +6448,7 @@
       "retweet_count": 1
      },
      "cred": 70,
-     "heat": 10,
+     "heat": 9,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -6110,6 +6460,84 @@
     }
    ],
    "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "d0fcfa4824",
+   "verdict": "excluded",
+   "title": "Party OS の MimicLite を試す｜npaka @npaka123",
+   "summary": null,
+   "score": 46,
+   "credibility": 73,
+   "heat": 6,
+   "first_seen": "2026-11-30T09:04:25.000Z",
+   "latest": "2026-11-30T09:04:25.000Z",
+   "authors": [
+    {
+     "username": "npaka123",
+     "name": "布留川英一 / Hidekazu Furukawa",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "プログラマー・技術書著者",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127327883639349534",
+     "url": "https://x.com/npaka123/status/2127327883639349534",
+     "username": "npaka123",
+     "name": "布留川英一 / Hidekazu Furukawa",
+     "avatar": "https://pbs.twimg.com/profile_images/1497823072560492545/PoUh9VNk_normal.jpg",
+     "text": "Party OS の MimicLite を試す｜npaka @npaka123 https://t.co/5IRZnd1dJx",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-11-30T09:04:25.000Z",
+     "metrics": {
+      "bookmark_count": 5,
+      "impression_count": 2357,
+      "like_count": 13,
+      "quote_count": 0,
+      "reply_count": 2,
+      "retweet_count": 1
+     },
+     "cred": 73,
+     "heat": 6,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "practitioner",
+     "author_role": "プログラマー・技術書著者"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://note.com/npaka/n/n965e9c77aff9?sub_rt=share_pw",
+     "domain": "note.com",
+     "primary": false
+    }
+   ],
    "reasons_pos": [
     "信頼リストの研究者・記者"
    ],
@@ -6213,7 +6641,7 @@
    "summary": null,
    "score": 45,
    "credibility": 70,
-   "heat": 8,
+   "heat": 7,
    "first_seen": "2026-11-29T20:54:09.000Z",
    "latest": "2026-11-29T20:54:09.000Z",
    "authors": [
@@ -6248,7 +6676,7 @@
       "retweet_count": 0
      },
      "cred": 70,
-     "heat": 8,
+     "heat": 7,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -6285,7 +6713,7 @@
    "summary": null,
    "score": 45,
    "credibility": 73,
-   "heat": 3,
+   "heat": 2,
    "first_seen": "2026-11-30T02:53:45.000Z",
    "latest": "2026-11-30T02:53:45.000Z",
    "authors": [
@@ -6320,7 +6748,7 @@
       "retweet_count": 1
      },
      "cred": 73,
-     "heat": 3,
+     "heat": 2,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -6441,7 +6869,7 @@
    "summary": null,
    "score": 44,
    "credibility": 70,
-   "heat": 5,
+   "heat": 4,
    "first_seen": "2026-11-29T10:28:47.000Z",
    "latest": "2026-11-29T10:28:47.000Z",
    "authors": [
@@ -6476,7 +6904,7 @@
       "retweet_count": 2
      },
      "cred": 70,
-     "heat": 5,
+     "heat": 4,
      "pos": [
       "信頼リストの研究者・記者"
      ],

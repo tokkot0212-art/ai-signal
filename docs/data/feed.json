@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-03T21:38:44Z",
+ "generated_at": "2026-12-04T04:37:05Z",
  "demo": false,
  "note": null,
  "stats": {
-  "posts": 109,
-  "clusters": 103,
-  "confirmed": 40,
-  "promising": 45,
+  "posts": 116,
+  "clusters": 109,
+  "confirmed": 42,
+  "promising": 46,
   "unverified": 1,
-  "excluded": 17,
+  "excluded": 20,
   "dropped_low_quality": 0,
   "llm_reviewed": 0,
   "usable": 0,
-  "service_topics": 10,
-  "month_spend_usd": 10.38,
+  "service_topics": 9,
+  "month_spend_usd": 10.535,
   "month_budget_usd": 20,
-  "today_spend_usd": 0.125,
+  "today_spend_usd": 0.28,
   "today_budget_usd": 0.609
  },
  "digest": [
-  "46066dada3",
-  "4665d93330",
-  "fac0bc8398"
+  "9b565dbc64",
+  "4c698028a9",
+  "5931264f76"
  ],
  "clusters": [
   {
@@ -29,9 +29,9 @@
    "verdict": "confirmed",
    "title": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, Op…",
    "summary": null,
-   "score": 97,
+   "score": 96,
    "credibility": 100,
-   "heat": 93,
+   "heat": 89,
    "first_seen": "2026-12-03T03:18:54.000Z",
    "latest": "2026-12-03T03:18:54.000Z",
    "authors": [
@@ -66,7 +66,7 @@
       "retweet_count": 7836
      },
      "cred": 100,
-     "heat": 93,
+     "heat": 89,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -107,9 +107,9 @@
    "verdict": "confirmed",
    "title": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.",
    "summary": null,
-   "score": 92,
+   "score": 91,
    "credibility": 100,
-   "heat": 68,
+   "heat": 66,
    "first_seen": "2026-12-02T14:39:16.000Z",
    "latest": "2026-12-02T22:03:41.000Z",
    "authors": [
@@ -153,7 +153,7 @@
       "retweet_count": 851
      },
      "cred": 100,
-     "heat": 68,
+     "heat": 66,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -182,7 +182,7 @@
       "retweet_count": 155
      },
      "cred": 70,
-     "heat": 56,
+     "heat": 53,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -219,74 +219,106 @@
    "usable": false
   },
   {
-   "id": "5f499cb9ad",
+   "id": "9b565dbc64",
    "verdict": "confirmed",
-   "title": "Today, we released a set of theoretical papers on lattice cryptography—a method …",
+   "title": "We are proud to partner with @Alibaba_Qwen team to ship Qwen 4 in transformers, …",
    "summary": null,
-   "score": 90,
+   "score": 91,
    "credibility": 100,
-   "heat": 76,
-   "first_seen": "2026-11-30T23:01:32.000Z",
-   "latest": "2026-11-30T23:01:32.000Z",
+   "heat": 65,
+   "first_seen": "2026-12-04T02:47:30.000Z",
+   "latest": "2026-12-04T03:35:14.000Z",
    "authors": [
     {
-     "username": "AnthropicAI",
-     "name": "Anthropic",
+     "username": "huggingface",
+     "name": "Hugging Face",
      "tier": 1,
      "type": "official",
      "type_label": "公式",
-     "role": "Anthropic公式",
+     "role": "Hugging Face公式",
+     "former": ""
+    },
+    {
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Qwen（Alibaba）公式アカウント",
      "former": ""
     }
    ],
-   "post_count": 1,
+   "post_count": 2,
    "posts": [
     {
-     "id": "2127538548119339339",
-     "url": "https://x.com/AnthropicAI/status/2127538548119339339",
-     "username": "AnthropicAI",
-     "name": "Anthropic",
-     "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg",
-     "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\n\nThe statement can be found here: https://t.co/dJ6eM3aZM3\n\nAll four papers are available here: https://t.co/m8GOB0kRx8",
+     "id": "2128682577812914188",
+     "url": "https://x.com/huggingface/status/2128682577812914188",
+     "username": "huggingface",
+     "name": "Hugging Face",
+     "avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_normal.jpg",
+     "text": "We are proud to partner with @Alibaba_Qwen team to ship Qwen 4 in transformers, llama.cpp, Llama and oMLX, along with quantized versions 🤗 \n\nRead the blog to learn more! https://t.co/HnFb4sYM0b https://t.co/w2McJwT5QE",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-11-30T23:01:32.000Z",
+     "created_at": "2026-12-04T02:47:30.000Z",
      "metrics": {
-      "bookmark_count": 14736,
-      "impression_count": 7200994,
-      "like_count": 38541,
-      "quote_count": 2934,
-      "reply_count": 2349,
-      "retweet_count": 6259
+      "bookmark_count": 91,
+      "impression_count": 30463,
+      "like_count": 457,
+      "quote_count": 10,
+      "reply_count": 47,
+      "retweet_count": 59
      },
      "cred": 100,
-     "heat": 76,
+     "heat": 65,
      "pos": [
       "公式アカウントの発表",
-      "組織認証アカウント",
-      "一次情報リンク（github.com）"
+      "一次情報リンク（huggingface.co）"
      ],
      "neg": [],
      "author_type": "official",
-     "author_role": "Anthropic公式"
+     "author_role": "Hugging Face公式"
+    },
+    {
+     "id": "2128694591499210952",
+     "url": "https://x.com/Alibaba_Qwen/status/2128694591499210952",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Big thanks to @huggingface for the partnership! The integration ensures developers build with Qwen4-35B-A3B smoothly. Dive into the blog to learn more.👇 https://t.co/mOWrqM33NN",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T03:35:14.000Z",
+     "metrics": {
+      "bookmark_count": 26,
+      "impression_count": 15160,
+      "like_count": 347,
+      "quote_count": 4,
+      "reply_count": 12,
+      "retweet_count": 17
+     },
+     "cred": 90,
+     "heat": 65,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Qwen（Alibaba）公式アカウント"
     }
    ],
    "links": [
     {
-     "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
-     "domain": "github.com",
+     "url": "https://huggingface.co/blog/qwen4",
+     "domain": "huggingface.co",
      "primary": true
-    },
-    {
-     "url": "https://cirg.org/statements/1/",
-     "domain": "cirg.org",
-     "primary": false
     }
    ],
    "reasons_pos": [
+    "独立した2アカウントが言及",
     "公式アカウントの発表",
-    "組織認証アカウント",
-    "一次情報リンク（github.com）"
+    "一次情報リンク（huggingface.co）",
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -306,9 +338,9 @@
    "verdict": "confirmed",
    "title": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, Op…",
    "summary": null,
-   "score": 90,
+   "score": 89,
    "credibility": 100,
-   "heat": 76,
+   "heat": 72,
    "first_seen": "2026-12-03T03:55:08.000Z",
    "latest": "2026-12-03T03:55:08.000Z",
    "authors": [
@@ -343,7 +375,7 @@
       "retweet_count": 1545
      },
      "cred": 100,
-     "heat": 76,
+     "heat": 72,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -384,9 +416,9 @@
    "verdict": "confirmed",
    "title": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach…",
    "summary": null,
-   "score": 87,
+   "score": 86,
    "credibility": 90,
-   "heat": 72,
+   "heat": 69,
    "first_seen": "2026-12-02T23:49:08.000Z",
    "latest": "2026-12-02T23:49:08.000Z",
    "authors": [
@@ -421,7 +453,7 @@
       "retweet_count": 772
      },
      "cred": 90,
-     "heat": 72,
+     "heat": 69,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -463,9 +495,9 @@
    "verdict": "confirmed",
    "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and…",
    "summary": null,
-   "score": 86,
+   "score": 85,
    "credibility": 100,
-   "heat": 55,
+   "heat": 53,
    "first_seen": "2026-12-02T00:23:14.000Z",
    "latest": "2026-12-02T18:25:51.000Z",
    "authors": [
@@ -500,7 +532,7 @@
       "retweet_count": 365
      },
      "cred": 100,
-     "heat": 54,
+     "heat": 52,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -529,7 +561,7 @@
       "retweet_count": 232
      },
      "cred": 100,
-     "heat": 47,
+     "heat": 45,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -558,7 +590,7 @@
       "retweet_count": 187
      },
      "cred": 90,
-     "heat": 55,
+     "heat": 53,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -586,7 +618,7 @@
       "retweet_count": 25
      },
      "cred": 100,
-     "heat": 22,
+     "heat": 21,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -639,13 +671,153 @@
    "usable": false
   },
   {
+   "id": "4c698028a9",
+   "verdict": "confirmed",
+   "title": "🐟 Sakana AIアプリ、公開 🐟",
+   "summary": null,
+   "score": 82,
+   "credibility": 100,
+   "heat": 54,
+   "first_seen": "2026-12-02T00:49:54.000Z",
+   "latest": "2026-12-03T04:39:01.000Z",
+   "authors": [
+    {
+     "username": "SakanaAILabs",
+     "name": "Sakana AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Sakana AI公式",
+     "former": ""
+    }
+   ],
+   "post_count": 3,
+   "posts": [
+    {
+     "id": "2127928209354445249",
+     "url": "https://x.com/SakanaAILabs/status/2127928209354445249",
+     "username": "SakanaAILabs",
+     "name": "Sakana AI",
+     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
+     "text": "🐟 Sakana AIアプリ、公開 🐟\n\n当社初のモバイルアプリ（iOS・Android）の配信を開始しました。日本・米国を含む複数の国や地域で、無料でご利用いただけます。\n\nダウンロード：https://t.co/sKOvzTn8Ve\n詳細ブログ：https://t.co/p3dUHI5cl0",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-02T00:49:54.000Z",
+     "metrics": {
+      "bookmark_count": 1269,
+      "impression_count": 430327,
+      "like_count": 3271,
+      "quote_count": 343,
+      "reply_count": 62,
+      "retweet_count": 832
+     },
+     "cred": 100,
+     "heat": 54,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント",
+      "一次情報リンク（sakana.ai）"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Sakana AI公式"
+    },
+    {
+     "id": "2128348254077391092",
+     "url": "https://x.com/SakanaAILabs/status/2128348254077391092",
+     "username": "SakanaAILabs",
+     "name": "Sakana AI",
+     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
+     "text": "昨日の公開以来、大変多くの方に「Sakana AIアプリ」をご利用いただきありがとうございます！\n\nおかげさまで日本のApp Storeにて、現在「仕事効率化」カテゴリ4位、無料アプリ総合6位にランクインしています。\n\nまだの方もぜひお試しください：\nhttps://t.co/FEIqA40qyJ 🐟 https://t.co/XnDY7Unu4Q https://t.co/hm8BVQbJPX",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-03T04:39:01.000Z",
+     "metrics": {
+      "bookmark_count": 43,
+      "impression_count": 29929,
+      "like_count": 516,
+      "quote_count": 22,
+      "reply_count": 9,
+      "retweet_count": 75
+     },
+     "cred": 93,
+     "heat": 38,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Sakana AI公式"
+    },
+    {
+     "id": "2128157248237318634",
+     "url": "https://x.com/SakanaAILabs/status/2128157248237318634",
+     "username": "SakanaAILabs",
+     "name": "Sakana AI",
+     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
+     "text": "We've launched our first mobile app on iOS &amp; Android!\n\nApp: https://t.co/FEIqA40qyJ\nBlog: https://t.co/gwCFmMqu7f\n\nSakana Chat is now on your phone for everyday questions and brainstorming, with Fugu, Namazu &amp; new models coming soon. Free in the US, Japan + 6 other regions. https://t.co/hm8BVQbJPX",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-02T16:00:01.000Z",
+     "metrics": {
+      "bookmark_count": 14,
+      "impression_count": 5467,
+      "like_count": 64,
+      "quote_count": 2,
+      "reply_count": 1,
+      "retweet_count": 14
+     },
+     "cred": 100,
+     "heat": 15,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント",
+      "一次情報リンク（sakana.ai）"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Sakana AI公式"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://sakana.ai/sakana-ai-app/",
+     "domain": "sakana.ai",
+     "primary": true
+    },
+    {
+     "url": "https://sakana.go.link/5CVE4",
+     "domain": "sakana.go.link",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント",
+    "一次情報リンク（sakana.ai）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "be5db7a205",
    "verdict": "confirmed",
    "title": "We’re expanding our partnership with @Salesforce.",
    "summary": null,
-   "score": 83,
+   "score": 82,
    "credibility": 100,
-   "heat": 48,
+   "heat": 46,
    "first_seen": "2026-12-02T21:12:32.000Z",
    "latest": "2026-12-02T21:12:32.000Z",
    "authors": [
@@ -680,7 +852,7 @@
       "retweet_count": 125
      },
      "cred": 100,
-     "heat": 48,
+     "heat": 46,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -728,131 +900,61 @@
    "usable": false
   },
   {
-   "id": "4c698028a9",
+   "id": "5931264f76",
    "verdict": "confirmed",
-   "title": "🐟 Sakana AIアプリ、公開 🐟",
+   "title": "Thanks @Llama_app! Run Qwen4-35B-A3B locally and build something amazing. 🥳",
    "summary": null,
-   "score": 82,
-   "credibility": 100,
-   "heat": 55,
-   "first_seen": "2026-12-02T00:49:54.000Z",
-   "latest": "2026-12-03T04:39:01.000Z",
+   "score": 81,
+   "credibility": 90,
+   "heat": 67,
+   "first_seen": "2026-12-04T03:27:46.000Z",
+   "latest": "2026-12-04T03:27:46.000Z",
    "authors": [
     {
-     "username": "SakanaAILabs",
-     "name": "Sakana AI",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
      "tier": 1,
      "type": "official",
      "type_label": "公式",
-     "role": "Sakana AI公式",
+     "role": "Qwen（Alibaba）公式アカウント",
      "former": ""
     }
    ],
-   "post_count": 3,
+   "post_count": 1,
    "posts": [
     {
-     "id": "2127928209354445249",
-     "url": "https://x.com/SakanaAILabs/status/2127928209354445249",
-     "username": "SakanaAILabs",
-     "name": "Sakana AI",
-     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
-     "text": "🐟 Sakana AIアプリ、公開 🐟\n\n当社初のモバイルアプリ（iOS・Android）の配信を開始しました。日本・米国を含む複数の国や地域で、無料でご利用いただけます。\n\nダウンロード：https://t.co/sKOvzTn8Ve\n詳細ブログ：https://t.co/p3dUHI5cl0",
-     "lang": "ja",
+     "id": "2128692713763799041",
+     "url": "https://x.com/Alibaba_Qwen/status/2128692713763799041",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Thanks @Llama_app! Run Qwen4-35B-A3B locally and build something amazing. 🥳 https://t.co/rLRijwaOXb",
+     "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-02T00:49:54.000Z",
+     "created_at": "2026-12-04T03:27:46.000Z",
      "metrics": {
-      "bookmark_count": 1269,
-      "impression_count": 430327,
-      "like_count": 3271,
-      "quote_count": 343,
-      "reply_count": 62,
-      "retweet_count": 832
+      "bookmark_count": 37,
+      "impression_count": 19748,
+      "like_count": 429,
+      "quote_count": 3,
+      "reply_count": 12,
+      "retweet_count": 26
      },
-     "cred": 100,
-     "heat": 55,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント",
-      "一次情報リンク（sakana.ai）"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Sakana AI公式"
-    },
-    {
-     "id": "2128348254077391092",
-     "url": "https://x.com/SakanaAILabs/status/2128348254077391092",
-     "username": "SakanaAILabs",
-     "name": "Sakana AI",
-     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
-     "text": "昨日の公開以来、大変多くの方に「Sakana AIアプリ」をご利用いただきありがとうございます！\n\nおかげさまで日本のApp Storeにて、現在「仕事効率化」カテゴリ4位、無料アプリ総合6位にランクインしています。\n\nまだの方もぜひお試しください：\nhttps://t.co/FEIqA40qyJ 🐟 https://t.co/XnDY7Unu4Q https://t.co/hm8BVQbJPX",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-03T04:39:01.000Z",
-     "metrics": {
-      "bookmark_count": 43,
-      "impression_count": 29929,
-      "like_count": 516,
-      "quote_count": 22,
-      "reply_count": 9,
-      "retweet_count": 75
-     },
-     "cred": 93,
-     "heat": 42,
+     "cred": 90,
+     "heat": 67,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
      ],
      "neg": [],
      "author_type": "official",
-     "author_role": "Sakana AI公式"
-    },
-    {
-     "id": "2128157248237318634",
-     "url": "https://x.com/SakanaAILabs/status/2128157248237318634",
-     "username": "SakanaAILabs",
-     "name": "Sakana AI",
-     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
-     "text": "We've launched our first mobile app on iOS &amp; Android!\n\nApp: https://t.co/FEIqA40qyJ\nBlog: https://t.co/gwCFmMqu7f\n\nSakana Chat is now on your phone for everyday questions and brainstorming, with Fugu, Namazu &amp; new models coming soon. Free in the US, Japan + 6 other regions. https://t.co/hm8BVQbJPX",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-02T16:00:01.000Z",
-     "metrics": {
-      "bookmark_count": 14,
-      "impression_count": 5467,
-      "like_count": 64,
-      "quote_count": 2,
-      "reply_count": 1,
-      "retweet_count": 14
-     },
-     "cred": 100,
-     "heat": 17,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント",
-      "一次情報リンク（sakana.ai）"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Sakana AI公式"
+     "author_role": "Qwen（Alibaba）公式アカウント"
     }
    ],
-   "links": [
-    {
-     "url": "https://sakana.ai/sakana-ai-app/",
-     "domain": "sakana.ai",
-     "primary": true
-    },
-    {
-     "url": "https://sakana.go.link/5CVE4",
-     "domain": "sakana.go.link",
-     "primary": false
-    }
-   ],
+   "links": [],
    "reasons_pos": [
     "公式アカウントの発表",
-    "組織認証アカウント",
-    "一次情報リンク（sakana.ai）"
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -868,59 +970,131 @@
    "usable": false
   },
   {
-   "id": "b6a8180683",
+   "id": "f4e924a5e9",
    "verdict": "confirmed",
-   "title": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or con…",
+   "title": "Appreciate the detailed analysis from @ArtificialAnlys! 🫶 Glad to see Qwen4-35B-…",
    "summary": null,
-   "score": 81,
-   "credibility": 85,
-   "heat": 74,
-   "first_seen": "2026-12-03T15:11:51.000Z",
-   "latest": "2026-12-03T15:11:51.000Z",
+   "score": 80,
+   "credibility": 90,
+   "heat": 66,
+   "first_seen": "2026-12-04T03:13:04.000Z",
+   "latest": "2026-12-04T03:13:04.000Z",
    "authors": [
     {
-     "username": "claudeai",
-     "name": "Claude",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
      "tier": 1,
      "type": "official",
      "type_label": "公式",
-     "role": "Anthropic（Claude公式アカウント）",
+     "role": "Qwen（Alibaba）公式アカウント",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2128507514912407674",
-     "url": "https://x.com/claudeai/status/2128507514912407674",
-     "username": "claudeai",
-     "name": "Claude",
-     "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg",
-     "text": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. https://t.co/Uvxg5eFn0J",
+     "id": "2128689014370918506",
+     "url": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Appreciate the detailed analysis from @ArtificialAnlys! 🫶 Glad to see Qwen4-35B-A3B is the most intelligent under 150B. https://t.co/NnhAt0wTIU",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-03T15:11:51.000Z",
+     "created_at": "2026-12-04T03:13:04.000Z",
      "metrics": {
-      "bookmark_count": 436,
-      "impression_count": 200188,
-      "like_count": 4282,
-      "quote_count": 209,
-      "reply_count": 279,
-      "retweet_count": 263
+      "bookmark_count": 48,
+      "impression_count": 28095,
+      "like_count": 472,
+      "quote_count": 6,
+      "reply_count": 30,
+      "retweet_count": 35
      },
-     "cred": 85,
-     "heat": 74,
+     "cred": 90,
+     "heat": 66,
      "pos": [
-      "公式アカウントの発表"
+      "公式アカウントの発表",
+      "組織認証アカウント"
      ],
      "neg": [],
      "author_type": "official",
-     "author_role": "Anthropic（Claude公式アカウント）"
+     "author_role": "Qwen（Alibaba）公式アカウント"
     }
    ],
    "links": [],
    "reasons_pos": [
-    "公式アカウントの発表"
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "9c8c4271b1",
+   "verdict": "confirmed",
+   "title": "Thanks to @UnslothAI for the seamless support. 🫶 Try Qwen4-35B-A3B today!",
+   "summary": null,
+   "score": 80,
+   "credibility": 90,
+   "heat": 66,
+   "first_seen": "2026-12-04T02:37:12.000Z",
+   "latest": "2026-12-04T02:37:12.000Z",
+   "authors": [
+    {
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Qwen（Alibaba）公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128679987595399413",
+     "url": "https://x.com/Alibaba_Qwen/status/2128679987595399413",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Thanks to @UnslothAI for the seamless support. 🫶 Try Qwen4-35B-A3B today! https://t.co/4YATcsMGgF",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T02:37:12.000Z",
+     "metrics": {
+      "bookmark_count": 71,
+      "impression_count": 29298,
+      "like_count": 671,
+      "quote_count": 9,
+      "reply_count": 24,
+      "retweet_count": 56
+     },
+     "cred": 90,
+     "heat": 66,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Qwen（Alibaba）公式アカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -940,9 +1114,9 @@
    "verdict": "confirmed",
    "title": "How is AI use connected to people’s wellbeing?",
    "summary": null,
-   "score": 80,
+   "score": 79,
    "credibility": 100,
-   "heat": 51,
+   "heat": 48,
    "first_seen": "2026-12-02T18:14:24.000Z",
    "latest": "2026-12-02T18:14:24.000Z",
    "authors": [
@@ -977,7 +1151,7 @@
       "retweet_count": 138
      },
      "cred": 100,
-     "heat": 51,
+     "heat": 48,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -1020,7 +1194,7 @@
    "summary": null,
    "score": 78,
    "credibility": 90,
-   "heat": 61,
+   "heat": 60,
    "first_seen": "2026-12-01T17:01:57.000Z",
    "latest": "2026-12-01T17:01:57.000Z",
    "authors": [
@@ -1055,7 +1229,7 @@
       "retweet_count": 1075
      },
      "cred": 90,
-     "heat": 61,
+     "heat": 60,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -1084,13 +1258,151 @@
    "usable": false
   },
   {
+   "id": "5b0dacaf81",
+   "verdict": "confirmed",
+   "title": "Thanks @ollama! Qwen4-35B-A3B is all you need to start building locally. 🙌",
+   "summary": null,
+   "score": 78,
+   "credibility": 90,
+   "heat": 61,
+   "first_seen": "2026-12-04T03:44:27.000Z",
+   "latest": "2026-12-04T03:44:27.000Z",
+   "authors": [
+    {
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Qwen（Alibaba）公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128696912304062886",
+     "url": "https://x.com/Alibaba_Qwen/status/2128696912304062886",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Thanks @ollama! Qwen4-35B-A3B is all you need to start building locally. 🙌 https://t.co/bfI850HPfU",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T03:44:27.000Z",
+     "metrics": {
+      "bookmark_count": 18,
+      "impression_count": 11118,
+      "like_count": 217,
+      "quote_count": 1,
+      "reply_count": 12,
+      "retweet_count": 10
+     },
+     "cred": 90,
+     "heat": 61,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Qwen（Alibaba）公式アカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "b6a8180683",
+   "verdict": "confirmed",
+   "title": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or con…",
+   "summary": null,
+   "score": 77,
+   "credibility": 85,
+   "heat": 66,
+   "first_seen": "2026-12-03T15:11:51.000Z",
+   "latest": "2026-12-03T15:11:51.000Z",
+   "authors": [
+    {
+     "username": "claudeai",
+     "name": "Claude",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Anthropic（Claude公式アカウント）",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128507514912407674",
+     "url": "https://x.com/claudeai/status/2128507514912407674",
+     "username": "claudeai",
+     "name": "Claude",
+     "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg",
+     "text": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. https://t.co/Uvxg5eFn0J",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T15:11:51.000Z",
+     "metrics": {
+      "bookmark_count": 436,
+      "impression_count": 200188,
+      "like_count": 4282,
+      "quote_count": 209,
+      "reply_count": 279,
+      "retweet_count": 263
+     },
+     "cred": 85,
+     "heat": 66,
+     "pos": [
+      "公式アカウントの発表"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Anthropic（Claude公式アカウント）"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "f6ccf7bdfb",
    "verdict": "confirmed",
    "title": "Never made an SVG or opened Blender?",
    "summary": null,
-   "score": 77,
+   "score": 76,
    "credibility": 90,
-   "heat": 47,
+   "heat": 45,
    "first_seen": "2026-12-01T23:32:39.000Z",
    "latest": "2026-12-01T23:32:39.000Z",
    "authors": [
@@ -1125,86 +1437,7 @@
       "retweet_count": 112
      },
      "cred": 90,
-     "heat": 47,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "OpenAI開発者向け公式"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント",
-    "注目サービス：Codex"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [
-    {
-     "name": "Codex",
-     "company": "OpenAI",
-     "category": "coding",
-     "category_label": "コーディング",
-     "tier": "major"
-    }
-   ],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "352201dbdc",
-   "verdict": "confirmed",
-   "title": "Codex can now use a browser and desktop in Codex Cloud to build and test feature…",
-   "summary": null,
-   "score": 76,
-   "credibility": 90,
-   "heat": 46,
-   "first_seen": "2026-11-30T22:49:04.000Z",
-   "latest": "2026-11-30T22:49:04.000Z",
-   "authors": [
-    {
-     "username": "OpenAIDevs",
-     "name": "OpenAI Developers",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "OpenAI開発者向け公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127535412822659537",
-     "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
-     "username": "OpenAIDevs",
-     "name": "OpenAI Developers",
-     "avatar": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_normal.jpg",
-     "text": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\n\nStart in the Default environment without a repo, or create an environment with a @github or @gitlab repo. https://t.co/0UTO4aPMIe",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-11-30T22:49:04.000Z",
-     "metrics": {
-      "bookmark_count": 1234,
-      "impression_count": 621278,
-      "like_count": 2805,
-      "quote_count": 154,
-      "reply_count": 218,
-      "retweet_count": 191
-     },
-     "cred": 90,
-     "heat": 46,
+     "heat": 45,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -1246,9 +1479,9 @@
    "verdict": "confirmed",
    "title": "HilbNets: A Missing Framework for Geometric Deep Learning",
    "summary": null,
-   "score": 76,
+   "score": 75,
    "credibility": 100,
-   "heat": 39,
+   "heat": 37,
    "first_seen": "2026-12-02T13:30:00.000Z",
    "latest": "2026-12-02T13:30:00.000Z",
    "authors": [
@@ -1283,7 +1516,7 @@
       "retweet_count": 63
      },
      "cred": 100,
-     "heat": 39,
+     "heat": 37,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -1330,13 +1563,392 @@
    "usable": false
   },
   {
+   "id": "a1f722f161",
+   "verdict": "confirmed",
+   "title": "Meet CellGemma, our new AI model from @GoogleDeepMind and @GoogleGemma that pred…",
+   "summary": null,
+   "score": 73,
+   "credibility": 90,
+   "heat": 47,
+   "first_seen": "2026-12-01T17:01:54.000Z",
+   "latest": "2026-12-01T17:01:54.000Z",
+   "authors": [
+    {
+     "username": "GoogleAI",
+     "name": "Google AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Google AI公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127810430361862307",
+     "url": "https://x.com/GoogleAI/status/2127810430361862307",
+     "username": "GoogleAI",
+     "name": "Google AI",
+     "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_normal.jpg",
+     "text": "Meet CellGemma, our new AI model from @GoogleDeepMind and @GoogleGemma that predicts how human cells respond to treatments, helping accelerate cancer research 🧬\n\nPhysical lab tests can be slow and expensive. CellGemma lets researchers run thousands of virtual experiments at once, and it’s lightweight enough to run on a single modern GPU.\n\nSo, how does it actually work? 🤔\n\n— Focusing on true treatment-specific changes: The model only tracks the specific genes that actually change during treatment, revealing exactly how tumors try to resist drugs or trigger backup survival plans.\n— A built-in vocabulary of whole genes: By teaching the model a custom vocabulary of ~20K human genes instead of breaking them into smaller text chunks, CellGemma can hold and process much richer biological data.\n— Built-in biological context: To accurately predict reactions to brand-new drugs, the model pairs each cellular response with its broader biological context, like chemical structures and local protein networks.",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-01T17:01:54.000Z",
+     "metrics": {
+      "bookmark_count": 586,
+      "impression_count": 95123,
+      "like_count": 2814,
+      "quote_count": 84,
+      "reply_count": 92,
+      "retweet_count": 357
+     },
+     "cred": 90,
+     "heat": 47,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Google AI公式アカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "823e9aade0",
+   "verdict": "confirmed",
+   "title": "Claude is now available on premises through AWS AI Factories in approved geograp…",
+   "summary": null,
+   "score": 73,
+   "credibility": 85,
+   "heat": 55,
+   "first_seen": "2026-12-03T00:10:14.000Z",
+   "latest": "2026-12-03T00:10:14.000Z",
+   "authors": [
+    {
+     "username": "claudeai",
+     "name": "Claude",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Anthropic（Claude公式アカウント）",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128280613883162826",
+     "url": "https://x.com/claudeai/status/2128280613883162826",
+     "username": "claudeai",
+     "name": "Claude",
+     "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg",
+     "text": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T00:10:14.000Z",
+     "metrics": {
+      "bookmark_count": 689,
+      "impression_count": 228899,
+      "like_count": 2704,
+      "quote_count": 130,
+      "reply_count": 168,
+      "retweet_count": 225
+     },
+     "cred": 85,
+     "heat": 55,
+     "pos": [
+      "公式アカウントの発表"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Anthropic（Claude公式アカウント）"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "daaa03f9bb",
+   "verdict": "confirmed",
+   "title": "The easiest way to build with OpenAI APIs is now also the easiest way to migrate…",
+   "summary": null,
+   "score": 73,
+   "credibility": 90,
+   "heat": 38,
+   "first_seen": "2026-12-02T19:04:23.000Z",
+   "latest": "2026-12-02T19:04:23.000Z",
+   "authors": [
+    {
+     "username": "OpenAIDevs",
+     "name": "OpenAI Developers",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "OpenAI開発者向け公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128203645791641664",
+     "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+     "username": "OpenAIDevs",
+     "name": "OpenAI Developers",
+     "avatar": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_normal.jpg",
+     "text": "The easiest way to build with OpenAI APIs is now also the easiest way to migrate to them.\n\nThe OpenAI Developers plugin for ChatGPT and Codex now has a new skill built in to migrate existing LLM apps to the OpenAI Responses API.",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-02T19:04:23.000Z",
+     "metrics": {
+      "bookmark_count": 168,
+      "impression_count": 68523,
+      "like_count": 726,
+      "quote_count": 16,
+      "reply_count": 75,
+      "retweet_count": 36
+     },
+     "cred": 90,
+     "heat": 38,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "OpenAI開発者向け公式"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント",
+    "注目サービス：Codex"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [
+    {
+     "name": "Codex",
+     "company": "OpenAI",
+     "category": "coding",
+     "category_label": "コーディング",
+     "tier": "major"
+    }
+   ],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "d4bdfb7af4",
+   "verdict": "confirmed",
+   "title": "GLM-5.4 is available on Mistral Cloud. Day 0.",
+   "summary": null,
+   "score": 72,
+   "credibility": 100,
+   "heat": 30,
+   "first_seen": "2026-12-02T17:00:26.000Z",
+   "latest": "2026-12-02T17:00:26.000Z",
+   "authors": [
+    {
+     "username": "MistralAI",
+     "name": "Mistral AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Mistral AI公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128172448981885077",
+     "url": "https://x.com/MistralAI/status/2128172448981885077",
+     "username": "MistralAI",
+     "name": "Mistral AI",
+     "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_normal.jpg",
+     "text": "GLM-5.4 is available on Mistral Cloud. Day 0.\nCongrats to the team at https://t.co/DzXDHE1YcP on the launch!\n\nThis is the first model built on https://t.co/DzXDHE1YcP's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.\n\nHead over to https://t.co/7KkaApPhF6 to try it out.",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-02T17:00:26.000Z",
+     "metrics": {
+      "bookmark_count": 40,
+      "impression_count": 14691,
+      "like_count": 367,
+      "quote_count": 9,
+      "reply_count": 34,
+      "retweet_count": 34
+     },
+     "cred": 100,
+     "heat": 30,
+     "pos": [
+      "公式アカウントの発表",
+      "一次情報リンク（console.mistral.ai）"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Mistral AI公式アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "http://console.mistral.ai",
+     "domain": "console.mistral.ai",
+     "primary": true
+    },
+    {
+     "url": "http://Z.ai",
+     "domain": "z.ai",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "一次情報リンク（console.mistral.ai）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "d0e2992ee0",
+   "verdict": "confirmed",
+   "title": "How do you know whether a text or a file was generated by AI?",
+   "summary": null,
+   "score": 72,
+   "credibility": 100,
+   "heat": 30,
+   "first_seen": "2026-12-03T09:12:10.000Z",
+   "latest": "2026-12-03T09:12:10.000Z",
+   "authors": [
+    {
+     "username": "MistralAI",
+     "name": "Mistral AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Mistral AI公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128416994567348586",
+     "url": "https://x.com/MistralAI/status/2128416994567348586",
+     "username": "MistralAI",
+     "name": "Mistral AI",
+     "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_normal.jpg",
+     "text": "How do you know whether a text or a file was generated by AI?\n\nToday, Mistral is making output marking and detection available across its products and inference layer. \n\nMarking is on by default in Vibe, and in your hands in Studio and the API. Check a text or a file at https://t.co/zspJZwdb3n. \n\nRead our blog post on watermarking:  https://t.co/9gGv4GT6iY",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T09:12:10.000Z",
+     "metrics": {
+      "bookmark_count": 48,
+      "impression_count": 9712,
+      "like_count": 162,
+      "quote_count": 13,
+      "reply_count": 33,
+      "retweet_count": 13
+     },
+     "cred": 100,
+     "heat": 30,
+     "pos": [
+      "公式アカウントの発表",
+      "一次情報リンク（mistral.ai）"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "Mistral AI公式アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "http://mistral.ai/verify",
+     "domain": "mistral.ai",
+     "primary": true
+    },
+    {
+     "url": "https://mistral.ai/news/content-authenticity/",
+     "domain": "mistral.ai",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "一次情報リンク（mistral.ai）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "b892dcf8c9",
    "verdict": "confirmed",
    "title": "Introducing Mistral Crash Dynamics, aka Crashtral: our first physics foundation …",
    "summary": null,
-   "score": 75,
+   "score": 72,
    "credibility": 85,
-   "heat": 59,
+   "heat": 52,
    "first_seen": "2026-12-03T14:02:31.000Z",
    "latest": "2026-12-03T14:02:31.000Z",
    "authors": [
@@ -1371,7 +1983,7 @@
       "retweet_count": 137
      },
      "cred": 85,
-     "heat": 59,
+     "heat": 52,
      "pos": [
       "公式アカウントの発表"
      ],
@@ -1402,9 +2014,9 @@
    "verdict": "confirmed",
    "title": "Excited to share \"From Worst Case to Practical Case: Automated Discovery of Fast…",
    "summary": null,
-   "score": 75,
+   "score": 72,
    "credibility": 100,
-   "heat": 37,
+   "heat": 30,
    "first_seen": "2026-12-03T13:30:00.000Z",
    "latest": "2026-12-03T13:30:00.000Z",
    "authors": [
@@ -1439,7 +2051,7 @@
       "retweet_count": 20
      },
      "cred": 100,
-     "heat": 37,
+     "heat": 30,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -1486,392 +2098,13 @@
    "usable": false
   },
   {
-   "id": "823e9aade0",
-   "verdict": "confirmed",
-   "title": "Claude is now available on premises through AWS AI Factories in approved geograp…",
-   "summary": null,
-   "score": 74,
-   "credibility": 85,
-   "heat": 58,
-   "first_seen": "2026-12-03T00:10:14.000Z",
-   "latest": "2026-12-03T00:10:14.000Z",
-   "authors": [
-    {
-     "username": "claudeai",
-     "name": "Claude",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "Anthropic（Claude公式アカウント）",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128280613883162826",
-     "url": "https://x.com/claudeai/status/2128280613883162826",
-     "username": "claudeai",
-     "name": "Claude",
-     "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg",
-     "text": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-03T00:10:14.000Z",
-     "metrics": {
-      "bookmark_count": 689,
-      "impression_count": 228899,
-      "like_count": 2704,
-      "quote_count": 130,
-      "reply_count": 168,
-      "retweet_count": 225
-     },
-     "cred": 85,
-     "heat": 58,
-     "pos": [
-      "公式アカウントの発表"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Anthropic（Claude公式アカウント）"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "公式アカウントの発表"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "daaa03f9bb",
-   "verdict": "confirmed",
-   "title": "The easiest way to build with OpenAI APIs is now also the easiest way to migrate…",
-   "summary": null,
-   "score": 74,
-   "credibility": 90,
-   "heat": 40,
-   "first_seen": "2026-12-02T19:04:23.000Z",
-   "latest": "2026-12-02T19:04:23.000Z",
-   "authors": [
-    {
-     "username": "OpenAIDevs",
-     "name": "OpenAI Developers",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "OpenAI開発者向け公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128203645791641664",
-     "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
-     "username": "OpenAIDevs",
-     "name": "OpenAI Developers",
-     "avatar": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_normal.jpg",
-     "text": "The easiest way to build with OpenAI APIs is now also the easiest way to migrate to them.\n\nThe OpenAI Developers plugin for ChatGPT and Codex now has a new skill built in to migrate existing LLM apps to the OpenAI Responses API.",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-02T19:04:23.000Z",
-     "metrics": {
-      "bookmark_count": 168,
-      "impression_count": 68523,
-      "like_count": 726,
-      "quote_count": 16,
-      "reply_count": 75,
-      "retweet_count": 36
-     },
-     "cred": 90,
-     "heat": 40,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "OpenAI開発者向け公式"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント",
-    "注目サービス：Codex"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [
-    {
-     "name": "Codex",
-     "company": "OpenAI",
-     "category": "coding",
-     "category_label": "コーディング",
-     "tier": "major"
-    }
-   ],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "d0e2992ee0",
-   "verdict": "confirmed",
-   "title": "How do you know whether a text or a file was generated by AI?",
-   "summary": null,
-   "score": 74,
-   "credibility": 100,
-   "heat": 35,
-   "first_seen": "2026-12-03T09:12:10.000Z",
-   "latest": "2026-12-03T09:12:10.000Z",
-   "authors": [
-    {
-     "username": "MistralAI",
-     "name": "Mistral AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "Mistral AI公式アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128416994567348586",
-     "url": "https://x.com/MistralAI/status/2128416994567348586",
-     "username": "MistralAI",
-     "name": "Mistral AI",
-     "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_normal.jpg",
-     "text": "How do you know whether a text or a file was generated by AI?\n\nToday, Mistral is making output marking and detection available across its products and inference layer. \n\nMarking is on by default in Vibe, and in your hands in Studio and the API. Check a text or a file at https://t.co/zspJZwdb3n. \n\nRead our blog post on watermarking:  https://t.co/9gGv4GT6iY",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-03T09:12:10.000Z",
-     "metrics": {
-      "bookmark_count": 48,
-      "impression_count": 9712,
-      "like_count": 162,
-      "quote_count": 13,
-      "reply_count": 33,
-      "retweet_count": 13
-     },
-     "cred": 100,
-     "heat": 35,
-     "pos": [
-      "公式アカウントの発表",
-      "一次情報リンク（mistral.ai）"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Mistral AI公式アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "http://mistral.ai/verify",
-     "domain": "mistral.ai",
-     "primary": true
-    },
-    {
-     "url": "https://mistral.ai/news/content-authenticity/",
-     "domain": "mistral.ai",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "一次情報リンク（mistral.ai）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "a1f722f161",
-   "verdict": "confirmed",
-   "title": "Meet CellGemma, our new AI model from @GoogleDeepMind and @GoogleGemma that pred…",
-   "summary": null,
-   "score": 73,
-   "credibility": 90,
-   "heat": 48,
-   "first_seen": "2026-12-01T17:01:54.000Z",
-   "latest": "2026-12-01T17:01:54.000Z",
-   "authors": [
-    {
-     "username": "GoogleAI",
-     "name": "Google AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "Google AI公式アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127810430361862307",
-     "url": "https://x.com/GoogleAI/status/2127810430361862307",
-     "username": "GoogleAI",
-     "name": "Google AI",
-     "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_normal.jpg",
-     "text": "Meet CellGemma, our new AI model from @GoogleDeepMind and @GoogleGemma that predicts how human cells respond to treatments, helping accelerate cancer research 🧬\n\nPhysical lab tests can be slow and expensive. CellGemma lets researchers run thousands of virtual experiments at once, and it’s lightweight enough to run on a single modern GPU.\n\nSo, how does it actually work? 🤔\n\n— Focusing on true treatment-specific changes: The model only tracks the specific genes that actually change during treatment, revealing exactly how tumors try to resist drugs or trigger backup survival plans.\n— A built-in vocabulary of whole genes: By teaching the model a custom vocabulary of ~20K human genes instead of breaking them into smaller text chunks, CellGemma can hold and process much richer biological data.\n— Built-in biological context: To accurately predict reactions to brand-new drugs, the model pairs each cellular response with its broader biological context, like chemical structures and local protein networks.",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-01T17:01:54.000Z",
-     "metrics": {
-      "bookmark_count": 586,
-      "impression_count": 95123,
-      "like_count": 2814,
-      "quote_count": 84,
-      "reply_count": 92,
-      "retweet_count": 357
-     },
-     "cred": 90,
-     "heat": 48,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Google AI公式アカウント"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "d4bdfb7af4",
-   "verdict": "confirmed",
-   "title": "GLM-5.4 is available on Mistral Cloud. Day 0.",
-   "summary": null,
-   "score": 73,
-   "credibility": 100,
-   "heat": 32,
-   "first_seen": "2026-12-02T17:00:26.000Z",
-   "latest": "2026-12-02T17:00:26.000Z",
-   "authors": [
-    {
-     "username": "MistralAI",
-     "name": "Mistral AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "Mistral AI公式アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128172448981885077",
-     "url": "https://x.com/MistralAI/status/2128172448981885077",
-     "username": "MistralAI",
-     "name": "Mistral AI",
-     "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_normal.jpg",
-     "text": "GLM-5.4 is available on Mistral Cloud. Day 0.\nCongrats to the team at https://t.co/DzXDHE1YcP on the launch!\n\nThis is the first model built on https://t.co/DzXDHE1YcP's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.\n\nHead over to https://t.co/7KkaApPhF6 to try it out.",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-02T17:00:26.000Z",
-     "metrics": {
-      "bookmark_count": 40,
-      "impression_count": 14691,
-      "like_count": 367,
-      "quote_count": 9,
-      "reply_count": 34,
-      "retweet_count": 34
-     },
-     "cred": 100,
-     "heat": 32,
-     "pos": [
-      "公式アカウントの発表",
-      "一次情報リンク（console.mistral.ai）"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Mistral AI公式アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "http://console.mistral.ai",
-     "domain": "console.mistral.ai",
-     "primary": true
-    },
-    {
-     "url": "http://Z.ai",
-     "domain": "z.ai",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "一次情報リンク（console.mistral.ai）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "829a7fe7bf",
    "verdict": "confirmed",
    "title": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claud…",
    "summary": null,
-   "score": 72,
+   "score": 71,
    "credibility": 85,
-   "heat": 52,
+   "heat": 50,
    "first_seen": "2026-12-02T15:26:54.000Z",
    "latest": "2026-12-02T15:26:54.000Z",
    "authors": [
@@ -1906,7 +2139,7 @@
       "retweet_count": 190
      },
      "cred": 85,
-     "heat": 52,
+     "heat": 50,
      "pos": [
       "公式アカウントの発表"
      ],
@@ -1937,9 +2170,9 @@
    "verdict": "confirmed",
    "title": "We’re releasing two new Gemini Audio models:",
    "summary": null,
-   "score": 70,
+   "score": 69,
    "credibility": 90,
-   "heat": 41,
+   "heat": 38,
    "first_seen": "2026-12-02T17:14:46.000Z",
    "latest": "2026-12-02T17:14:46.000Z",
    "authors": [
@@ -1974,7 +2207,7 @@
       "retweet_count": 68
      },
      "cred": 90,
-     "heat": 41,
+     "heat": 38,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -2003,83 +2236,13 @@
    "usable": false
   },
   {
-   "id": "4b12ce79b9",
-   "verdict": "confirmed",
-   "title": "The value of open models is in the freedom to build on your terms.",
-   "summary": null,
-   "score": 70,
-   "credibility": 90,
-   "heat": 41,
-   "first_seen": "2026-12-03T14:03:32.000Z",
-   "latest": "2026-12-03T14:03:32.000Z",
-   "authors": [
-    {
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "NVIDIA公式AIアカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128490322451677275",
-     "url": "https://x.com/NVIDIAAI/status/2128490322451677275",
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
-     "text": "The value of open models is in the freedom to build on your terms.\n\nResearchers experiment. Developers run models locally. Startups build on them. Enterprises keep control of their data.\n\nDifferent builders, different reasons to go open. https://t.co/EDOeSSC930",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-03T14:03:32.000Z",
-     "metrics": {
-      "bookmark_count": 17,
-      "impression_count": 7592,
-      "like_count": 199,
-      "quote_count": 7,
-      "reply_count": 25,
-      "retweet_count": 31
-     },
-     "cred": 90,
-     "heat": 41,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "NVIDIA公式AIアカウント"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "bd13b2cb88",
    "verdict": "confirmed",
    "title": "What does stacking blocks have to do with picking strawberries?",
    "summary": null,
-   "score": 69,
+   "score": 68,
    "credibility": 90,
-   "heat": 27,
+   "heat": 25,
    "first_seen": "2026-12-02T00:17:35.000Z",
    "latest": "2026-12-02T00:17:35.000Z",
    "authors": [
@@ -2114,7 +2277,7 @@
       "retweet_count": 23
      },
      "cred": 90,
-     "heat": 27,
+     "heat": 25,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -2156,9 +2319,9 @@
    "verdict": "confirmed",
    "title": "スタートアップ向けAPIクレジット提供プログラム開始",
    "summary": null,
-   "score": 69,
+   "score": 68,
    "credibility": 100,
-   "heat": 23,
+   "heat": 21,
    "first_seen": "2026-12-02T23:00:00.000Z",
    "latest": "2026-12-02T23:00:00.000Z",
    "authors": [
@@ -2193,7 +2356,7 @@
       "retweet_count": 17
      },
      "cred": 100,
-     "heat": 23,
+     "heat": 21,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -2230,13 +2393,83 @@
    "usable": false
   },
   {
+   "id": "4b12ce79b9",
+   "verdict": "confirmed",
+   "title": "The value of open models is in the freedom to build on your terms.",
+   "summary": null,
+   "score": 68,
+   "credibility": 90,
+   "heat": 34,
+   "first_seen": "2026-12-03T14:03:32.000Z",
+   "latest": "2026-12-03T14:03:32.000Z",
+   "authors": [
+    {
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "NVIDIA公式AIアカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128490322451677275",
+     "url": "https://x.com/NVIDIAAI/status/2128490322451677275",
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
+     "text": "The value of open models is in the freedom to build on your terms.\n\nResearchers experiment. Developers run models locally. Startups build on them. Enterprises keep control of their data.\n\nDifferent builders, different reasons to go open. https://t.co/EDOeSSC930",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T14:03:32.000Z",
+     "metrics": {
+      "bookmark_count": 17,
+      "impression_count": 7592,
+      "like_count": 199,
+      "quote_count": 7,
+      "reply_count": 25,
+      "retweet_count": 31
+     },
+     "cred": 90,
+     "heat": 34,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "NVIDIA公式AIアカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "d7c517fd1a",
    "verdict": "confirmed",
    "title": "to everyone who +1’d “when EU?”",
    "summary": null,
-   "score": 68,
+   "score": 67,
    "credibility": 90,
-   "heat": 35,
+   "heat": 33,
    "first_seen": "2026-12-02T15:25:25.000Z",
    "latest": "2026-12-02T15:25:25.000Z",
    "authors": [
@@ -2271,7 +2504,7 @@
       "retweet_count": 22
      },
      "cred": 90,
-     "heat": 35,
+     "heat": 33,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -2300,237 +2533,13 @@
    "usable": false
   },
   {
-   "id": "f81050cdcd",
-   "verdict": "confirmed",
-   "title": "Sakana API Platform、エンタープライズ向けに正式提供開始",
-   "summary": null,
-   "score": 67,
-   "credibility": 100,
-   "heat": 18,
-   "first_seen": "2026-12-01T02:05:58.000Z",
-   "latest": "2026-12-01T02:05:58.000Z",
-   "authors": [
-    {
-     "username": "SakanaAILabs",
-     "name": "Sakana AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "Sakana AI公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127584963998711869",
-     "url": "https://x.com/SakanaAILabs/status/2127584963998711869",
-     "username": "SakanaAILabs",
-     "name": "Sakana AI",
-     "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
-     "text": "Sakana API Platform、エンタープライズ向けに正式提供開始\n\nFugu、NamazuのAPIを、チーム・ワークスペース・利用量を一元管理してご利用いただけます。\n\n先行して、株式会社日立製作所様、富士ソフト株式会社様にご採用いただきました。\n\n詳細：https://t.co/FTDjLLDjKq 🐟 https://t.co/iYl9jGoqZQ",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-01T02:05:58.000Z",
-     "metrics": {
-      "bookmark_count": 23,
-      "impression_count": 28134,
-      "like_count": 152,
-      "quote_count": 13,
-      "reply_count": 4,
-      "retweet_count": 34
-     },
-     "cred": 100,
-     "heat": 18,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント",
-      "一次情報リンク（sakana.ai）"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "Sakana AI公式"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://sakana.ai/api-platform/",
-     "domain": "sakana.ai",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント",
-    "一次情報リンク（sakana.ai）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "273c62da34",
-   "verdict": "confirmed",
-   "title": "AI capability and safety go hand in hand.",
-   "summary": null,
-   "score": 67,
-   "credibility": 90,
-   "heat": 32,
-   "first_seen": "2026-12-03T15:37:06.000Z",
-   "latest": "2026-12-03T15:37:06.000Z",
-   "authors": [
-    {
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "NVIDIA公式AIアカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128513865759838520",
-     "url": "https://x.com/NVIDIAAI/status/2128513865759838520",
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
-     "text": "AI capability and safety go hand in hand.\n\n@JensenHuang shared how the two build on each other at #NVIDIAGTC D.C. https://t.co/2MW2mlYF9d",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-03T15:37:06.000Z",
-     "metrics": {
-      "bookmark_count": 5,
-      "impression_count": 3585,
-      "like_count": 71,
-      "quote_count": 2,
-      "reply_count": 8,
-      "retweet_count": 10
-     },
-     "cred": 90,
-     "heat": 32,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "NVIDIA公式AIアカウント"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "0b63742413",
-   "verdict": "promising",
-   "title": "Fast and Adaptive Visual Memory for Video and World Models",
-   "summary": null,
-   "score": 67,
-   "credibility": 85,
-   "heat": 41,
-   "first_seen": "2026-12-03T20:16:37.000Z",
-   "latest": "2026-12-03T20:16:37.000Z",
-   "authors": [
-    {
-     "username": "_akhaliq",
-     "name": "AK",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128584209233228259",
-     "url": "https://x.com/_akhaliq/status/2128584209233228259",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "Fast and Adaptive Visual Memory for Video and World Models\n\npaper: https://t.co/MPGhwG8CXU https://t.co/sp1h7XFhk6",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-03T20:16:37.000Z",
-     "metrics": {
-      "bookmark_count": 16,
-      "impression_count": 3589,
-      "like_count": 28,
-      "quote_count": 0,
-      "reply_count": 6,
-      "retweet_count": 5
-     },
-     "cred": 85,
-     "heat": 41,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://huggingface.co/papers/2612.04174",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "777cd6d433",
    "verdict": "confirmed",
    "title": "Qwen3.8-27B earned 13000+ likes in its first month, a new Hub record. We are gra…",
    "summary": null,
    "score": 66,
    "credibility": 90,
-   "heat": 31,
+   "heat": 30,
    "first_seen": "2026-12-01T16:03:54.000Z",
    "latest": "2026-12-01T16:03:54.000Z",
    "authors": [
@@ -2565,7 +2574,7 @@
       "retweet_count": 28
      },
      "cred": 90,
-     "heat": 31,
+     "heat": 30,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -2594,67 +2603,67 @@
    "usable": false
   },
   {
-   "id": "c840b284e1",
+   "id": "932ab1d4ce",
    "verdict": "promising",
-   "title": "Synchro",
+   "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
    "summary": null,
    "score": 66,
-   "credibility": 85,
-   "heat": 38,
-   "first_seen": "2026-12-03T19:52:29.000Z",
-   "latest": "2026-12-03T19:52:29.000Z",
+   "credibility": 78,
+   "heat": 49,
+   "first_seen": "2026-12-04T02:40:08.000Z",
+   "latest": "2026-12-04T02:40:08.000Z",
    "authors": [
     {
-     "username": "_akhaliq",
-     "name": "AK",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
      "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2128578135549714912",
-     "url": "https://x.com/_akhaliq/status/2128578135549714912",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "Synchro\n\nLearning a Unified Video World Model with View-Time Autoregression\n\npaper: https://t.co/8342dFdhNk https://t.co/J6QxZLOt2b",
-     "lang": "en",
+     "id": "2128680724513620086",
+     "url": "https://x.com/itmedia_news/status/2128680724513620086",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる　「AIを活用した最先端の対策」後に再開へ\nhttps://t.co/INEUnmjiW3",
+     "lang": "ja",
      "text_ja": null,
-     "created_at": "2026-12-03T19:52:29.000Z",
+     "created_at": "2026-12-04T02:40:08.000Z",
      "metrics": {
-      "bookmark_count": 23,
-      "impression_count": 3707,
-      "like_count": 20,
-      "quote_count": 1,
+      "bookmark_count": 19,
+      "impression_count": 7981,
+      "like_count": 49,
+      "quote_count": 3,
       "reply_count": 0,
-      "retweet_count": 5
+      "retweet_count": 46
      },
-     "cred": 85,
-     "heat": 38,
+     "cred": 78,
+     "heat": 49,
      "pos": [
       "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
+      "組織認証アカウント"
      ],
      "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
     }
    ],
    "links": [
     {
-     "url": "https://huggingface.co/papers/2612.04228",
-     "domain": "huggingface.co",
-     "primary": true
+     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
+     "domain": "itmedia.co.jp",
+     "primary": false
     }
    ],
    "reasons_pos": [
     "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -2674,9 +2683,9 @@
    "verdict": "confirmed",
    "title": "Speech synthesis model Qwen-Audio-3.1-TTS-Plus has ranked on both the Provider V…",
    "summary": null,
-   "score": 65,
+   "score": 64,
    "credibility": 90,
-   "heat": 27,
+   "heat": 26,
    "first_seen": "2026-12-01T16:00:18.000Z",
    "latest": "2026-12-01T16:00:18.000Z",
    "authors": [
@@ -2711,7 +2720,7 @@
       "retweet_count": 23
      },
      "cred": 90,
-     "heat": 27,
+     "heat": 26,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -2744,9 +2753,9 @@
    "verdict": "confirmed",
    "title": "We’re expanding OpenShell to give teams more control over what agents can access…",
    "summary": null,
-   "score": 65,
+   "score": 64,
    "credibility": 93,
-   "heat": 22,
+   "heat": 21,
    "first_seen": "2026-12-01T22:11:14.000Z",
    "latest": "2026-12-01T22:11:14.000Z",
    "authors": [
@@ -2781,7 +2790,7 @@
       "retweet_count": 14
      },
      "cred": 93,
-     "heat": 22,
+     "heat": 21,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -2820,9 +2829,9 @@
    "verdict": "confirmed",
    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate, our new native audio mode…",
    "summary": null,
-   "score": 65,
+   "score": 64,
    "credibility": 90,
-   "heat": 27,
+   "heat": 25,
    "first_seen": "2026-12-02T17:15:58.000Z",
    "latest": "2026-12-02T17:15:58.000Z",
    "authors": [
@@ -2857,7 +2866,7 @@
       "retweet_count": 18
      },
      "cred": 90,
-     "heat": 27,
+     "heat": 25,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -2886,59 +2895,137 @@
    "usable": false
   },
   {
-   "id": "46f9688dc6",
-   "verdict": "promising",
-   "title": "magic words for better backend",
+   "id": "273c62da34",
+   "verdict": "confirmed",
+   "title": "AI capability and safety go hand in hand.",
    "summary": null,
    "score": 64,
-   "credibility": 70,
-   "heat": 54,
-   "first_seen": "2026-12-03T14:25:21.000Z",
-   "latest": "2026-12-03T14:25:21.000Z",
+   "credibility": 90,
+   "heat": 24,
+   "first_seen": "2026-12-03T15:37:06.000Z",
+   "latest": "2026-12-03T15:37:06.000Z",
    "authors": [
     {
-     "username": "swyx",
-     "name": "swyx 🔜 aie.codes",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "AI Engineer Summit主催・開発者",
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "NVIDIA公式AIアカウント",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2128495811449491895",
-     "url": "https://x.com/swyx/status/2128495811449491895",
-     "username": "swyx",
-     "name": "swyx 🔜 aie.codes",
-     "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg",
-     "text": "magic words for better backend\n\n• effect-ts\n• audit log\n• local-first\n• cloudflare\n• feature flag\n• gemini neon\n• observability\n• context layer\n• event-sourced\n• authn vs authz\n• durable objects\n• chaos engineering \n• anomaly detection\n• PII/secret redaction\n• versioning schemas\n• batching db queries\n• NSA CNSA Suite 2.0\n• explicit state machine\n• composable primitives\n• workflow orchestration\n• preemptive pluralization\n• control plane vs data plane\n• I/O bound vs compute bound",
+     "id": "2128513865759838520",
+     "url": "https://x.com/NVIDIAAI/status/2128513865759838520",
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
+     "text": "AI capability and safety go hand in hand.\n\n@JensenHuang shared how the two build on each other at #NVIDIAGTC D.C. https://t.co/2MW2mlYF9d",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-03T14:25:21.000Z",
+     "created_at": "2026-12-03T15:37:06.000Z",
      "metrics": {
-      "bookmark_count": 533,
-      "impression_count": 16861,
-      "like_count": 411,
-      "quote_count": 6,
-      "reply_count": 70,
-      "retweet_count": 19
+      "bookmark_count": 5,
+      "impression_count": 3585,
+      "like_count": 71,
+      "quote_count": 2,
+      "reply_count": 8,
+      "retweet_count": 10
      },
-     "cred": 70,
-     "heat": 54,
+     "cred": 90,
+     "heat": 24,
      "pos": [
-      "信頼リストの研究者・記者"
+      "公式アカウントの発表",
+      "組織認証アカウント"
      ],
      "neg": [],
-     "author_type": "practitioner",
-     "author_role": "AI Engineer Summit主催・開発者"
+     "author_type": "official",
+     "author_role": "NVIDIA公式AIアカウント"
     }
    ],
    "links": [],
    "reasons_pos": [
-    "信頼リストの研究者・記者"
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "4ea8ec60e4",
+   "verdict": "confirmed",
+   "title": "We’re building open models you can customize with your data and run on your infr…",
+   "summary": null,
+   "score": 63,
+   "credibility": 93,
+   "heat": 17,
+   "first_seen": "2026-12-01T21:11:09.000Z",
+   "latest": "2026-12-01T21:11:09.000Z",
+   "authors": [
+    {
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "NVIDIA公式AIアカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127873158245998930",
+     "url": "https://x.com/NVIDIAAI/status/2127873158245998930",
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
+     "text": "We’re building open models you can customize with your data and run on your infrastructure.\n\nAt #NVIDIAGTC Washington, D.C., we’re announcing Nemotron 4 Super for coding and enterprise agents, expected in early 2027, alongside new open models and tools for finance, robotics, autonomous mobility, and healthcare.\n\nSee what’s new: https://t.co/sO7pOZzk2k",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-01T21:11:09.000Z",
+     "metrics": {
+      "bookmark_count": 17,
+      "impression_count": 5304,
+      "like_count": 144,
+      "quote_count": 7,
+      "reply_count": 11,
+      "retweet_count": 15
+     },
+     "cred": 93,
+     "heat": 17,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "NVIDIA公式AIアカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "http://nvda.ws/4jn6RkL",
+     "domain": "nvda.ws",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -2958,9 +3045,9 @@
    "verdict": "confirmed",
    "title": "“Today we’re announcing the Model Risk Bench… The ecosystem is uniting to streng…",
    "summary": null,
-   "score": 63,
+   "score": 62,
    "credibility": 100,
-   "heat": 7,
+   "heat": 6,
    "first_seen": "2026-12-01T21:28:55.000Z",
    "latest": "2026-12-01T21:28:55.000Z",
    "authors": [
@@ -2995,7 +3082,7 @@
       "retweet_count": 6
      },
      "cred": 100,
-     "heat": 7,
+     "heat": 6,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント",
@@ -3032,165 +3119,13 @@
    "usable": false
   },
   {
-   "id": "4ea8ec60e4",
-   "verdict": "confirmed",
-   "title": "We’re building open models you can customize with your data and run on your infr…",
-   "summary": null,
-   "score": 63,
-   "credibility": 93,
-   "heat": 18,
-   "first_seen": "2026-12-01T21:11:09.000Z",
-   "latest": "2026-12-01T21:11:09.000Z",
-   "authors": [
-    {
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "NVIDIA公式AIアカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127873158245998930",
-     "url": "https://x.com/NVIDIAAI/status/2127873158245998930",
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
-     "text": "We’re building open models you can customize with your data and run on your infrastructure.\n\nAt #NVIDIAGTC Washington, D.C., we’re announcing Nemotron 4 Super for coding and enterprise agents, expected in early 2027, alongside new open models and tools for finance, robotics, autonomous mobility, and healthcare.\n\nSee what’s new: https://t.co/sO7pOZzk2k",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-01T21:11:09.000Z",
-     "metrics": {
-      "bookmark_count": 17,
-      "impression_count": 5304,
-      "like_count": 144,
-      "quote_count": 7,
-      "reply_count": 11,
-      "retweet_count": 15
-     },
-     "cred": 93,
-     "heat": 18,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "NVIDIA公式AIアカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "http://nvda.ws/4jn6RkL",
-     "domain": "nvda.ws",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "ff5a3cf5ee",
-   "verdict": "promising",
-   "title": "RoMA",
-   "summary": null,
-   "score": 63,
-   "credibility": 85,
-   "heat": 30,
-   "first_seen": "2026-12-03T19:56:01.000Z",
-   "latest": "2026-12-03T19:56:01.000Z",
-   "authors": [
-    {
-     "username": "_akhaliq",
-     "name": "AK",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128579025300025471",
-     "url": "https://x.com/_akhaliq/status/2128579025300025471",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "RoMA\n\nVLM as Universal Robot Policy via Environment Scaling\n\npaper: https://t.co/AO06CDcmdi https://t.co/YgK4rxVz0n",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-03T19:56:01.000Z",
-     "metrics": {
-      "bookmark_count": 6,
-      "impression_count": 3361,
-      "like_count": 13,
-      "quote_count": 0,
-      "reply_count": 2,
-      "retweet_count": 3
-     },
-     "cred": 85,
-     "heat": 30,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://huggingface.co/papers/2611.41797",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "3286fe8e2b",
    "verdict": "confirmed",
    "title": "\"OpenShell is the three-point seatbelt for agents.”",
    "summary": null,
    "score": 62,
    "credibility": 90,
-   "heat": 21,
+   "heat": 19,
    "first_seen": "2026-12-02T22:50:34.000Z",
    "latest": "2026-12-02T22:50:34.000Z",
    "authors": [
@@ -3225,7 +3160,7 @@
       "retweet_count": 13
      },
      "cred": 90,
-     "heat": 21,
+     "heat": 19,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -3254,13 +3189,157 @@
    "usable": false
   },
   {
+   "id": "7a41332491",
+   "verdict": "promising",
+   "title": "人工知能学会 合同研究会2026の招待講演スライドを公開しました",
+   "summary": null,
+   "score": 62,
+   "credibility": 78,
+   "heat": 38,
+   "first_seen": "2026-12-04T03:13:24.000Z",
+   "latest": "2026-12-04T03:13:24.000Z",
+   "authors": [
+    {
+     "username": "ai_database",
+     "name": "AIDB",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介メディア「AIDB」運営",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128689098210890079",
+     "url": "https://x.com/ai_database/status/2128689098210890079",
+     "username": "ai_database",
+     "name": "AIDB",
+     "avatar": "https://pbs.twimg.com/profile_images/2074743630062030848/IXDLZ2Km_normal.jpg",
+     "text": "人工知能学会 合同研究会2026の招待講演スライドを公開しました\nhttps://t.co/j5PcFLocig",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-04T03:13:24.000Z",
+     "metrics": {
+      "bookmark_count": 10,
+      "impression_count": 2152,
+      "like_count": 24,
+      "quote_count": 1,
+      "reply_count": 1,
+      "retweet_count": 3
+     },
+     "cred": 78,
+     "heat": 38,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介メディア「AIDB」運営"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://ai-data-base.com/news/sigais2026-slides",
+     "domain": "ai-data-base.com",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "46f9688dc6",
+   "verdict": "promising",
+   "title": "magic words for better backend",
+   "summary": null,
+   "score": 61,
+   "credibility": 70,
+   "heat": 47,
+   "first_seen": "2026-12-03T14:25:21.000Z",
+   "latest": "2026-12-03T14:25:21.000Z",
+   "authors": [
+    {
+     "username": "swyx",
+     "name": "swyx 🔜 aie.codes",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "AI Engineer Summit主催・開発者",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128495811449491895",
+     "url": "https://x.com/swyx/status/2128495811449491895",
+     "username": "swyx",
+     "name": "swyx 🔜 aie.codes",
+     "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg",
+     "text": "magic words for better backend\n\n• effect-ts\n• audit log\n• local-first\n• cloudflare\n• feature flag\n• gemini neon\n• observability\n• context layer\n• event-sourced\n• authn vs authz\n• durable objects\n• chaos engineering \n• anomaly detection\n• PII/secret redaction\n• versioning schemas\n• batching db queries\n• NSA CNSA Suite 2.0\n• explicit state machine\n• composable primitives\n• workflow orchestration\n• preemptive pluralization\n• control plane vs data plane\n• I/O bound vs compute bound",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T14:25:21.000Z",
+     "metrics": {
+      "bookmark_count": 533,
+      "impression_count": 16861,
+      "like_count": 411,
+      "quote_count": 6,
+      "reply_count": 70,
+      "retweet_count": 19
+     },
+     "cred": 70,
+     "heat": 47,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "AI Engineer Summit主催・開発者"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "ca2739a160",
    "verdict": "promising",
    "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
    "summary": null,
-   "score": 62,
+   "score": 60,
    "credibility": 78,
-   "heat": 39,
+   "heat": 34,
    "first_seen": "2026-12-03T08:40:09.000Z",
    "latest": "2026-12-03T08:40:09.000Z",
    "authors": [
@@ -3295,7 +3374,7 @@
       "retweet_count": 101
      },
      "cred": 78,
-     "heat": 39,
+     "heat": 34,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -3330,15 +3409,15 @@
    "usable": false
   },
   {
-   "id": "6eed9313c9",
+   "id": "0b63742413",
    "verdict": "promising",
-   "title": "Rover",
+   "title": "Fast and Adaptive Visual Memory for Video and World Models",
    "summary": null,
    "score": 60,
    "credibility": 85,
    "heat": 22,
-   "first_seen": "2026-12-03T19:54:18.000Z",
-   "latest": "2026-12-03T19:54:18.000Z",
+   "first_seen": "2026-12-03T20:16:37.000Z",
+   "latest": "2026-12-03T20:16:37.000Z",
    "authors": [
     {
      "username": "_akhaliq",
@@ -3353,22 +3432,22 @@
    "post_count": 1,
    "posts": [
     {
-     "id": "2128578595853668748",
-     "url": "https://x.com/_akhaliq/status/2128578595853668748",
+     "id": "2128584209233228259",
+     "url": "https://x.com/_akhaliq/status/2128584209233228259",
      "username": "_akhaliq",
      "name": "AK",
      "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "Rover\n\nInteraction-Preserving Video Reshooting\n\npaper: https://t.co/FOfjk8GbZe https://t.co/x3agl68ZVi",
+     "text": "Fast and Adaptive Visual Memory for Video and World Models\n\npaper: https://t.co/MPGhwG8CXU https://t.co/sp1h7XFhk6",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-03T19:54:18.000Z",
+     "created_at": "2026-12-03T20:16:37.000Z",
      "metrics": {
-      "bookmark_count": 6,
-      "impression_count": 3004,
-      "like_count": 5,
+      "bookmark_count": 16,
+      "impression_count": 3589,
+      "like_count": 28,
       "quote_count": 0,
-      "reply_count": 0,
-      "retweet_count": 0
+      "reply_count": 6,
+      "retweet_count": 5
      },
      "cred": 85,
      "heat": 22,
@@ -3383,7 +3462,7 @@
    ],
    "links": [
     {
-     "url": "https://huggingface.co/papers/2612.04354",
+     "url": "https://huggingface.co/papers/2612.04174",
      "domain": "huggingface.co",
      "primary": true
     }
@@ -3406,15 +3485,159 @@
    "usable": false
   },
   {
-   "id": "932f859213",
+   "id": "c840b284e1",
    "verdict": "promising",
-   "title": "We have only had real AI agents for a year or so.",
+   "title": "Synchro",
+   "summary": null,
+   "score": 60,
+   "credibility": 85,
+   "heat": 22,
+   "first_seen": "2026-12-03T19:52:29.000Z",
+   "latest": "2026-12-03T19:52:29.000Z",
+   "authors": [
+    {
+     "username": "_akhaliq",
+     "name": "AK",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128578135549714912",
+     "url": "https://x.com/_akhaliq/status/2128578135549714912",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "Synchro\n\nLearning a Unified Video World Model with View-Time Autoregression\n\npaper: https://t.co/8342dFdhNk https://t.co/J6QxZLOt2b",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T19:52:29.000Z",
+     "metrics": {
+      "bookmark_count": 23,
+      "impression_count": 3707,
+      "like_count": 20,
+      "quote_count": 1,
+      "reply_count": 0,
+      "retweet_count": 5
+     },
+     "cred": 85,
+     "heat": 22,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2612.04228",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "ca2c08ccb1",
+   "verdict": "promising",
+   "title": "AI NEWS: Apple, Google, Microsoft, and OpenAI just urged the internet to upgrade…",
    "summary": null,
    "score": 60,
    "credibility": 70,
-   "heat": 45,
-   "first_seen": "2026-12-03T16:39:41.000Z",
-   "latest": "2026-12-03T16:39:41.000Z",
+   "heat": 46,
+   "first_seen": "2026-12-04T04:18:06.000Z",
+   "latest": "2026-12-04T04:18:06.000Z",
+   "authors": [
+    {
+     "username": "rowancheung",
+     "name": "Rowan Cheung",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AIニュースレター発行者",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128705377315307724",
+     "url": "https://x.com/rowancheung/status/2128705377315307724",
+     "username": "rowancheung",
+     "name": "Rowan Cheung",
+     "avatar": "https://pbs.twimg.com/profile_images/2074937954930163712/OhHIBRV7_normal.jpg",
+     "text": "AI NEWS: Apple, Google, Microsoft, and OpenAI just urged the internet to upgrade its encryption.\n\nPlus, more developments from Anthropic, Nvidia, DoorDash, DeepSeek, and Bernie Sanders.\n\nHere's what you need to know:\n\n1. Apple, Google, Microsoft, and OpenAI urged organizations to move the internet's encryption to quantum-proof standards, after the NSA said yesterday that AI labs had made discoveries affecting some encryption in use today. Cloudflare CEO Matthew Prince said \"this is no longer a drill,\" but also caught flak for using the fear as marketing for Cloudflare.\n\n2. OpenAI ended November with about $50B in annualized revenue, roughly flat from 2 months earlier and nearly 20% below its internal outlook for the quarter, per the WSJ. ChatGPT ads have reached $3B in ARR though, and it ended Q3 with more than $130B on its balance sheet.\n\n3. Jensen Huang admitted to House lawmakers yesterday that Nvidia's AI chips have been smuggled into China, a year and a half after insisting he'd seen \"no evidence\" of it.\n\n4. Anthropic said yesterday that an internal Claude research model produced a counterexample to the decades-old invariant subspace problem on Hilbert spaces, and formalized the proof. Between this and the encryption findings, it's been a big week for AI and math.\n\n5. Bernie Sanders declared AI a \"national emergency\" in a Senate floor speech yesterday, calling for a pause on advanced AI and a ban on superintelligence. It's symbolic since only the president can declare one, but he plans to bring both back next year when Democrats hold the House and Senate.\n\n6. DoorDash disclosed a cyberattack where hackers used automated AI tools to access customers' names, emails, phone numbers, and addresses across the US, Canada, and Australia between Oct. 22 and Nov. 25. Unfortunately, I only expect to see more of these...\n\n7. Google released Gemini 4 Live and Gemini 4 Live Translate yesterday, voice models that start talking in 0.39 seconds and translate across 70+ languages through any headphones. Both come to Google's smart glasses on Dec. 10. Real-time live translation in your glasses is about to become very real.\n\n8. Black Forest Labs released FLUX 3.1 Image, calling it the \"fastest frontier image model in the world.\" It creates and edits images in 3 seconds, vs. roughly 14 for Google's Nano Banana 2.1 and nearly a minute for OpenAI's GPT Image 2.6 Flare.\n\n9. Jeff Dean's Discovery Loop raised $1.2B in seed funding yesterday, just 3 months after launch, with Geoffrey Hinton, Yann LeCun, and Fei-Fei Li among its 200+ individual backers. A $1.2B seed round (!)\n\n10. The OpenAI Foundation now ranks as the biggest U.S. charity by assets, with a tax filing putting it at about $167B (more than the Gates Foundation or Harvard)\n\n11. Chinese AI lab DeepSeek published a policy saying it may withhold its most powerful models from public download if they fail its internal safety checks. Interesting to see a Chinese lab move in the same direction as American labs this week.\n\n12. Congress passed a bill yesterday that clears the way for faster U.S. data center and power plant construction, while requiring the facilities to pay for their own grid upgrades.\n\n...and here's your daily reminder that this is the worst AI will ever be.",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T04:18:06.000Z",
+     "metrics": {
+      "bookmark_count": 11,
+      "impression_count": 6087,
+      "like_count": 37,
+      "quote_count": 2,
+      "reply_count": 17,
+      "retweet_count": 4
+     },
+     "cred": 70,
+     "heat": 46,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AIニュースレター発行者"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "febf6fa9e7",
+   "verdict": "promising",
+   "title": "I caused Claude to do an analysis of the changelog, and there is no sign of an a…",
+   "summary": null,
+   "score": 60,
+   "credibility": 70,
+   "heat": 46,
+   "first_seen": "2026-12-04T02:37:18.000Z",
+   "latest": "2026-12-04T02:37:18.000Z",
    "authors": [
     {
      "username": "emollick",
@@ -3429,25 +3652,25 @@
    "post_count": 1,
    "posts": [
     {
-     "id": "2128529616847667682",
-     "url": "https://x.com/emollick/status/2128529616847667682",
+     "id": "2128680012224385359",
+     "url": "https://x.com/emollick/status/2128680012224385359",
      "username": "emollick",
      "name": "Ethan Mollick",
      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026. https://t.co/XTM0Nfp8WY",
+     "text": "I caused Claude to do an analysis of the changelog, and there is no sign of an acceleration in major launches, though updates are increasing. https://t.co/unPtQlDSZL https://t.co/qvEY4RIJHe",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-03T16:39:41.000Z",
+     "created_at": "2026-12-04T02:37:18.000Z",
      "metrics": {
-      "bookmark_count": 14,
-      "impression_count": 19172,
-      "like_count": 209,
-      "quote_count": 4,
-      "reply_count": 108,
-      "retweet_count": 10
+      "bookmark_count": 16,
+      "impression_count": 12576,
+      "like_count": 87,
+      "quote_count": 3,
+      "reply_count": 47,
+      "retweet_count": 3
      },
      "cred": 70,
-     "heat": 45,
+     "heat": 46,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -3480,7 +3703,7 @@
    "summary": null,
    "score": 59,
    "credibility": 85,
-   "heat": 21,
+   "heat": 20,
    "first_seen": "2026-12-01T09:48:37.000Z",
    "latest": "2026-12-01T09:48:37.000Z",
    "authors": [
@@ -3515,7 +3738,7 @@
       "retweet_count": 21
      },
      "cred": 85,
-     "heat": 21,
+     "heat": 20,
      "pos": [
       "公式アカウントの発表"
      ],
@@ -3548,7 +3771,7 @@
    "summary": null,
    "score": 59,
    "credibility": 90,
-   "heat": 13,
+   "heat": 12,
    "first_seen": "2026-12-01T20:41:58.000Z",
    "latest": "2026-12-01T20:41:58.000Z",
    "authors": [
@@ -3583,7 +3806,7 @@
       "retweet_count": 8
      },
      "cred": 90,
-     "heat": 13,
+     "heat": 12,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -3612,283 +3835,129 @@
    "usable": false
   },
   {
-   "id": "f0a03ccbed",
+   "id": "40272e6348",
    "verdict": "promising",
-   "title": "Beers",
+   "title": "研究者らは「AIが\"物理法則に従った動画\"を作る」仕組みを開発したとの発表。",
    "summary": null,
    "score": 59,
-   "credibility": 85,
-   "heat": 19,
-   "first_seen": "2026-12-03T07:39:35.000Z",
-   "latest": "2026-12-03T07:39:35.000Z",
+   "credibility": 75,
+   "heat": 34,
+   "first_seen": "2026-12-04T04:02:14.000Z",
+   "latest": "2026-12-04T04:02:14.000Z",
    "authors": [
     {
-     "username": "_akhaliq",
-     "name": "AK",
+     "username": "ai_database",
+     "name": "AIDB",
      "tier": 2,
      "type": "commentator",
      "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
+     "role": "AI論文紹介メディア「AIDB」運営",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2128393698279125138",
-     "url": "https://x.com/_akhaliq/status/2128393698279125138",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "Beers\n\nUnlocking Pixel-Space Generation in Pretrained Vision-Language Model\n\npaper: https://t.co/PUAVWy4lbM https://t.co/Dmaox6SzNH",
-     "lang": "en",
+     "id": "2128701386280010014",
+     "url": "https://x.com/ai_database/status/2128701386280010014",
+     "username": "ai_database",
+     "name": "AIDB",
+     "avatar": "https://pbs.twimg.com/profile_images/2074743630062030848/IXDLZ2Km_normal.jpg",
+     "text": "研究者らは「AIが\"物理法則に従った動画\"を作る」仕組みを開発したとの発表。\nなぜなら、今の動画生成AIはそれっぽい映像を作れても、物理がほぼデタラメだからだそうです。\n\n今回作られた仕組みは、以下の順序を辿ることで「落ちる速さや跳ね方」をAI自身が測り、物理法則とずれていれば作り直します。\n\n（１）まず物理シミュレーターで動きを計算\n（２）動画を描く\n（３）できた映像のボールを自分で測る\n（４）設定ミスなら計算をやり直し\n（５）映像がずれたときだけ動画を作り直す\n\n完成した動画には、\n・指示した数値\n・映像から測った数値\nを並べた表も付くため、物理どおりに動いているか人間も確かめられる仕様になっています。\n\n計画や修正の判断にClaude Opus 5.5やGPT-6 Astra、Gemini 4 Argonなどの最新モデルを使うと合格率は93〜100%（軌跡まで厳しく検証しても約9割）に達し、動画を作る回数も平均1〜2回で済んだとのことです。\n\nただし現在はボールや箱など形が変わらない硬い物体が対象で、水や布など柔らかい動きにはまだ対応していません。",
+     "lang": "ja",
      "text_ja": null,
-     "created_at": "2026-12-03T07:39:35.000Z",
+     "created_at": "2026-12-04T04:02:14.000Z",
      "metrics": {
-      "bookmark_count": 28,
-      "impression_count": 5614,
-      "like_count": 26,
+      "bookmark_count": 6,
+      "impression_count": 1266,
+      "like_count": 12,
       "quote_count": 0,
-      "reply_count": 11,
-      "retweet_count": 3
-     },
-     "cred": 85,
-     "heat": 19,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://huggingface.co/papers/2612.03216",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "946e618949",
-   "verdict": "confirmed",
-   "title": "We’re working with @CloudNativeFdn and contributors to help devs build and secur…",
-   "summary": null,
-   "score": 58,
-   "credibility": 90,
-   "heat": 9,
-   "first_seen": "2026-12-01T22:28:59.000Z",
-   "latest": "2026-12-01T22:28:59.000Z",
-   "authors": [
-    {
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "NVIDIA公式AIアカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127892746484768952",
-     "url": "https://x.com/NVIDIAAI/status/2127892746484768952",
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
-     "text": "We’re working with @CloudNativeFdn and contributors to help devs build and secure agents with OpenShell. \n\nSee how to get involved. 👇 https://t.co/rIrl4f425b",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-01T22:28:59.000Z",
-     "metrics": {
-      "bookmark_count": 8,
-      "impression_count": 9063,
-      "like_count": 40,
-      "quote_count": 1,
-      "reply_count": 6,
-      "retweet_count": 3
-     },
-     "cred": 90,
-     "heat": 9,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "NVIDIA公式AIアカウント"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "72c5a9dcaa",
-   "verdict": "confirmed",
-   "title": "Dev Community Live Agent Gauntlet at GTC DC",
-   "summary": null,
-   "score": 58,
-   "credibility": 90,
-   "heat": 9,
-   "first_seen": "2026-12-02T16:10:29.000Z",
-   "latest": "2026-12-02T16:10:29.000Z",
-   "authors": [
-    {
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "tier": 1,
-     "type": "official",
-     "type_label": "公式",
-     "role": "NVIDIA公式AIアカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128159879672021481",
-     "url": "https://x.com/NVIDIAAI/status/2128159879672021481",
-     "username": "NVIDIAAI",
-     "name": "NVIDIA AI",
-     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
-     "text": "Dev Community Live Agent Gauntlet  at GTC DC https://t.co/B1DChvFv4u",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-02T16:10:29.000Z",
-     "metrics": {
-      "bookmark_count": 5,
-      "impression_count": 3770,
-      "like_count": 29,
-      "quote_count": 0,
-      "reply_count": 1,
-      "retweet_count": 2
-     },
-     "cred": 90,
-     "heat": 9,
-     "pos": [
-      "公式アカウントの発表",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "NVIDIA公式AIアカウント"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "公式アカウントの発表",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "38170284b7",
-   "verdict": "promising",
-   "title": "PaddleOCR-VL-1.8",
-   "summary": null,
-   "score": 58,
-   "credibility": 85,
-   "heat": 18,
-   "first_seen": "2026-12-03T08:29:19.000Z",
-   "latest": "2026-12-03T08:29:19.000Z",
-   "authors": [
-    {
-     "username": "_akhaliq",
-     "name": "AK",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AI論文紹介アカウント",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128406211007770772",
-     "url": "https://x.com/_akhaliq/status/2128406211007770772",
-     "username": "_akhaliq",
-     "name": "AK",
-     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-     "text": "PaddleOCR-VL-1.8\n\nHigher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing\n\npaper: https://t.co/GEENywgTsq https://t.co/iQoSCWxs5z",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-03T08:29:19.000Z",
-     "metrics": {
-      "bookmark_count": 17,
-      "impression_count": 4800,
-      "like_count": 25,
-      "quote_count": 2,
-      "reply_count": 13,
+      "reply_count": 2,
       "retweet_count": 1
      },
-     "cred": 85,
-     "heat": 18,
+     "cred": 75,
+     "heat": 34,
      "pos": [
       "信頼リストの研究者・記者",
-      "一次情報リンク（huggingface.co）"
+      "組織認証アカウント"
      ],
      "neg": [],
      "author_type": "commentator",
-     "author_role": "AI論文紹介アカウント"
+     "author_role": "AI論文紹介メディア「AIDB」運営"
     }
    ],
-   "links": [
-    {
-     "url": "https://huggingface.co/papers/2612.04209",
-     "domain": "huggingface.co",
-     "primary": true
-    }
-   ],
+   "links": [],
    "reasons_pos": [
     "信頼リストの研究者・記者",
-    "一次情報リンク（huggingface.co）"
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "6c7c10a2b3",
+   "verdict": "promising",
+   "title": "Marion Tinsley, checkers",
+   "summary": null,
+   "score": 58,
+   "credibility": 70,
+   "heat": 40,
+   "first_seen": "2026-12-04T02:13:19.000Z",
+   "latest": "2026-12-04T02:13:19.000Z",
+   "authors": [
+    {
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "tier": 2,
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Wharton教授",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128673975689412611",
+     "url": "https://x.com/emollick/status/2128673975689412611",
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+     "text": "Marion Tinsley, checkers\n\"Psyho\" Dębiak, heuristic programming.\nLee Sedol, Go\nRuslan Ponomariov, chess\n\nAll are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon.",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T02:13:19.000Z",
+     "metrics": {
+      "bookmark_count": 8,
+      "impression_count": 10521,
+      "like_count": 58,
+      "quote_count": 2,
+      "reply_count": 45,
+      "retweet_count": 0
+     },
+     "cred": 70,
+     "heat": 40,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "researcher",
+     "author_role": "Wharton教授"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -3910,7 +3979,7 @@
    "summary": null,
    "score": 57,
    "credibility": 75,
-   "heat": 20,
+   "heat": 19,
    "first_seen": "2026-12-01T08:13:16.000Z",
    "latest": "2026-12-01T08:13:16.000Z",
    "authors": [
@@ -3945,7 +4014,7 @@
       "retweet_count": 52
      },
      "cred": 75,
-     "heat": 20,
+     "heat": 19,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -3983,15 +4052,383 @@
    "usable": false
   },
   {
-   "id": "39a88f6824",
+   "id": "946e618949",
+   "verdict": "confirmed",
+   "title": "We’re working with @CloudNativeFdn and contributors to help devs build and secur…",
+   "summary": null,
+   "score": 57,
+   "credibility": 90,
+   "heat": 8,
+   "first_seen": "2026-12-01T22:28:59.000Z",
+   "latest": "2026-12-01T22:28:59.000Z",
+   "authors": [
+    {
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "NVIDIA公式AIアカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127892746484768952",
+     "url": "https://x.com/NVIDIAAI/status/2127892746484768952",
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
+     "text": "We’re working with @CloudNativeFdn and contributors to help devs build and secure agents with OpenShell. \n\nSee how to get involved. 👇 https://t.co/rIrl4f425b",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-01T22:28:59.000Z",
+     "metrics": {
+      "bookmark_count": 8,
+      "impression_count": 9063,
+      "like_count": 40,
+      "quote_count": 1,
+      "reply_count": 6,
+      "retweet_count": 3
+     },
+     "cred": 90,
+     "heat": 8,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "NVIDIA公式AIアカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "72c5a9dcaa",
+   "verdict": "confirmed",
+   "title": "Dev Community Live Agent Gauntlet at GTC DC",
+   "summary": null,
+   "score": 57,
+   "credibility": 90,
+   "heat": 8,
+   "first_seen": "2026-12-02T16:10:29.000Z",
+   "latest": "2026-12-02T16:10:29.000Z",
+   "authors": [
+    {
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "NVIDIA公式AIアカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128159879672021481",
+     "url": "https://x.com/NVIDIAAI/status/2128159879672021481",
+     "username": "NVIDIAAI",
+     "name": "NVIDIA AI",
+     "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
+     "text": "Dev Community Live Agent Gauntlet  at GTC DC https://t.co/B1DChvFv4u",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-02T16:10:29.000Z",
+     "metrics": {
+      "bookmark_count": 5,
+      "impression_count": 3770,
+      "like_count": 29,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 2
+     },
+     "cred": 90,
+     "heat": 8,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "NVIDIA公式AIアカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "38170284b7",
    "verdict": "promising",
-   "title": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthr…",
+   "title": "PaddleOCR-VL-1.8",
+   "summary": null,
+   "score": 57,
+   "credibility": 85,
+   "heat": 15,
+   "first_seen": "2026-12-03T08:29:19.000Z",
+   "latest": "2026-12-03T08:29:19.000Z",
+   "authors": [
+    {
+     "username": "_akhaliq",
+     "name": "AK",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128406211007770772",
+     "url": "https://x.com/_akhaliq/status/2128406211007770772",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "PaddleOCR-VL-1.8\n\nHigher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing\n\npaper: https://t.co/GEENywgTsq https://t.co/iQoSCWxs5z",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T08:29:19.000Z",
+     "metrics": {
+      "bookmark_count": 17,
+      "impression_count": 4800,
+      "like_count": 25,
+      "quote_count": 2,
+      "reply_count": 13,
+      "retweet_count": 1
+     },
+     "cred": 85,
+     "heat": 15,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2612.04209",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "f0a03ccbed",
+   "verdict": "promising",
+   "title": "Beers",
+   "summary": null,
+   "score": 57,
+   "credibility": 85,
+   "heat": 15,
+   "first_seen": "2026-12-03T07:39:35.000Z",
+   "latest": "2026-12-03T07:39:35.000Z",
+   "authors": [
+    {
+     "username": "_akhaliq",
+     "name": "AK",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128393698279125138",
+     "url": "https://x.com/_akhaliq/status/2128393698279125138",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "Beers\n\nUnlocking Pixel-Space Generation in Pretrained Vision-Language Model\n\npaper: https://t.co/PUAVWy4lbM https://t.co/Dmaox6SzNH",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T07:39:35.000Z",
+     "metrics": {
+      "bookmark_count": 28,
+      "impression_count": 5614,
+      "like_count": 26,
+      "quote_count": 0,
+      "reply_count": 11,
+      "retweet_count": 3
+     },
+     "cred": 85,
+     "heat": 15,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2612.03216",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "ff5a3cf5ee",
+   "verdict": "promising",
+   "title": "RoMA",
+   "summary": null,
+   "score": 57,
+   "credibility": 85,
+   "heat": 15,
+   "first_seen": "2026-12-03T19:56:01.000Z",
+   "latest": "2026-12-03T19:56:01.000Z",
+   "authors": [
+    {
+     "username": "_akhaliq",
+     "name": "AK",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128579025300025471",
+     "url": "https://x.com/_akhaliq/status/2128579025300025471",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "RoMA\n\nVLM as Universal Robot Policy via Environment Scaling\n\npaper: https://t.co/AO06CDcmdi https://t.co/YgK4rxVz0n",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-03T19:56:01.000Z",
+     "metrics": {
+      "bookmark_count": 6,
+      "impression_count": 3361,
+      "like_count": 13,
+      "quote_count": 0,
+      "reply_count": 2,
+      "retweet_count": 3
+     },
+     "cred": 85,
+     "heat": 15,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2611.41797",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "932f859213",
+   "verdict": "promising",
+   "title": "We have only had real AI agents for a year or so.",
    "summary": null,
    "score": 56,
    "credibility": 70,
-   "heat": 35,
-   "first_seen": "2026-12-03T06:16:18.000Z",
-   "latest": "2026-12-03T06:16:18.000Z",
+   "heat": 36,
+   "first_seen": "2026-12-03T16:39:41.000Z",
+   "latest": "2026-12-03T16:39:41.000Z",
    "authors": [
     {
      "username": "emollick",
@@ -4006,25 +4443,25 @@
    "post_count": 1,
    "posts": [
     {
-     "id": "2128372737324249281",
-     "url": "https://x.com/emollick/status/2128372737324249281",
+     "id": "2128529616847667682",
+     "url": "https://x.com/emollick/status/2128529616847667682",
      "username": "emollick",
      "name": "Ethan Mollick",
      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now.",
+     "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026. https://t.co/XTM0Nfp8WY",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-03T06:16:18.000Z",
+     "created_at": "2026-12-03T16:39:41.000Z",
      "metrics": {
-      "bookmark_count": 27,
-      "impression_count": 18346,
-      "like_count": 279,
-      "quote_count": 9,
-      "reply_count": 49,
+      "bookmark_count": 14,
+      "impression_count": 19172,
+      "like_count": 209,
+      "quote_count": 4,
+      "reply_count": 108,
       "retweet_count": 10
      },
      "cred": 70,
-     "heat": 35,
+     "heat": 36,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -4051,89 +4488,13 @@
    "usable": false
   },
   {
-   "id": "918c7fe43e",
-   "verdict": "promising",
-   "title": "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末",
-   "summary": null,
-   "score": 55,
-   "credibility": 78,
-   "heat": 20,
-   "first_seen": "2026-12-02T03:00:13.000Z",
-   "latest": "2026-12-02T03:00:13.000Z",
-   "authors": [
-    {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127961003216510997",
-     "url": "https://x.com/itmedia_news/status/2127961003216510997",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末\nhttps://t.co/ns4cStIB2w",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-02T03:00:13.000Z",
-     "metrics": {
-      "bookmark_count": 26,
-      "impression_count": 20009,
-      "like_count": 71,
-      "quote_count": 19,
-      "reply_count": 4,
-      "retweet_count": 31
-     },
-     "cred": 78,
-     "heat": 20,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
-     "domain": "itmedia.co.jp",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "2e03789abb",
    "verdict": "promising",
    "title": "LeanWAM",
    "summary": null,
    "score": 55,
    "credibility": 85,
-   "heat": 10,
+   "heat": 9,
    "first_seen": "2026-12-02T08:12:31.000Z",
    "latest": "2026-12-02T08:12:31.000Z",
    "authors": [
@@ -4168,7 +4529,7 @@
       "retweet_count": 7
      },
      "cred": 85,
-     "heat": 10,
+     "heat": 9,
      "pos": [
       "信頼リストの研究者・記者",
       "一次情報リンク（huggingface.co）"
@@ -4209,7 +4570,7 @@
    "summary": null,
    "score": 55,
    "credibility": 85,
-   "heat": 10,
+   "heat": 9,
    "first_seen": "2026-12-02T08:08:04.000Z",
    "latest": "2026-12-02T08:08:04.000Z",
    "authors": [
@@ -4244,7 +4605,7 @@
       "retweet_count": 4
      },
      "cred": 85,
-     "heat": 10,
+     "heat": 9,
      "pos": [
       "信頼リストの研究者・記者",
       "一次情報リンク（huggingface.co）"
@@ -4279,65 +4640,69 @@
    "usable": false
   },
   {
-   "id": "6c67498731",
-   "verdict": "unverified",
-   "title": "CEO of Cloudflare.",
+   "id": "6eed9313c9",
+   "verdict": "promising",
+   "title": "Rover",
    "summary": null,
    "score": 55,
-   "credibility": 60,
-   "heat": 47,
-   "first_seen": "2026-12-03T05:46:29.000Z",
-   "latest": "2026-12-03T05:46:29.000Z",
+   "credibility": 85,
+   "heat": 9,
+   "first_seen": "2026-12-03T19:54:18.000Z",
+   "latest": "2026-12-03T19:54:18.000Z",
    "authors": [
     {
-     "username": "emollick",
-     "name": "Ethan Mollick",
+     "username": "_akhaliq",
+     "name": "AK",
      "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AI論文紹介アカウント",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2128365233479573748",
-     "url": "https://x.com/emollick/status/2128365233479573748",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "CEO of Cloudflare.\n\nThe rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times. https://t.co/X33ZvWbYCK",
+     "id": "2128578595853668748",
+     "url": "https://x.com/_akhaliq/status/2128578595853668748",
+     "username": "_akhaliq",
+     "name": "AK",
+     "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+     "text": "Rover\n\nInteraction-Preserving Video Reshooting\n\npaper: https://t.co/FOfjk8GbZe https://t.co/x3agl68ZVi",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-03T05:46:29.000Z",
+     "created_at": "2026-12-03T19:54:18.000Z",
      "metrics": {
-      "bookmark_count": 202,
-      "impression_count": 63522,
-      "like_count": 843,
-      "quote_count": 5,
-      "reply_count": 68,
-      "retweet_count": 59
+      "bookmark_count": 6,
+      "impression_count": 3004,
+      "like_count": 5,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
      },
-     "cred": 60,
-     "heat": 47,
+     "cred": 85,
+     "heat": 9,
      "pos": [
-      "信頼リストの研究者・記者"
+      "信頼リストの研究者・記者",
+      "一次情報リンク（huggingface.co）"
      ],
-     "neg": [
-      "噂・リーク（一次情報なし）"
-     ],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AI論文紹介アカウント"
     }
    ],
-   "links": [],
+   "links": [
+    {
+     "url": "https://huggingface.co/papers/2612.04354",
+     "domain": "huggingface.co",
+     "primary": true
+    }
+   ],
    "reasons_pos": [
-    "信頼リストの研究者・記者"
+    "信頼リストの研究者・記者",
+    "一次情報リンク（huggingface.co）"
    ],
-   "reasons_neg": [
-    "噂・リーク（一次情報なし）"
-   ],
+   "reasons_neg": [],
    "llm_note": null,
    "points": [],
    "terms": [],
@@ -4357,7 +4722,7 @@
    "summary": null,
    "score": 54,
    "credibility": 70,
-   "heat": 30,
+   "heat": 29,
    "first_seen": "2026-12-01T05:43:20.000Z",
    "latest": "2026-12-01T05:43:20.000Z",
    "authors": [
@@ -4392,7 +4757,7 @@
       "retweet_count": 11
      },
      "cred": 70,
-     "heat": 30,
+     "heat": 29,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -4419,13 +4784,89 @@
    "usable": false
   },
   {
+   "id": "918c7fe43e",
+   "verdict": "promising",
+   "title": "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末",
+   "summary": null,
+   "score": 54,
+   "credibility": 78,
+   "heat": 18,
+   "first_seen": "2026-12-02T03:00:13.000Z",
+   "latest": "2026-12-02T03:00:13.000Z",
+   "authors": [
+    {
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "tier": 2,
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127961003216510997",
+     "url": "https://x.com/itmedia_news/status/2127961003216510997",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末\nhttps://t.co/ns4cStIB2w",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-02T03:00:13.000Z",
+     "metrics": {
+      "bookmark_count": 26,
+      "impression_count": 20009,
+      "like_count": 71,
+      "quote_count": 19,
+      "reply_count": 4,
+      "retweet_count": 31
+     },
+     "cred": 78,
+     "heat": 18,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+     "domain": "itmedia.co.jp",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "a1de01ff64",
    "verdict": "promising",
    "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
    "summary": null,
    "score": 54,
    "credibility": 78,
-   "heat": 19,
+   "heat": 17,
    "first_seen": "2026-12-02T02:45:11.000Z",
    "latest": "2026-12-02T02:45:11.000Z",
    "authors": [
@@ -4460,7 +4901,7 @@
       "retweet_count": 28
      },
      "cred": 78,
-     "heat": 19,
+     "heat": 17,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -4495,59 +4936,135 @@
    "usable": false
   },
   {
-   "id": "b901cab650",
+   "id": "39a88f6824",
    "verdict": "promising",
-   "title": "This is a really cool idea. Instead of methods like score centering, or router r…",
+   "title": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthr…",
    "summary": null,
    "score": 54,
    "credibility": 70,
-   "heat": 29,
-   "first_seen": "2026-12-02T01:11:01.000Z",
-   "latest": "2026-12-02T01:11:01.000Z",
+   "heat": 31,
+   "first_seen": "2026-12-03T06:16:18.000Z",
+   "latest": "2026-12-03T06:16:18.000Z",
    "authors": [
     {
-     "username": "natolambert",
-     "name": "Nathan Lambert",
+     "username": "emollick",
+     "name": "Ethan Mollick",
      "tier": 2,
      "type": "researcher",
      "type_label": "研究者",
-     "role": "Trillium Labs創設者・オープンモデル",
-     "former": "元Ai2 Olmo共同リード"
+     "role": "Wharton教授",
+     "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127933521616400554",
-     "url": "https://x.com/natolambert/status/2127933521616400554",
-     "username": "natolambert",
-     "name": "Nathan Lambert",
-     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
-     "text": "This is a really cool idea. Instead of methods like score centering, or router replay, in modern asynchronous rl, you just change the forward pass so that you’re computing the policy gradient of the sampler, instead of mapping imperfect logprobs back to the trainer. https://t.co/7vAn6TI8bu",
+     "id": "2128372737324249281",
+     "url": "https://x.com/emollick/status/2128372737324249281",
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+     "text": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now.",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-02T01:11:01.000Z",
+     "created_at": "2026-12-03T06:16:18.000Z",
      "metrics": {
-      "bookmark_count": 293,
-      "impression_count": 15146,
-      "like_count": 254,
-      "quote_count": 0,
-      "reply_count": 5,
-      "retweet_count": 11
+      "bookmark_count": 27,
+      "impression_count": 18346,
+      "like_count": 279,
+      "quote_count": 9,
+      "reply_count": 49,
+      "retweet_count": 10
      },
      "cred": 70,
-     "heat": 29,
+     "heat": 31,
      "pos": [
       "信頼リストの研究者・記者"
      ],
      "neg": [],
      "author_type": "researcher",
-     "author_role": "Trillium Labs創設者・オープンモデル"
+     "author_role": "Wharton教授"
     }
    ],
    "links": [],
    "reasons_pos": [
     "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "19d3ee7520",
+   "verdict": "promising",
+   "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
+   "summary": null,
+   "score": 54,
+   "credibility": 78,
+   "heat": 18,
+   "first_seen": "2026-12-04T01:50:08.000Z",
+   "latest": "2026-12-04T01:50:08.000Z",
+   "authors": [
+    {
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "tier": 2,
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128668143468126299",
+     "url": "https://x.com/itmedia_news/status/2128668143468126299",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も\nhttps://t.co/N5j0Fa2Qkl",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-04T01:50:08.000Z",
+     "metrics": {
+      "bookmark_count": 4,
+      "impression_count": 5049,
+      "like_count": 4,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+     },
+     "cred": 78,
+     "heat": 18,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
+     ],
+     "neg": [],
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+     "domain": "itmedia.co.jp",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -4654,7 +5171,7 @@
    "summary": null,
    "score": 53,
    "credibility": 70,
-   "heat": 28,
+   "heat": 27,
    "first_seen": "2026-12-02T01:41:36.000Z",
    "latest": "2026-12-02T01:41:36.000Z",
    "authors": [
@@ -4689,7 +5206,7 @@
       "retweet_count": 19
      },
      "cred": 70,
-     "heat": 28,
+     "heat": 27,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -4716,67 +5233,59 @@
    "usable": false
   },
   {
-   "id": "b93e0fe0cb",
+   "id": "b901cab650",
    "verdict": "promising",
-   "title": "二つのB60を使って、片方に推論、片方を学習に使うことで未知のタスクも解けるInklinkg-2-miniクローンが賢くなり続けるようにした。",
+   "title": "This is a really cool idea. Instead of methods like score centering, or router r…",
    "summary": null,
    "score": 53,
-   "credibility": 85,
-   "heat": 4,
-   "first_seen": "2026-12-03T10:10:31.000Z",
-   "latest": "2026-12-03T10:10:31.000Z",
+   "credibility": 70,
+   "heat": 27,
+   "first_seen": "2026-12-02T01:11:01.000Z",
+   "latest": "2026-12-02T01:11:01.000Z",
    "authors": [
     {
-     "username": "shi3z",
-     "name": "shi3z",
+     "username": "natolambert",
+     "name": "Nathan Lambert",
      "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "ギリア株式会社ファウンダー・顧問",
-     "former": ""
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Trillium Labs創設者・オープンモデル",
+     "former": "元Ai2 Olmo共同リード"
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2128431679127875846",
-     "url": "https://x.com/shi3z/status/2128431679127875846",
-     "username": "shi3z",
-     "name": "shi3z",
-     "avatar": "https://pbs.twimg.com/profile_images/1561804523773243392/dvAlvW-t_normal.jpg",
-     "text": "二つのB60を使って、片方に推論、片方を学習に使うことで未知のタスクも解けるInklinkg-2-miniクローンが賢くなり続けるようにした。\n\nというのも僕のボロいPCではPCIe-3.0なのでB60の二枚が通信するのは遅いんだよね(まあPCI-e5.0に載せ替えればいいんだけど)。でも、学習したLoRAで勝手に賢くなるAIって面白くない?ずっとこのループまわして賢くなり続ける。\n\nZero-App-OSをさらにマシン単位に広げたような感じ。どうでしょう?\n\nhttps://t.co/f0olKCXWNG",
-     "lang": "ja",
+     "id": "2127933521616400554",
+     "url": "https://x.com/natolambert/status/2127933521616400554",
+     "username": "natolambert",
+     "name": "Nathan Lambert",
+     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
+     "text": "This is a really cool idea. Instead of methods like score centering, or router replay, in modern asynchronous rl, you just change the forward pass so that you’re computing the policy gradient of the sampler, instead of mapping imperfect logprobs back to the trainer. https://t.co/7vAn6TI8bu",
+     "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-03T10:10:31.000Z",
+     "created_at": "2026-12-02T01:11:01.000Z",
      "metrics": {
-      "bookmark_count": 1,
-      "impression_count": 330,
-      "like_count": 2,
+      "bookmark_count": 293,
+      "impression_count": 15146,
+      "like_count": 254,
       "quote_count": 0,
-      "reply_count": 0,
-      "retweet_count": 1
+      "reply_count": 5,
+      "retweet_count": 11
      },
-     "cred": 85,
-     "heat": 4,
+     "cred": 70,
+     "heat": 27,
      "pos": [
-      "信頼リストの研究者・記者",
-      "一次情報リンク（github.com）"
+      "信頼リストの研究者・記者"
      ],
      "neg": [],
-     "author_type": "practitioner",
-     "author_role": "ギリア株式会社ファウンダー・顧問"
+     "author_type": "researcher",
+     "author_role": "Trillium Labs創設者・オープンモデル"
     }
    ],
-   "links": [
-    {
-     "url": "https://github.com/shi3z/dualB60selfimproveInkling2",
-     "domain": "github.com",
-     "primary": true
-    }
-   ],
+   "links": [],
    "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "一次情報リンク（github.com）"
+    "信頼リストの研究者・記者"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -4792,15 +5301,15 @@
    "usable": false
   },
   {
-   "id": "60d4ab1742",
-   "verdict": "promising",
-   "title": "The right answers are Douglas Adams and Stanislaw Lem.",
+   "id": "6c67498731",
+   "verdict": "unverified",
+   "title": "CEO of Cloudflare.",
    "summary": null,
-   "score": 52,
-   "credibility": 70,
-   "heat": 24,
-   "first_seen": "2026-12-01T00:13:44.000Z",
-   "latest": "2026-12-01T00:13:44.000Z",
+   "score": 53,
+   "credibility": 60,
+   "heat": 43,
+   "first_seen": "2026-12-03T05:46:29.000Z",
+   "latest": "2026-12-03T05:46:29.000Z",
    "authors": [
     {
      "username": "emollick",
@@ -4815,29 +5324,31 @@
    "post_count": 1,
    "posts": [
     {
-     "id": "2127556718599061902",
-     "url": "https://x.com/emollick/status/2127556718599061902",
+     "id": "2128365233479573748",
+     "url": "https://x.com/emollick/status/2128365233479573748",
      "username": "emollick",
      "name": "Ethan Mollick",
      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "The right answers are Douglas Adams and Stanislaw Lem.\n\nAdams predicted:\n✅ Machines that work best when emotionally manipulated \n✅Very long “thinking” times for very hard questions\n✅Machines that guilt you\n✅Everything being super weird\n\nLem's Golem XIV (from 1981) is a pretty accurate view of a super intelligent machine that gives vaguely condescending lectures. It also has an illustration of the jagged frontier as explained by an AI, Golem (GENERAL OPERATOR, LONG-RANGE, ETHICALLY STABILIZED, MULTIMODELING) points out how it and an even smarter AI (Honest Annie) compare to people. And the Poetry Robot from the Cyberiad is also pretty on target.",
+     "text": "CEO of Cloudflare.\n\nThe rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times. https://t.co/X33ZvWbYCK",
      "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-01T00:13:44.000Z",
+     "created_at": "2026-12-03T05:46:29.000Z",
      "metrics": {
-      "bookmark_count": 129,
-      "impression_count": 21046,
-      "like_count": 375,
-      "quote_count": 1,
-      "reply_count": 51,
-      "retweet_count": 27
+      "bookmark_count": 202,
+      "impression_count": 63522,
+      "like_count": 843,
+      "quote_count": 5,
+      "reply_count": 68,
+      "retweet_count": 59
      },
-     "cred": 70,
-     "heat": 24,
+     "cred": 60,
+     "heat": 43,
      "pos": [
       "信頼リストの研究者・記者"
      ],
-     "neg": [],
+     "neg": [
+      "噂・リーク（一次情報なし）"
+     ],
      "author_type": "researcher",
      "author_role": "Wharton教授"
     }
@@ -4846,7 +5357,9 @@
    "reasons_pos": [
     "信頼リストの研究者・記者"
    ],
-   "reasons_neg": [],
+   "reasons_neg": [
+    "噂・リーク（一次情報なし）"
+   ],
    "llm_note": null,
    "points": [],
    "terms": [],
@@ -4866,7 +5379,7 @@
    "summary": null,
    "score": 52,
    "credibility": 78,
-   "heat": 14,
+   "heat": 13,
    "first_seen": "2026-12-02T03:00:13.000Z",
    "latest": "2026-12-02T03:00:13.000Z",
    "authors": [
@@ -4901,7 +5414,7 @@
       "retweet_count": 23
      },
      "cred": 78,
-     "heat": 14,
+     "heat": 13,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -4942,7 +5455,7 @@
    "summary": null,
    "score": 52,
    "credibility": 70,
-   "heat": 26,
+   "heat": 24,
    "first_seen": "2026-12-02T08:26:23.000Z",
    "latest": "2026-12-02T08:26:23.000Z",
    "authors": [
@@ -4977,7 +5490,7 @@
       "retweet_count": 6
      },
      "cred": 70,
-     "heat": 26,
+     "heat": 24,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -4989,6 +5502,82 @@
    "links": [],
    "reasons_pos": [
     "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "b93e0fe0cb",
+   "verdict": "promising",
+   "title": "二つのB60を使って、片方に推論、片方を学習に使うことで未知のタスクも解けるInklinkg-2-miniクローンが賢くなり続けるようにした。",
+   "summary": null,
+   "score": 52,
+   "credibility": 85,
+   "heat": 3,
+   "first_seen": "2026-12-03T10:10:31.000Z",
+   "latest": "2026-12-03T10:10:31.000Z",
+   "authors": [
+    {
+     "username": "shi3z",
+     "name": "shi3z",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "ギリア株式会社ファウンダー・顧問",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128431679127875846",
+     "url": "https://x.com/shi3z/status/2128431679127875846",
+     "username": "shi3z",
+     "name": "shi3z",
+     "avatar": "https://pbs.twimg.com/profile_images/1561804523773243392/dvAlvW-t_normal.jpg",
+     "text": "二つのB60を使って、片方に推論、片方を学習に使うことで未知のタスクも解けるInklinkg-2-miniクローンが賢くなり続けるようにした。\n\nというのも僕のボロいPCではPCIe-3.0なのでB60の二枚が通信するのは遅いんだよね(まあPCI-e5.0に載せ替えればいいんだけど)。でも、学習したLoRAで勝手に賢くなるAIって面白くない?ずっとこのループまわして賢くなり続ける。\n\nZero-App-OSをさらにマシン単位に広げたような感じ。どうでしょう?\n\nhttps://t.co/f0olKCXWNG",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-03T10:10:31.000Z",
+     "metrics": {
+      "bookmark_count": 1,
+      "impression_count": 330,
+      "like_count": 2,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+     },
+     "cred": 85,
+     "heat": 3,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "一次情報リンク（github.com）"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "ギリア株式会社ファウンダー・顧問"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://github.com/shi3z/dualB60selfimproveInkling2",
+     "domain": "github.com",
+     "primary": true
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "一次情報リンク（github.com）"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -5095,7 +5684,7 @@
    "summary": null,
    "score": 51,
    "credibility": 78,
-   "heat": 11,
+   "heat": 10,
    "first_seen": "2026-12-02T01:25:08.000Z",
    "latest": "2026-12-02T01:25:08.000Z",
    "authors": [
@@ -5130,7 +5719,7 @@
       "retweet_count": 14
      },
      "cred": 78,
-     "heat": 11,
+     "heat": 10,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5169,9 +5758,9 @@
    "verdict": "promising",
    "title": "Sakana AIのAIチャットがスマホアプリに 無料で利用可能、有料プランも予定",
    "summary": null,
-   "score": 51,
+   "score": 50,
    "credibility": 78,
-   "heat": 10,
+   "heat": 8,
    "first_seen": "2026-12-02T15:15:14.000Z",
    "latest": "2026-12-02T15:15:14.000Z",
    "authors": [
@@ -5206,7 +5795,7 @@
       "retweet_count": 3
      },
      "cred": 78,
-     "heat": 10,
+     "heat": 8,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5245,9 +5834,9 @@
    "verdict": "promising",
    "title": "If Amazon's new Ergo open-weight model lives up to the scores in vibe-tests/down…",
    "summary": null,
-   "score": 51,
+   "score": 50,
    "credibility": 70,
-   "heat": 23,
+   "heat": 21,
    "first_seen": "2026-12-02T14:23:46.000Z",
    "latest": "2026-12-02T14:23:46.000Z",
    "authors": [
@@ -5282,7 +5871,7 @@
       "retweet_count": 13
      },
      "cred": 70,
-     "heat": 23,
+     "heat": 21,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -5315,7 +5904,7 @@
    "summary": null,
    "score": 49,
    "credibility": 78,
-   "heat": 6,
+   "heat": 5,
    "first_seen": "2026-12-02T01:00:01.000Z",
    "latest": "2026-12-02T01:00:01.000Z",
    "authors": [
@@ -5350,7 +5939,7 @@
       "retweet_count": 3
      },
      "cred": 78,
-     "heat": 6,
+     "heat": 5,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5461,74 +6050,6 @@
    "usable": false
   },
   {
-   "id": "1395f63402",
-   "verdict": "promising",
-   "title": "Should I bring daily AI news rundowns back to X?",
-   "summary": null,
-   "score": 49,
-   "credibility": 70,
-   "heat": 17,
-   "first_seen": "2026-12-02T16:27:11.000Z",
-   "latest": "2026-12-02T16:27:11.000Z",
-   "authors": [
-    {
-     "username": "rowancheung",
-     "name": "Rowan Cheung",
-     "tier": 2,
-     "type": "commentator",
-     "type_label": "評論・解説",
-     "role": "AIニュースレター発行者",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128164082276876343",
-     "url": "https://x.com/rowancheung/status/2128164082276876343",
-     "username": "rowancheung",
-     "name": "Rowan Cheung",
-     "avatar": "https://pbs.twimg.com/profile_images/2074937954930163712/OhHIBRV7_normal.jpg",
-     "text": "Should I bring daily AI news rundowns back to X?\n\nI slowed down posting the last year to focus on my business...\n\nBut is it just me, or is the noise in AI on X the worst it's ever been?\n\nIf enough of you want it, I'll start tomorrow https://t.co/ljs335cmWu",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-02T16:27:11.000Z",
-     "metrics": {
-      "bookmark_count": 5,
-      "impression_count": 8315,
-      "like_count": 78,
-      "quote_count": 0,
-      "reply_count": 62,
-      "retweet_count": 0
-     },
-     "cred": 70,
-     "heat": 17,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "commentator",
-     "author_role": "AIニュースレター発行者"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "b27d787dfb",
    "verdict": "promising",
    "title": "自閉症のある人にとって、ChatGPTは”周りの人との通訳”になっている...という実態を調査した研究者にインタビューしました。",
@@ -5590,226 +6111,6 @@
    "reasons_pos": [
     "信頼リストの研究者・記者",
     "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "fe927f4273",
-   "verdict": "promising",
-   "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-   "summary": null,
-   "score": 49,
-   "credibility": 78,
-   "heat": 5,
-   "first_seen": "2026-12-03T10:05:12.000Z",
-   "latest": "2026-12-03T10:05:12.000Z",
-   "authors": [
-    {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128430340607983926",
-     "url": "https://x.com/itmedia_news/status/2128430340607983926",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す\nhttps://t.co/H152qLrFCZ",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-03T10:05:12.000Z",
-     "metrics": {
-      "bookmark_count": 1,
-      "impression_count": 2285,
-      "like_count": 3,
-      "quote_count": 0,
-      "reply_count": 0,
-      "retweet_count": 1
-     },
-     "cred": 78,
-     "heat": 5,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
-     "domain": "itmedia.co.jp",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "320aba19eb",
-   "verdict": "promising",
-   "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”",
-   "summary": null,
-   "score": 48,
-   "credibility": 78,
-   "heat": 2,
-   "first_seen": "2026-12-01T02:55:08.000Z",
-   "latest": "2026-12-01T02:55:08.000Z",
-   "authors": [
-    {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127597335983407473",
-     "url": "https://x.com/itmedia_news/status/2127597335983407473",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める　SUUMOの打開策は“理想の家生成AI”\nhttps://t.co/22Dc77Dz5F",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-01T02:55:08.000Z",
-     "metrics": {
-      "bookmark_count": 1,
-      "impression_count": 4020,
-      "like_count": 4,
-      "quote_count": 1,
-      "reply_count": 1,
-      "retweet_count": 1
-     },
-     "cred": 78,
-     "heat": 2,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
-     "domain": "itmedia.co.jp",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "9a48629f16",
-   "verdict": "promising",
-   "title": "Less than four years from GPT-3.5 to the Riemann hypothesis.",
-   "summary": null,
-   "score": 48,
-   "credibility": 70,
-   "heat": 14,
-   "first_seen": "2026-12-01T01:21:32.000Z",
-   "latest": "2026-12-01T01:21:32.000Z",
-   "authors": [
-    {
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127573781384163487",
-     "url": "https://x.com/emollick/status/2127573781384163487",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "Less than four years from GPT-3.5 to the Riemann hypothesis. https://t.co/XjUUSik04z",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-01T01:21:32.000Z",
-     "metrics": {
-      "bookmark_count": 13,
-      "impression_count": 8165,
-      "like_count": 125,
-      "quote_count": 0,
-      "reply_count": 46,
-      "retweet_count": 5
-     },
-     "cred": 70,
-     "heat": 14,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -5901,13 +6202,81 @@
    "usable": false
   },
   {
+   "id": "1395f63402",
+   "verdict": "promising",
+   "title": "Should I bring daily AI news rundowns back to X?",
+   "summary": null,
+   "score": 48,
+   "credibility": 70,
+   "heat": 15,
+   "first_seen": "2026-12-02T16:27:11.000Z",
+   "latest": "2026-12-02T16:27:11.000Z",
+   "authors": [
+    {
+     "username": "rowancheung",
+     "name": "Rowan Cheung",
+     "tier": 2,
+     "type": "commentator",
+     "type_label": "評論・解説",
+     "role": "AIニュースレター発行者",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128164082276876343",
+     "url": "https://x.com/rowancheung/status/2128164082276876343",
+     "username": "rowancheung",
+     "name": "Rowan Cheung",
+     "avatar": "https://pbs.twimg.com/profile_images/2074937954930163712/OhHIBRV7_normal.jpg",
+     "text": "Should I bring daily AI news rundowns back to X?\n\nI slowed down posting the last year to focus on my business...\n\nBut is it just me, or is the noise in AI on X the worst it's ever been?\n\nIf enough of you want it, I'll start tomorrow https://t.co/ljs335cmWu",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-02T16:27:11.000Z",
+     "metrics": {
+      "bookmark_count": 5,
+      "impression_count": 8315,
+      "like_count": 78,
+      "quote_count": 0,
+      "reply_count": 62,
+      "retweet_count": 0
+     },
+     "cred": 70,
+     "heat": 15,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "commentator",
+     "author_role": "AIニュースレター発行者"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "0a78c7ffc8",
    "verdict": "promising",
    "title": "メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動 第1弾はトレカの価値を調べるツールなど",
    "summary": null,
    "score": 48,
    "credibility": 78,
-   "heat": 4,
+   "heat": 3,
    "first_seen": "2026-12-02T15:00:17.000Z",
    "latest": "2026-12-02T15:00:17.000Z",
    "authors": [
@@ -5942,7 +6311,7 @@
       "retweet_count": 3
      },
      "cred": 78,
-     "heat": 4,
+     "heat": 3,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -5977,59 +6346,67 @@
    "usable": false
   },
   {
-   "id": "7559804d3f",
+   "id": "fe927f4273",
    "verdict": "promising",
-   "title": "4 years of chatgpt. i remember exactly where i was and what i was wearing.",
+   "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
    "summary": null,
-   "score": 47,
-   "credibility": 70,
-   "heat": 12,
-   "first_seen": "2026-12-01T04:49:56.000Z",
-   "latest": "2026-12-01T04:49:56.000Z",
+   "score": 48,
+   "credibility": 78,
+   "heat": 3,
+   "first_seen": "2026-12-03T10:05:12.000Z",
+   "latest": "2026-12-03T10:05:12.000Z",
    "authors": [
     {
-     "username": "swyx",
-     "name": "swyx 🔜 aie.codes",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
      "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "AI Engineer Summit主催・開発者",
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127626224759714115",
-     "url": "https://x.com/swyx/status/2127626224759714115",
-     "username": "swyx",
-     "name": "swyx 🔜 aie.codes",
-     "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg",
-     "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing.\n\n“low key research preview” my ass https://t.co/VxGw0wV8gc",
-     "lang": "en",
+     "id": "2128430340607983926",
+     "url": "https://x.com/itmedia_news/status/2128430340607983926",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す\nhttps://t.co/H152qLrFCZ",
+     "lang": "ja",
      "text_ja": null,
-     "created_at": "2026-12-01T04:49:56.000Z",
+     "created_at": "2026-12-03T10:05:12.000Z",
      "metrics": {
-      "bookmark_count": 5,
-      "impression_count": 8010,
-      "like_count": 87,
-      "quote_count": 1,
-      "reply_count": 69,
-      "retweet_count": 0
+      "bookmark_count": 1,
+      "impression_count": 2285,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
      },
-     "cred": 70,
-     "heat": 12,
+     "cred": 78,
+     "heat": 3,
      "pos": [
-      "信頼リストの研究者・記者"
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
      ],
      "neg": [],
-     "author_type": "practitioner",
-     "author_role": "AI Engineer Summit主催・開発者"
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
     }
    ],
-   "links": [],
+   "links": [
+    {
+     "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
+     "domain": "itmedia.co.jp",
+     "primary": false
+    }
+   ],
    "reasons_pos": [
-    "信頼リストの研究者・記者"
+    "信頼リストの研究者・記者",
+    "組織認証アカウント"
    ],
    "reasons_neg": [],
    "llm_note": null,
@@ -6121,13 +6498,81 @@
    "usable": false
   },
   {
+   "id": "7559804d3f",
+   "verdict": "promising",
+   "title": "4 years of chatgpt. i remember exactly where i was and what i was wearing.",
+   "summary": null,
+   "score": 46,
+   "credibility": 70,
+   "heat": 11,
+   "first_seen": "2026-12-01T04:49:56.000Z",
+   "latest": "2026-12-01T04:49:56.000Z",
+   "authors": [
+    {
+     "username": "swyx",
+     "name": "swyx 🔜 aie.codes",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "AI Engineer Summit主催・開発者",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2127626224759714115",
+     "url": "https://x.com/swyx/status/2127626224759714115",
+     "username": "swyx",
+     "name": "swyx 🔜 aie.codes",
+     "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg",
+     "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing.\n\n“low key research preview” my ass https://t.co/VxGw0wV8gc",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-01T04:49:56.000Z",
+     "metrics": {
+      "bookmark_count": 5,
+      "impression_count": 8010,
+      "like_count": 87,
+      "quote_count": 1,
+      "reply_count": 69,
+      "retweet_count": 0
+     },
+     "cred": 70,
+     "heat": 11,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [],
+     "author_type": "practitioner",
+     "author_role": "AI Engineer Summit主催・開発者"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "1daaf4e5a1",
    "verdict": "promising",
    "title": "Mobile Use 入門 - AIエージェントによるスマートフォン操作｜npaka @npaka123",
    "summary": null,
-   "score": 47,
+   "score": 46,
    "credibility": 73,
-   "heat": 8,
+   "heat": 6,
    "first_seen": "2026-12-03T05:56:07.000Z",
    "latest": "2026-12-03T05:56:07.000Z",
    "authors": [
@@ -6162,7 +6607,7 @@
       "retweet_count": 1
      },
      "cred": 73,
-     "heat": 8,
+     "heat": 6,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -6195,81 +6640,13 @@
    "usable": false
   },
   {
-   "id": "b9d5d76546",
-   "verdict": "promising",
-   "title": "You: \"AI's greatest ability is bridging across different scientific literatures,…",
-   "summary": null,
-   "score": 46,
-   "credibility": 70,
-   "heat": 9,
-   "first_seen": "2026-12-01T03:24:33.000Z",
-   "latest": "2026-12-01T03:24:33.000Z",
-   "authors": [
-    {
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127604739336462664",
-     "url": "https://x.com/emollick/status/2127604739336462664",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "You: \"AI's greatest ability is bridging across different scientific literatures, what wonders will we discover!\"\n\nHP Lovecraft in Call of Cthulhu: \"The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of dissociated knowledge will open up such terrifying vistas of reality, and of our frightful position therein, that we shall either go mad from the revelation or flee from the deadly light into the peace and safety of a new dark age.\"",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-01T03:24:33.000Z",
-     "metrics": {
-      "bookmark_count": 13,
-      "impression_count": 5984,
-      "like_count": 54,
-      "quote_count": 1,
-      "reply_count": 11,
-      "retweet_count": 8
-     },
-     "cred": 70,
-     "heat": 9,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "bf8c95636f",
    "verdict": "promising",
    "title": "Muse Charm（注文受付開始） 追加",
    "summary": null,
    "score": 45,
    "credibility": 73,
-   "heat": 3,
+   "heat": 2,
    "first_seen": "2026-12-02T01:40:36.000Z",
    "latest": "2026-12-02T01:40:36.000Z",
    "authors": [
@@ -6304,7 +6681,7 @@
       "retweet_count": 1
      },
      "cred": 73,
-     "heat": 3,
+     "heat": 2,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -6411,161 +6788,13 @@
    "usable": false
   },
   {
-   "id": "5401b1876a",
-   "verdict": "promising",
-   "title": "【書評】 LIFE with AI - AIが人を超えていく時代の生存戦略｜npaka @npaka123",
-   "summary": null,
-   "score": 44,
-   "credibility": 73,
-   "heat": 1,
-   "first_seen": "2026-12-01T02:59:00.000Z",
-   "latest": "2026-12-01T02:59:00.000Z",
-   "authors": [
-    {
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "プログラマー・技術書著者",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127598310638948583",
-     "url": "https://x.com/npaka123/status/2127598310638948583",
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "avatar": "https://pbs.twimg.com/profile_images/1497823072560492545/PoUh9VNk_normal.jpg",
-     "text": "【書評】 LIFE with AI - AIが人を超えていく時代の生存戦略｜npaka @npaka123 https://t.co/rSWCdsfYVJ",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-01T02:59:00.000Z",
-     "metrics": {
-      "bookmark_count": 1,
-      "impression_count": 713,
-      "like_count": 3,
-      "quote_count": 0,
-      "reply_count": 1,
-      "retweet_count": 0
-     },
-     "cred": 73,
-     "heat": 1,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "practitioner",
-     "author_role": "プログラマー・技術書著者"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://note.com/npaka/n/n133dbd0c8d87?sub_rt=share_pw",
-     "domain": "note.com",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "8aa76509a0",
-   "verdict": "promising",
-   "title": "RoboHome の概要 - 間取り図から住宅シーンとロボット動作を生成｜npaka @npaka123",
-   "summary": null,
-   "score": 44,
-   "credibility": 73,
-   "heat": 1,
-   "first_seen": "2026-12-01T00:40:22.000Z",
-   "latest": "2026-12-01T00:40:22.000Z",
-   "authors": [
-    {
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "tier": 2,
-     "type": "practitioner",
-     "type_label": "実務家",
-     "role": "プログラマー・技術書著者",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127563421294252452",
-     "url": "https://x.com/npaka123/status/2127563421294252452",
-     "username": "npaka123",
-     "name": "布留川英一 / Hidekazu Furukawa",
-     "avatar": "https://pbs.twimg.com/profile_images/1497823072560492545/PoUh9VNk_normal.jpg",
-     "text": "RoboHome の概要 - 間取り図から住宅シーンとロボット動作を生成｜npaka @npaka123 https://t.co/4uBmbCnHFb",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-01T00:40:22.000Z",
-     "metrics": {
-      "bookmark_count": 2,
-      "impression_count": 1118,
-      "like_count": 3,
-      "quote_count": 0,
-      "reply_count": 3,
-      "retweet_count": 1
-     },
-     "cred": 73,
-     "heat": 1,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [],
-     "author_type": "practitioner",
-     "author_role": "プログラマー・技術書著者"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://note.com/npaka/n/n94d808dbee65?sub_rt=share_pw",
-     "domain": "note.com",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "5ebeef7a51",
    "verdict": "promising",
    "title": "inventor of the self driving car btw",
    "summary": null,
    "score": 44,
    "credibility": 70,
-   "heat": 5,
+   "heat": 4,
    "first_seen": "2026-12-02T10:55:41.000Z",
    "latest": "2026-12-02T10:55:41.000Z",
    "authors": [
@@ -6600,7 +6829,7 @@
       "retweet_count": 0
      },
      "cred": 70,
-     "heat": 5,
+     "heat": 4,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -6627,13 +6856,389 @@
    "usable": false
   },
   {
+   "id": "8bf3220aa3",
+   "verdict": "excluded",
+   "title": "Qnow indeed! 😆 Thanks @sgl_project for the quick support. Run it locally and enj…",
+   "summary": null,
+   "score": 79,
+   "credibility": 90,
+   "heat": 62,
+   "first_seen": "2026-12-04T02:53:54.000Z",
+   "latest": "2026-12-04T02:53:54.000Z",
+   "authors": [
+    {
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Qwen（Alibaba）公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128684188610261276",
+     "url": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Qnow indeed! 😆 Thanks @sgl_project for the quick support. Run it locally and enjoy. 👀 https://t.co/OhmQ8trzHR",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T02:53:54.000Z",
+     "metrics": {
+      "bookmark_count": 57,
+      "impression_count": 27657,
+      "like_count": 383,
+      "quote_count": 6,
+      "reply_count": 14,
+      "retweet_count": 26
+     },
+     "cred": 90,
+     "heat": 62,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "official",
+     "author_role": "Qwen（Alibaba）公式アカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "795a06d1d8",
+   "verdict": "excluded",
+   "title": "Appreciate the awesome day-0 support from @vllm_project! Give it a try! 😎",
+   "summary": null,
+   "score": 78,
+   "credibility": 90,
+   "heat": 60,
+   "first_seen": "2026-12-04T03:25:33.000Z",
+   "latest": "2026-12-04T03:25:33.000Z",
+   "authors": [
+    {
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Qwen（Alibaba）公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128692155116143073",
+     "url": "https://x.com/Alibaba_Qwen/status/2128692155116143073",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Appreciate the awesome day-0 support from @vllm_project! Give it a try! 😎 https://t.co/XgHKJh1a46",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T03:25:33.000Z",
+     "metrics": {
+      "bookmark_count": 17,
+      "impression_count": 17299,
+      "like_count": 255,
+      "quote_count": 4,
+      "reply_count": 7,
+      "retweet_count": 9
+     },
+     "cred": 90,
+     "heat": 60,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "official",
+     "author_role": "Qwen（Alibaba）公式アカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "54ff632b21",
+   "verdict": "excluded",
+   "title": "Always improving. 🚀🚀🚀",
+   "summary": null,
+   "score": 78,
+   "credibility": 90,
+   "heat": 59,
+   "first_seen": "2026-12-04T03:15:59.000Z",
+   "latest": "2026-12-04T03:15:59.000Z",
+   "authors": [
+    {
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Qwen（Alibaba）公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128689745362624880",
+     "url": "https://x.com/Alibaba_Qwen/status/2128689745362624880",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Always improving. 🚀🚀🚀 https://t.co/TEN41aNeUt",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T03:15:59.000Z",
+     "metrics": {
+      "bookmark_count": 14,
+      "impression_count": 17299,
+      "like_count": 282,
+      "quote_count": 0,
+      "reply_count": 8,
+      "retweet_count": 7
+     },
+     "cred": 90,
+     "heat": 59,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "official",
+     "author_role": "Qwen（Alibaba）公式アカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "09d3a794ef",
+   "verdict": "excluded",
+   "title": "Appreciate the awesome day 0 support from @lightseekorg! Happy building. 🙌",
+   "summary": null,
+   "score": 74,
+   "credibility": 90,
+   "heat": 50,
+   "first_seen": "2026-12-04T02:42:46.000Z",
+   "latest": "2026-12-04T02:42:46.000Z",
+   "authors": [
+    {
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "tier": 1,
+     "type": "official",
+     "type_label": "公式",
+     "role": "Qwen（Alibaba）公式アカウント",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128681386567725453",
+     "url": "https://x.com/Alibaba_Qwen/status/2128681386567725453",
+     "username": "Alibaba_Qwen",
+     "name": "Qwen",
+     "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+     "text": "Appreciate the awesome day 0 support from @lightseekorg! Happy building. 🙌 https://t.co/vkcwW3JWLW",
+     "lang": "en",
+     "text_ja": null,
+     "created_at": "2026-12-04T02:42:46.000Z",
+     "metrics": {
+      "bookmark_count": 11,
+      "impression_count": 12653,
+      "like_count": 155,
+      "quote_count": 1,
+      "reply_count": 9,
+      "retweet_count": 11
+     },
+     "cred": 90,
+     "heat": 50,
+     "pos": [
+      "公式アカウントの発表",
+      "組織認証アカウント"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "official",
+     "author_role": "Qwen（Alibaba）公式アカウント"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "公式アカウントの発表",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
+   "id": "a4f87605a9",
+   "verdict": "excluded",
+   "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に",
+   "summary": null,
+   "score": 67,
+   "credibility": 78,
+   "heat": 51,
+   "first_seen": "2026-12-04T03:00:13.000Z",
+   "latest": "2026-12-04T03:00:13.000Z",
+   "authors": [
+    {
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "tier": 2,
+     "type": "official",
+     "type_label": "公式",
+     "role": "ITmedia NEWS公式",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128685777219670442",
+     "url": "https://x.com/itmedia_news/status/2128685777219670442",
+     "username": "itmedia_news",
+     "name": "ITmedia NEWS",
+     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
+     "text": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止　「VIVANT」公開の週末に\nhttps://t.co/2YpMtov2w7",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-04T03:00:13.000Z",
+     "metrics": {
+      "bookmark_count": 1,
+      "impression_count": 12703,
+      "like_count": 61,
+      "quote_count": 5,
+      "reply_count": 3,
+      "retweet_count": 45
+     },
+     "cred": 78,
+     "heat": 51,
+     "pos": [
+      "信頼リストの研究者・記者",
+      "組織認証アカウント"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "official",
+     "author_role": "ITmedia NEWS公式"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
+     "domain": "itmedia.co.jp",
+     "primary": false
+    }
+   ],
+   "reasons_pos": [
+    "信頼リストの研究者・記者",
+    "組織認証アカウント"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "a881cd11d2",
    "verdict": "excluded",
    "title": "",
    "summary": null,
-   "score": 65,
+   "score": 64,
    "credibility": 90,
-   "heat": 28,
+   "heat": 26,
    "first_seen": "2026-12-02T16:52:40.000Z",
    "latest": "2026-12-02T16:52:40.000Z",
    "authors": [
@@ -6668,7 +7273,7 @@
       "retweet_count": 22
      },
      "cred": 90,
-     "heat": 28,
+     "heat": 26,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -6705,9 +7310,9 @@
    "verdict": "excluded",
    "title": "GTC DC Dev Community Spotlight",
    "summary": null,
-   "score": 63,
+   "score": 60,
    "credibility": 90,
-   "heat": 22,
+   "heat": 15,
    "first_seen": "2026-12-03T14:32:52.000Z",
    "latest": "2026-12-03T14:32:52.000Z",
    "authors": [
@@ -6742,7 +7347,7 @@
       "retweet_count": 5
      },
      "cred": 90,
-     "heat": 22,
+     "heat": 15,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -6779,9 +7384,9 @@
    "verdict": "excluded",
    "title": "Our Co-Founder and CEO, David Ha (@hardmaru), will be at in Sydney. He will be d…",
    "summary": null,
-   "score": 57,
+   "score": 56,
    "credibility": 90,
-   "heat": 7,
+   "heat": 6,
    "first_seen": "2026-12-01T08:30:52.000Z",
    "latest": "2026-12-01T08:30:52.000Z",
    "authors": [
@@ -6816,7 +7421,7 @@
       "retweet_count": 6
      },
      "cred": 90,
-     "heat": 7,
+     "heat": 6,
      "pos": [
       "公式アカウントの発表",
       "組織認証アカウント"
@@ -6853,9 +7458,9 @@
    "verdict": "excluded",
    "title": "presenting: the future CEO of Microsoft",
    "summary": null,
-   "score": 57,
+   "score": 56,
    "credibility": 70,
-   "heat": 37,
+   "heat": 34,
    "first_seen": "2026-12-03T06:35:33.000Z",
    "latest": "2026-12-03T06:35:33.000Z",
    "authors": [
@@ -6890,7 +7495,7 @@
       "retweet_count": 15
      },
      "cred": 70,
-     "heat": 37,
+     "heat": 34,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -6925,9 +7530,9 @@
    "verdict": "excluded",
    "title": "遠藤さんや落合君や暦本先生が普段使いするアプリを自分で作り始めてしまったので僕も普段から使ってるnagiをインプルーブしようもと思って機能拡張したり暦本先生のア…",
    "summary": null,
-   "score": 56,
+   "score": 54,
    "credibility": 70,
-   "heat": 35,
+   "heat": 30,
    "first_seen": "2026-12-03T10:58:47.000Z",
    "latest": "2026-12-03T10:58:47.000Z",
    "authors": [
@@ -6962,7 +7567,7 @@
       "retweet_count": 20
      },
      "cred": 70,
-     "heat": 35,
+     "heat": 30,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -6993,165 +7598,13 @@
    "usable": false
   },
   {
-   "id": "1a2256655c",
-   "verdict": "excluded",
-   "title": "SETEC ASTRONOMY",
-   "summary": null,
-   "score": 55,
-   "credibility": 70,
-   "heat": 32,
-   "first_seen": "2026-12-03T19:05:19.000Z",
-   "latest": "2026-12-03T19:05:19.000Z",
-   "authors": [
-    {
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "tier": 2,
-     "type": "researcher",
-     "type_label": "研究者",
-     "role": "Wharton教授",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2128566267380736350",
-     "url": "https://x.com/emollick/status/2128566267380736350",
-     "username": "emollick",
-     "name": "Ethan Mollick",
-     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
-     "text": "SETEC ASTRONOMY\n\n(No, I don't have any private cryptography knowledge I am alluding to, and this is mostly a joke. Mostly)",
-     "lang": "en",
-     "text_ja": null,
-     "created_at": "2026-12-03T19:05:19.000Z",
-     "metrics": {
-      "bookmark_count": 2,
-      "impression_count": 9588,
-      "like_count": 33,
-      "quote_count": 1,
-      "reply_count": 19,
-      "retweet_count": 0
-     },
-     "cred": 70,
-     "heat": 32,
-     "pos": [
-      "信頼リストの研究者・記者"
-     ],
-     "neg": [
-      "AIと関係のない投稿"
-     ],
-     "author_type": "researcher",
-     "author_role": "Wharton教授"
-    }
-   ],
-   "links": [],
-   "reasons_pos": [
-    "信頼リストの研究者・記者"
-   ],
-   "reasons_neg": [
-    "AIと関係のない投稿"
-   ],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "6aca66b674",
-   "verdict": "excluded",
-   "title": "SES「エンジニアのミカタ」自己破産へ Xで「経歴詐称」告発後、約2カ月で破綻",
-   "summary": null,
-   "score": 54,
-   "credibility": 78,
-   "heat": 18,
-   "first_seen": "2026-12-01T01:35:08.000Z",
-   "latest": "2026-12-01T01:35:08.000Z",
-   "authors": [
-    {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127577202938306667",
-     "url": "https://x.com/itmedia_news/status/2127577202938306667",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "SES「エンジニアのミカタ」自己破産へ　Xで「経歴詐称」告発後、約2カ月で破綻\nhttps://t.co/C6PMRYdlNZ",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-01T01:35:08.000Z",
-     "metrics": {
-      "bookmark_count": 16,
-      "impression_count": 18274,
-      "like_count": 88,
-      "quote_count": 14,
-      "reply_count": 2,
-      "retweet_count": 69
-     },
-     "cred": 78,
-     "heat": 18,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [
-      "AIと関係のない投稿"
-     ],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
-     "domain": "itmedia.co.jp",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [
-    "AIと関係のない投稿"
-   ],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
    "id": "ba95f6c90f",
    "verdict": "excluded",
    "title": "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
    "summary": null,
-   "score": 54,
+   "score": 53,
    "credibility": 78,
-   "heat": 18,
+   "heat": 16,
    "first_seen": "2026-12-02T08:05:10.000Z",
    "latest": "2026-12-02T08:05:10.000Z",
    "authors": [
@@ -7186,7 +7639,7 @@
       "retweet_count": 13
      },
      "cred": 78,
-     "heat": 18,
+     "heat": 16,
      "pos": [
       "信頼リストの研究者・記者",
       "組織認証アカウント"
@@ -7225,149 +7678,61 @@
    "usable": false
   },
   {
-   "id": "d8dbad1a6a",
+   "id": "1a2256655c",
    "verdict": "excluded",
-   "title": "国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負",
-   "summary": null,
-   "score": 53,
-   "credibility": 78,
-   "heat": 16,
-   "first_seen": "2026-12-01T01:05:07.000Z",
-   "latest": "2026-12-01T01:05:07.000Z",
-   "authors": [
-    {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
-     "former": ""
-    }
-   ],
-   "post_count": 1,
-   "posts": [
-    {
-     "id": "2127569650145951787",
-     "url": "https://x.com/itmedia_news/status/2127569650145951787",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "国費1480億円の“日本版スターリンク”始動　主導・楽天が挑む2年4カ月の大勝負\nhttps://t.co/tC9TufYCFd",
-     "lang": "ja",
-     "text_ja": null,
-     "created_at": "2026-12-01T01:05:07.000Z",
-     "metrics": {
-      "bookmark_count": 22,
-      "impression_count": 18390,
-      "like_count": 76,
-      "quote_count": 23,
-      "reply_count": 15,
-      "retweet_count": 28
-     },
-     "cred": 78,
-     "heat": 16,
-     "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
-     ],
-     "neg": [
-      "AIと関係のない投稿"
-     ],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
-     "domain": "itmedia.co.jp",
-     "primary": false
-    }
-   ],
-   "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
-   ],
-   "reasons_neg": [
-    "AIと関係のない投稿"
-   ],
-   "llm_note": null,
-   "points": [],
-   "terms": [],
-   "evidence": null,
-   "evidence_label": null,
-   "evidence_note": null,
-   "services": [],
-   "events": [],
-   "value": null,
-   "first_step": null,
-   "usable": false
-  },
-  {
-   "id": "8d8c2e4088",
-   "verdict": "excluded",
-   "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？ GMOペパボに聞いてみたけれど……",
+   "title": "SETEC ASTRONOMY",
    "summary": null,
    "score": 50,
-   "credibility": 78,
-   "heat": 9,
-   "first_seen": "2026-12-01T02:30:13.000Z",
-   "latest": "2026-12-01T02:30:13.000Z",
+   "credibility": 70,
+   "heat": 19,
+   "first_seen": "2026-12-03T19:05:19.000Z",
+   "latest": "2026-12-03T19:05:19.000Z",
    "authors": [
     {
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
+     "username": "emollick",
+     "name": "Ethan Mollick",
      "tier": 2,
-     "type": "official",
-     "type_label": "公式",
-     "role": "ITmedia NEWS公式",
+     "type": "researcher",
+     "type_label": "研究者",
+     "role": "Wharton教授",
      "former": ""
     }
    ],
    "post_count": 1,
    "posts": [
     {
-     "id": "2127591066014724186",
-     "url": "https://x.com/itmedia_news/status/2127591066014724186",
-     "username": "itmedia_news",
-     "name": "ITmedia NEWS",
-     "avatar": "https://pbs.twimg.com/profile_images/825970721004285955/tAkGGM0s_normal.jpg",
-     "text": "「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……\nhttps://t.co/vBwiuS8bKI",
-     "lang": "ja",
+     "id": "2128566267380736350",
+     "url": "https://x.com/emollick/status/2128566267380736350",
+     "username": "emollick",
+     "name": "Ethan Mollick",
+     "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg",
+     "text": "SETEC ASTRONOMY\n\n(No, I don't have any private cryptography knowledge I am alluding to, and this is mostly a joke. Mostly)",
+     "lang": "en",
      "text_ja": null,
-     "created_at": "2026-12-01T02:30:13.000Z",
+     "created_at": "2026-12-03T19:05:19.000Z",
      "metrics": {
-      "bookmark_count": 8,
-      "impression_count": 6827,
-      "like_count": 22,
-      "quote_count": 2,
-      "reply_count": 0,
-      "retweet_count": 22
+      "bookmark_count": 2,
+      "impression_count": 9588,
+      "like_count": 33,
+      "quote_count": 1,
+      "reply_count": 19,
+      "retweet_count": 0
      },
-     "cred": 78,
-     "heat": 9,
+     "cred": 70,
+     "heat": 19,
      "pos": [
-      "信頼リストの研究者・記者",
-      "組織認証アカウント"
+      "信頼リストの研究者・記者"
      ],
      "neg": [
       "AIと関係のない投稿"
      ],
-     "author_type": "official",
-     "author_role": "ITmedia NEWS公式"
+     "author_type": "researcher",
+     "author_role": "Wharton教授"
     }
    ],
-   "links": [
-    {
-     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
-     "domain": "itmedia.co.jp",
-     "primary": false
-    }
-   ],
+   "links": [],
    "reasons_pos": [
-    "信頼リストの研究者・記者",
-    "組織認証アカウント"
+    "信頼リストの研究者・記者"
    ],
    "reasons_neg": [
     "AIと関係のない投稿"
@@ -7463,13 +7828,85 @@
    "usable": false
   },
   {
+   "id": "7a10f84ed2",
+   "verdict": "excluded",
+   "title": "クアラルンプール行けば良かった",
+   "summary": null,
+   "score": 46,
+   "credibility": 70,
+   "heat": 11,
+   "first_seen": "2026-12-04T01:59:58.000Z",
+   "latest": "2026-12-04T01:59:58.000Z",
+   "authors": [
+    {
+     "username": "shi3z",
+     "name": "shi3z",
+     "tier": 2,
+     "type": "practitioner",
+     "type_label": "実務家",
+     "role": "ギリア株式会社ファウンダー・顧問",
+     "former": ""
+    }
+   ],
+   "post_count": 1,
+   "posts": [
+    {
+     "id": "2128670618631667760",
+     "url": "https://x.com/shi3z/status/2128670618631667760",
+     "username": "shi3z",
+     "name": "shi3z",
+     "avatar": "https://pbs.twimg.com/profile_images/1561804523773243392/dvAlvW-t_normal.jpg",
+     "text": "クアラルンプール行けば良かった\n久しぶりに嫉妬で身体が焼けそうだ",
+     "lang": "ja",
+     "text_ja": null,
+     "created_at": "2026-12-04T01:59:58.000Z",
+     "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1589,
+      "like_count": 4,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+     },
+     "cred": 70,
+     "heat": 11,
+     "pos": [
+      "信頼リストの研究者・記者"
+     ],
+     "neg": [
+      "AIと関係のない投稿"
+     ],
+     "author_type": "practitioner",
+     "author_role": "ギリア株式会社ファウンダー・顧問"
+    }
+   ],
+   "links": [],
+   "reasons_pos": [
+    "信頼リストの研究者・記者"
+   ],
+   "reasons_neg": [
+    "AIと関係のない投稿"
+   ],
+   "llm_note": null,
+   "points": [],
+   "terms": [],
+   "evidence": null,
+   "evidence_label": null,
+   "evidence_note": null,
+   "services": [],
+   "events": [],
+   "value": null,
+   "first_step": null,
+   "usable": false
+  },
+  {
    "id": "fc4b2cd35d",
    "verdict": "excluded",
    "title": "once again we have built the Torment Nexus from the hit tv show, Don’t Build the…",
    "summary": null,
-   "score": 46,
+   "score": 45,
    "credibility": 70,
-   "heat": 10,
+   "heat": 8,
    "first_seen": "2026-12-02T13:56:32.000Z",
    "latest": "2026-12-02T13:56:32.000Z",
    "authors": [
@@ -7504,7 +7941,7 @@
       "retweet_count": 0
      },
      "cred": 70,
-     "heat": 10,
+     "heat": 8,
      "pos": [
       "信頼リストの研究者・記者"
      ],
@@ -7539,9 +7976,9 @@
    "verdict": "excluded",
    "title": "でかすぎ",
    "summary": null,
-   "score": 46,
+   "score": 45,
    "credibility": 70,
-   "heat": 11,
+   "heat": 8,
    "first_seen": "2026-12-03T12:10:41.000Z",
    "latest": "2026-12-03T12:10:41.000Z",
    "authors": [
@@ -7576,7 +8013,7 @@
       "retweet_count": 0
      },
      "cred": 70,
-     "heat": 11,
+     "heat": 8,
      "pos": [
       "信頼リストの研究者・記者"
      ],
